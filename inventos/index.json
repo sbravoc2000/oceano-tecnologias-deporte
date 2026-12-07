@@ -1,0 +1,120 @@
+[
+ {
+  "id": "PUL-2026-001",
+  "codigo": "PUL-2026-001",
+  "titulo": "BaroForce LCM: alfombra baropodométrica de Velostat sobre plataforma de fuerza, con IMU e IA",
+  "consigna": "Crear un sistema de baropodometría con Velostat y una plataforma de fuerza integrada que sirva para el deporte. Explora el océano y conecta presión plantar, plataformas de fuerza, IMU, IA y análisis de datos.",
+  "resumen": "Una alfombra de presión plantar de bajo costo (matriz de Velostat) montada sobre una plataforma de cuatro celdas de carga, sincronizada con una IMU en el calzado. La fuerza vertical de la plataforma calibra en cada instante la matriz de presión, y un modelo de IA clasifica patrones de apoyo y fases de salto para el deporte.",
+  "problema": "Los baropodómetros y las plataformas de fuerza comerciales son caros y suelen medir por separado. El Velostat es barato pero tiene histéresis, deriva y poca exactitud absoluta, lo que limita su uso para cuantificar fuerza o presión en kPa.",
+  "propuesta": "Usar la plataforma de fuerza como «verdad de suelo» dentro del mismo equipo: en cada fotograma la suma de la matriz se reescala a la fuerza vertical medida por las celdas de carga (calibración dinámica), lo que corrige la deriva del Velostat. Se obtiene un mapa de presiones coherente con la fuerza real, más centro de presión (de la plataforma y de la matriz), impulso, potencia y tiempos de vuelo, enriquecido con la orientación del pie medida por la IMU. La huella estática se exporta a ChakiYupana/PODOLAB para los índices clásicos.",
+  "nodos": [
+   {
+    "id": "velostat",
+    "nombre": "Plantilla piezorresistiva de Velostat con BLE",
+    "aporte": "Matriz de Velostat en sándwich con electrodos en filas y columnas, leída por microcontrolador: el sensor de presión de bajo costo."
+   },
+   {
+    "id": "pmaps",
+    "nombre": "Plantilla de Velostat con electrodos de oro (P-MAPS)",
+    "aporte": "Cuantifica histéresis y deriva del Velostat y muestra cómo validarlo frente a un sistema comercial."
+   },
+   {
+    "id": "lowcostfp",
+    "nombre": "Plataforma de fuerza portátil de bajo costo validada",
+    "aporte": "Diseño de plataforma de bajo costo con celdas de carga validable en CMJ y drop jump."
+   },
+   {
+    "id": "amti",
+    "nombre": "Plataforma con galgas extensiométricas (AMTI)",
+    "aporte": "Patrón de oro del LCM para validar fuerza vertical, impulso y centro de presión."
+   },
+   {
+    "id": "adxl",
+    "nombre": "Acelerómetro MEMS en chip (ADXL50)",
+    "aporte": "Linaje de los sensores inerciales baratos: IMU en el calzado para orientación del pie y eventos de contacto."
+   },
+   {
+    "id": "annplantar",
+    "nombre": "Revisión: redes neuronales para presión plantar",
+    "aporte": "Métodos de redes neuronales para clasificar mapas de presión plantar."
+   },
+   {
+    "id": "rossi",
+    "nombre": "Predicción de lesiones con GPS y ML (Rossi)",
+    "aporte": "Uso de aprendizaje automático interpretable sobre datos de carga para seguimiento del deportista."
+   },
+   {
+    "id": "opencap",
+    "nombre": "OpenCap",
+    "aporte": "Cinemática 3D con smartphones para sumar el movimiento del cuerpo a la presión y la fuerza."
+   }
+  ],
+  "arquitectura": {
+   "hardware": [
+    "Matriz de Velostat 16×16 (prototipo) a 32×32 (versión final) sobre 50×50 cm, con electrodos de cinta de cobre o tela conductora en filas y columnas",
+    "Dos multiplexores analógicos 74HC4067 (filas y columnas) y lectura con ESP32 a ≥100 Hz",
+    "Plataforma rígida de aluminio o MDF reforzado con 4 celdas de carga (200 kg c/u) y un amplificador HX711 por celda (80 Hz) o un ADC de 24 bits más rápido (p. ej., ADS1256) para eventos de salto",
+    "IMU de 6 a 9 ejes en el calzado o el sacro, con marca de tiempo común",
+    "Enlace USB serie en laboratorio; BLE o Wi-Fi para campo"
+   ],
+   "software": [
+    "Firmware ESP32 con barrido de matriz y celdas en el mismo reloj",
+    "Calibración dinámica: presión de cada celda = fracción de la matriz × fuerza vertical de las celdas / área de la celda",
+    "Aplicación web de visualización y reporte (en la línea de PODOLAB/ChakiYupana)",
+    "Modelo de IA (red convolucional pequeña sobre la secuencia de mapas) para clasificar tipo de apoyo y fases del salto"
+   ],
+   "datos": [
+    "Fz y centro de presión de las celdas de carga",
+    "Mapas de presión por fotograma",
+    "Orientación y aceleración del pie (IMU)",
+    "Datos del deportista, deporte y calzado"
+   ]
+  },
+  "variables": [
+   "Pico de presión y presión media por región (talón, mediopié, metatarsos, hallux)",
+   "Índice de arco y de Chippaux-Smirak en apoyo",
+   "Trayectoria y velocidad del centro de presión",
+   "Altura de salto por impulso y por tiempo de vuelo, RFD y potencia en CMJ",
+   "Simetría derecha/izquierda",
+   "Pronación/supinación en el contacto (IMU)"
+  ],
+  "validacion": "Validez concurrente en el LCM: la alfombra sobre la plataforma AMTI (patrón de oro de fuerza y centro de presión) y comparación de presión regional con una plantilla o plataforma comercial cuando esté disponible. Pruebas: cargas estáticas conocidas (linealidad, histéresis, deriva a 5 min), equilibrio bipodal y monopodal de 30 s, CMJ y drop jump, marcha a dos velocidades. Análisis: ICC(2,1), error típico, SEM y MDC, Bland-Altman con sesgo proporcional; confiabilidad test-retest en dos días.",
+  "aplicaciones": [
+   "Evaluación de salto y asimetrías en fútbol, vóley y básquet",
+   "Retorno al deporte tras esguince de tobillo (control postural monopodal)",
+   "Análisis de pisada y elección de calzado en corredores",
+   "Para-deporte y adulto mayor activo",
+   "Docencia en el curso Nuevas Tecnologías del LCM"
+  ],
+  "riesgos": [
+   "Histéresis y deriva del Velostat: mitigar con calibración dinámica y re-tara por sesión",
+   "Diafonía entre celdas de la matriz: lectura secuencial y resistencias de aislamiento",
+   "Frecuencia limitada del HX711 para eventos rápidos: usar un ADC más rápido en la versión 2",
+   "Sincronización IMU-plataforma: reloj común y evento de impacto como marca",
+   "Durabilidad bajo impactos de salto: capas protectoras y pruebas de fatiga"
+  ],
+  "trl": 2,
+  "proximos_pasos": [
+   "Prototipo 16×16 de 30×30 cm y banco de caracterización con pesas",
+   "Integrar 4 celdas de carga y comparar Fz con AMTI",
+   "Implementar la calibración dinámica y medir el error de presión regional",
+   "Agregar la IMU y la sincronización",
+   "Piloto de validez en CMJ y equilibrio (n≈20)",
+   "Entrenar el primer modelo de IA con los datos del piloto"
+  ],
+  "preguntas": [
+   "¿Reduce la calibración dinámica con la plataforma el error absoluto de la presión regional del Velostat frente a un sistema comercial?",
+   "¿Qué tan concordantes son la altura de salto por impulso y por tiempo de vuelo medidas en el mismo equipo?",
+   "¿Un modelo de IA entrenado con mapas de Velostat clasifica patrones de apoyo con exactitud similar a uno entrenado con un baropodómetro comercial?"
+  ],
+  "motor": "Claude (en el chat)",
+  "creado": "2026-12-07T02:00:00.000Z",
+  "profundizaciones": [
+   {
+    "fecha": "2026-12-07T02:00:00.000Z",
+    "archivo": "PUL-2026-001/profundizacion-1.md",
+    "texto": "## Código inicial (versión 0.1, para el prototipo 16×16)\n\nArchivos en el repositorio: `inventos/PUL-2026-001/firmware/baroforce_v01.ino` y `inventos/PUL-2026-001/analisis/calibracion.py`.\n\n### Firmware ESP32 (Arduino)\n\n```cpp\n// BaroForce LCM · PUL-2026-001 · firmware 0.1 (prototipo 16x16)\n// Matriz Velostat 16x16 + 4 celdas de carga (HX711), salida serie\n// Biblioteca: HX711 de bogde (gestor de bibliotecas de Arduino)\n// Estado: punto de partida sin compilar ni probar en hardware.\n#include \"HX711.h\"\n\nconst int ROW_S[4] = {16, 17, 18, 19}; // selección del 74HC4067 de filas (SIG a 3,3 V)\nconst int COL_S[4] = {25, 26, 27, 14}; // selección del 74HC4067 de columnas\nconst int COL_ADC  = 34;               // salida del mux de columnas -> ADC (10 kΩ a GND)\nconst int HX_DT[4]  = {32, 33, 13, 4};\nconst int HX_SCK[4] = {5, 23, 15, 2};  // un reloj por HX711 (no compartir SCK)\n\nHX711 lc[4];\nfloat lcScale[4] = {1, 1, 1, 1};       // ajustar con pesas conocidas (unidades -> N)\n\nvoid sel(const int *p, int ch) {\n  for (int b = 0; b < 4; b++) digitalWrite(p[b], (ch >> b) & 1);\n}\n\nvoid setup() {\n  Serial.begin(921600);\n  for (int b = 0; b < 4; b++) { pinMode(ROW_S[b], OUTPUT); pinMode(COL_S[b], OUTPUT); }\n  analogReadResolution(12);\n  for (int i = 0; i < 4; i++) {\n    lc[i].begin(HX_DT[i], HX_SCK[i]);\n    lc[i].set_scale(lcScale[i]);\n    lc[i].tare();\n  }\n}\n\nvoid loop() {\n  uint32_t t = micros();\n  Serial.print(\"P,\"); Serial.print(t);          // fotograma de presión\n  for (int r = 0; r < 16; r++) {\n    sel(ROW_S, r);\n    for (int c = 0; c < 16; c++) {\n      sel(COL_S, c);\n      delayMicroseconds(5);                      // asentar el mux\n      Serial.print(','); Serial.print(analogRead(COL_ADC));\n    }\n  }\n  Serial.println();\n  if (lc[0].is_ready()) {                         // fotograma de fuerza (~80 Hz)\n    Serial.print(\"F,\"); Serial.print(t);\n    for (int i = 0; i < 4; i++) { Serial.print(','); Serial.print(lc[i].get_units(1), 2); }\n    Serial.println();\n  }\n}\n```\n\nNotas: los pines 2 y 15 son de arranque en el ESP32; si dan problemas, muévelos. La IMU (I2C en 21/22) se agrega en la versión 0.2 con la misma marca de tiempo.\n\n### Calibración dinámica y centro de presión (Python)\n\n```python\n\"\"\"BaroForce LCM · PUL-2026-001 · calibración dinámica y centro de presión (versión 0.1).\"\"\"\nimport numpy as np\n\nLADO_M = 0.30                 # prototipo de 30 cm\nN = 16\nAREA_CELDA = (LADO_M / N) ** 2\n\n\ndef mapa_kpa(adc, fz_newton, umbral=40):\n    \"\"\"Reparte la fuerza vertical real (celdas de carga) según la matriz de Velostat.\"\"\"\n    a = np.clip(np.asarray(adc, float).reshape(N, N) - umbral, 0, None)\n    s = a.sum()\n    if s == 0 or fz_newton <= 0:\n        return np.zeros((N, N))\n    return (a / s * fz_newton) / AREA_CELDA / 1000.0   # kPa\n\n\ndef cop_matriz(p):\n    y, x = np.indices(p.shape)\n    w = p.sum()\n    if w == 0:\n        return np.nan, np.nan\n    return (x * p).sum() / w * LADO_M / N, (y * p).sum() / w * LADO_M / N\n\n\ndef cop_celdas(f1, f2, f3, f4, ancho=LADO_M, largo=LADO_M):\n    \"\"\"Celdas en esquinas: 1 delantera izq., 2 delantera der., 3 trasera der., 4 trasera izq.\"\"\"\n    fz = f1 + f2 + f3 + f4\n    x = ancho / 2 * ((f2 + f3) - (f1 + f4)) / fz\n    y = largo / 2 * ((f1 + f2) - (f3 + f4)) / fz\n    return fz, x, y\n```\n\nPrimera verificación de la semana: cargar pesas de 5, 10, 20 y 40 kg en tres posiciones, comparar el centro de presión de la matriz con el de las celdas y medir la deriva durante 5 minutos con carga constante. Costos y frecuencias son estimados y se confirman con el prototipo.\n"
+   }
+  ]
+ }
+]

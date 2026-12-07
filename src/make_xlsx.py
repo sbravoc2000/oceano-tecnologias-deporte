@@ -1,0 +1,155 @@
+from openpyxl import Workbook
+from openpyxl.styles import Font, Border, Side, Alignment
+from openpyxl.utils import get_column_letter
+from data import build
+
+d = build()
+A = {a['id']: a for a in d['areas']}
+F = 'Arial'
+thin = Side(style='thin', color='808080')
+thick = Side(style='medium', color='000000')
+hdr_font = Font(name=F, bold=True, size=10)
+body = Font(name=F, size=10)
+link_font = Font(name=F, size=10, color='0563C1', underline='single')
+wrap = Alignment(wrap_text=True, vertical='top')
+
+
+def table(ws, headers, rows, widths, link_col=None):
+    ws.append(headers)
+    for c in range(1, len(headers) + 1):
+        cell = ws.cell(row=1, column=c)
+        cell.font = hdr_font
+        cell.alignment = Alignment(wrap_text=True, vertical='bottom')
+        cell.border = Border(top=thick, bottom=thin)
+    for r in rows:
+        ws.append(r)
+    last = ws.max_row
+    for row in ws.iter_rows(min_row=2, max_row=last):
+        for cell in row:
+            cell.font = body
+            cell.alignment = wrap
+    for c in range(1, len(headers) + 1):
+        ws.cell(row=last, column=c).border = Border(bottom=thick)
+        ws.column_dimensions[get_column_letter(c)].width = widths[c - 1]
+    if link_col:
+        for r in range(2, last + 1):
+            cell = ws.cell(row=r, column=link_col)
+            if cell.value:
+                cell.hyperlink = cell.value
+                cell.font = link_font
+    ws.freeze_panes = 'A2'
+    ws.auto_filter.ref = f'A1:{get_column_letter(len(headers))}{last}'
+    return last
+
+
+wb = Workbook()
+# ---------- Léeme
+ws = wb.active
+ws.title = 'Léeme'
+lines = [
+    ('Océano de tecnologías del deporte: base de datos de nodos y conexiones', True),
+    ('Versión 4 · diciembre de 2026 · prototipo curado a mano a partir de una búsqueda en papers, patentes, notas oficiales y productos.', False),
+    ('', False),
+    ('Niveles de evidencia', True),
+    ('A · Verificado: fuente primaria o institucional consultada en esta búsqueda (DOI, nota oficial de la empresa, federación u organismo).', False),
+    ('B · Referenciable: hito bien establecido con referencia citada, pero no re-verificado en línea en esta búsqueda.', False),
+    ('C · Aproximado: fecha o atribución estimada (marcada como «fecha aproximada»); requiere verificación antes de publicar.', False),
+    ('', False),
+    ('Tipos de conexión', True),
+    ('Evolución · dos hitos consecutivos del mismo linaje (tentáculo de una medusa).', False),
+    ('Convergencia · una tecnología que integra varias áreas (pulpo).', False),
+    ('Impulso IA · un avance de la IA que hace posible una tecnología de otra área.', False),
+    ('Transferencia · una tecnología o idea que pasa de un área a otra.', False),
+    ('Regulación · una innovación que provoca una norma o política.', False),
+    ('', False),
+    ('Hojas', True),
+    ('Nodos · cada tecnología (los pulpos aparecen con área «Convergencia (pulpo)»).', False),
+    ('Conexiones · lista de aristas origen → destino.', False),
+    ('IA por área · conteos con fórmulas que se recalculan si editas o agregas nodos.', False),
+    ('', False),
+    ('Cómo ampliar la base', True),
+    ('Agrega filas en Nodos con un ID único; para conectarlas, agrega filas en Conexiones usando esos ID. Mantén la columna Evidencia en A, B o C.', False),
+    ('El aplicativo 3D lee los mismos datos; envíame el Excel actualizado y lo regenero.', False),
+]
+for i, (t, b) in enumerate(lines, 1):
+    c = ws.cell(row=i, column=1, value=t)
+    c.font = Font(name=F, size=12 if i == 1 else 10, bold=b)
+    c.alignment = Alignment(wrap_text=True, vertical='top')
+ws.column_dimensions['A'].width = 120
+
+# ---------- Nodos
+ws = wb.create_sheet('Nodos')
+rows = []
+for n in d['nodes']:
+    a = A[n['area']]
+    rows.append([n['id'], n['name'], n['year'], 'Sí' if n['approx'] else 'No', a['name'],
+                 a['strands'][n['strand']], d['types'][n['type']], n['ev'], 'Sí' if n['ai'] else 'No',
+                 n['peso'], n['desc'], n['ref'], n['link'] or None])
+for p in d['pulpos']:
+    rows.append([p['id'], p['name'], p['year'], 'Sí' if p['approx'] else 'No', 'Convergencia (pulpo)',
+                 'Integra: ' + ', '.join(p['links']), 'Producto', p['ev'], 'Sí' if p['ai'] else 'No',
+                 2, p['desc'], p['ref'], p['link'] or None])
+rows.sort(key=lambda r: (r[2], r[0]))
+hdr = ['ID', 'Nombre', 'Año (negativo = a. C.)', 'Fecha aproximada', 'Área', 'Linaje', 'Tipo',
+       'Evidencia', 'Usa IA', 'Peso visual (1-3)', 'Descripción', 'Referencia', 'Enlace']
+last_n = table(ws, hdr, rows, [13, 38, 11, 10, 26, 28, 14, 10, 8, 10, 60, 44, 50], link_col=13)
+for r in range(2, last_n + 1):
+    ws.cell(row=r, column=3).number_format = '0'
+    for c in (3, 4, 8, 9, 10):
+        ws.cell(row=r, column=c).alignment = Alignment(horizontal='right' if c in (3, 10) else 'center', vertical='top')
+
+# ---------- Conexiones
+ws = wb.create_sheet('Conexiones')
+names = {n['id']: n['name'] for n in d['nodes']} | {p['id']: p['name'] for p in d['pulpos']}
+erows = [[e['src'], names[e['src']], e['dst'], names[e['dst']], e['kind'], e['ev'], e['note']] for e in d['edges']]
+kind_order = ['Evolución', 'Convergencia', 'Impulso IA', 'Transferencia', 'Regulación']
+erows.sort(key=lambda r: (kind_order.index(r[4]), r[0]))
+table(ws, ['Origen ID', 'Origen', 'Destino ID', 'Destino', 'Tipo de conexión', 'Evidencia (la más débil)', 'Nota'],
+      erows, [13, 36, 13, 36, 16, 12, 52])
+
+# ---------- IA por área
+ws = wb.create_sheet('IA por área')
+area_names = [a['name'] for a in d['areas']] + ['Convergencia (pulpo)']
+hdr = ['Área', 'Tecnologías', 'Desde 2010', 'Con IA (todas)', 'Con IA desde 2010', '% con IA desde 2010', 'Evidencia A']
+ws.append(hdr)
+N = f'Nodos!$E$2:$E${last_n}'
+Y = f'Nodos!$C$2:$C${last_n}'
+I = f'Nodos!$I$2:$I${last_n}'
+E = f'Nodos!$H$2:$H${last_n}'
+for i, nm in enumerate(area_names, start=2):
+    ws.cell(row=i, column=1, value=nm)
+    ws.cell(row=i, column=2, value=f'=COUNTIFS({N},A{i})')
+    ws.cell(row=i, column=3, value=f'=COUNTIFS({N},A{i},{Y},">=2010")')
+    ws.cell(row=i, column=4, value=f'=COUNTIFS({N},A{i},{I},"Sí")')
+    ws.cell(row=i, column=5, value=f'=COUNTIFS({N},A{i},{Y},">=2010",{I},"Sí")')
+    ws.cell(row=i, column=6, value=f'=IF(C{i}=0,0,E{i}/C{i})')
+    ws.cell(row=i, column=7, value=f'=COUNTIFS({N},A{i},{E},"A")')
+tot = len(area_names) + 2
+ws.cell(row=tot, column=1, value='Total')
+for c in range(2, 8):
+    L = get_column_letter(c)
+    ws.cell(row=tot, column=c, value=f'=SUM({L}2:{L}{tot-1})' if c != 6 else f'=IF(C{tot}=0,0,E{tot}/C{tot})')
+for r in range(1, tot + 1):
+    for c in range(1, 8):
+        cell = ws.cell(row=r, column=c)
+        cell.font = Font(name=F, size=10, bold=(r in (1, tot)))
+        if c == 6 and r > 1:
+            cell.number_format = '0%'
+        if r == 1:
+            cell.border = Border(top=thick, bottom=thin)
+            cell.alignment = Alignment(wrap_text=True, vertical='bottom')
+        if r == tot:
+            cell.border = Border(top=thin, bottom=thick)
+for c, w in enumerate([30, 12, 12, 14, 16, 16, 12], 1):
+    ws.column_dimensions[get_column_letter(c)].width = w
+note = tot + 2
+ws.cell(row=note, column=1, value='Nota: los conteos dependen de los hitos curados en esta base, no de todo el universo de tecnologías. '
+        'Para el volumen de investigación, ver Dindorf et al. 2023 (1215 documentos en Scopus, crecimiento exponencial) '
+        'y un análisis bibliométrico de 2026 con 5811 publicaciones de IA en deporte entre 2014 y 2024 en Web of Science '
+        '(https://scholarworks.boisestate.edu/ijpah/vol5/iss1/174/).').font = Font(name=F, size=9, italic=True)
+ws.cell(row=note, column=1).alignment = Alignment(wrap_text=True, vertical='top')
+ws.merge_cells(start_row=note, start_column=1, end_row=note, end_column=7)
+ws.row_dimensions[note].height = 48
+
+wb.save('datos/Oceano_tecnologias_deporte_base.xlsx')
+print('ok', last_n)

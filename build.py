@@ -1,0 +1,47 @@
+"""Regenera el Océano de tecnologías del deporte a partir de la fuente única (src/data.py).
+
+Uso (desde la raíz del repositorio):
+    python build.py          # datos/oceano_datos.json, inventos/index.json e index.html
+    python build.py --xlsx   # además, datos/Oceano_tecnologias_deporte_base.xlsx (requiere openpyxl)
+"""
+import glob
+import json
+import os
+import runpy
+import sys
+
+RAIZ = os.path.dirname(os.path.abspath(__file__))
+os.chdir(RAIZ)
+sys.path.insert(0, os.path.join(RAIZ, 'src'))
+
+from data import build  # noqa: E402
+
+datos = build()
+with open('datos/oceano_datos.json', 'w', encoding='utf-8') as f:
+    json.dump(datos, f, ensure_ascii=False, indent=1)
+
+# Invenciones registradas: cada ficha es inventos/PUL-AAAA-NNN.json; index.json las reúne para la página.
+inventos = []
+for ruta in sorted(glob.glob('inventos/PUL-*.json')):
+    with open(ruta, encoding='utf-8') as f:
+        inv = json.load(f)
+    for p in inv.get('profundizaciones', []):
+        if 'archivo' in p and 'texto' not in p:
+            with open(os.path.join('inventos', p['archivo']), encoding='utf-8') as g:
+                p['texto'] = g.read()
+    inventos.append(inv)
+inventos.sort(key=lambda i: i.get('creado', ''), reverse=True)
+with open('inventos/index.json', 'w', encoding='utf-8') as f:
+    json.dump(inventos, f, ensure_ascii=False, indent=1)
+
+compacto = json.dumps(datos, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+with open('src/index_tpl.html', encoding='utf-8') as f:
+    plantilla = f.read()
+with open('index.html', 'w', encoding='utf-8') as f:
+    f.write(plantilla.replace('/*__DATA__*/', compacto))
+
+if '--xlsx' in sys.argv:
+    runpy.run_path('src/make_xlsx.py')
+
+print(f"Listo: {len(datos['nodes'])} nodos, {len(datos['pulpos'])} pulpos, "
+      f"{len(datos['edges'])} conexiones, {len(inventos)} invenciones.")
