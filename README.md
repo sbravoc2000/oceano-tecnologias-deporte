@@ -12,7 +12,7 @@ Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el a
 |---|---|
 | Profundidad | Tiempo en escala logarítmica: la superficie (la cima) es hoy; el fondo, 10 000 a. C. |
 | Medusa | Un área tecnológica; cada tentáculo es un linaje |
-| Medusa central | Inteligencia artificial; sus brazos violetas llegan a las tecnologías que la usan |
+| Medusa central | Inteligencia artificial; sus brazos violetas llegan a las tecnologías que la usan y sus anillos marcan primaveras (✿) e inviernos (❄) |
 | Pulpo dorado | Tecnología de convergencia que integra varias áreas |
 | Pulpo de la frontera | Camina por la cima y siembra las tecnologías de 2024-2026 |
 | Pulpo autómata | Agente que, con una consigna, ata 8 nodos e inventa una aplicación |
@@ -24,7 +24,9 @@ Controles: arrastrar para girar; ▲ ▼ o las flechas del teclado para subir y 
 
 ## Base de datos
 
-Versión 4: **120 tecnologías, 8 pulpos de convergencia y 159 conexiones** en 8 áreas (equipamiento y calzado; imagen y cinemática; cinética y fuerza, incluida presión plantar y baropodometría; fisiología; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica; inteligencia artificial).
+Versión 5: **163 tecnologías, 13 pulpos de convergencia y 235 conexiones** en 10 áreas (equipamiento y calzado; imagen y cinemática; cinética y fuerza, incluida presión plantar y baropodometría; fisiología; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica; señales y matemática; electrónica y cómputo; inteligencia artificial).
+
+Las medusas de **señales y matemática** (del cálculo y Fourier a la FFT, el filtro de Kalman, el filtrado de Winter y el filtro de Madgwick) y de **electrónica y cómputo** (del piezoeléctrico y el transistor al microprocesador, Python, la GPU y el Bluetooth de bajo consumo) muestran la base técnica sobre la que se construyeron las tecnologías del deporte. Los anillos alrededor de la medusa de IA marcan sus **primaveras e inviernos** (1956-1973, 1974-1980, 1980-1987, 1987-1993, 1993-2011 y 2012-hoy; fechas aproximadas). Los pulpos dorados ahora también aparecen en la profundidad: la estación fisiológica de Marey (1882), la ergoespirometría respiración a respiración (1973), el laboratorio de movimiento 3D (1990), la variabilidad de la frecuencia cardíaca (1996) y Kinovea (2009).
 
 | Nivel de evidencia | Criterio | Nodos |
 |---|---|---|
@@ -88,7 +90,7 @@ Las referencias de cada tecnología están en `src/data.py` y en el Excel.
 
 ## Cómo citar
 
-Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 4.0.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
+Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 5.0.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
 
 Ver también `CITATION.cff`.
 

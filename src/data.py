@@ -1,4 +1,4 @@
-"""Base de datos del Océano de tecnologías del deporte (v2).
+"""Base de datos del Océano de tecnologías del deporte (v5).
 Fuente única: genera data.json (para el aplicativo) y sirve al libro Excel.
 
 Evidencia:
@@ -23,6 +23,10 @@ AREAS = [
          strands=['Cronometraje', 'Satélite y GPS', 'Tracking óptico y arbitraje']),
     dict(id='da', name='Datos y analítica', color='#86adff',
          strands=['Modelos de carga y lesión', 'Estadística de juego', 'Plataformas y video']),
+    dict(id='se', name='Señales y matemática', color='#a6e36b',
+         strands=['Análisis matemático', 'Muestreo, información y espectro', 'Filtrado y fusión de sensores']),
+    dict(id='el', name='Electrónica y cómputo', color='#cfd8e3',
+         strands=['Componentes y sensores', 'Computadoras y software', 'Conectividad y energía']),
     dict(id='ia', name='Inteligencia artificial', color='#e8d4ff', center=True,
          strands=['Fundamentos', 'Aprendizaje automático y profundo', 'IA generativa y gobernanza']),
 ]
@@ -396,6 +400,141 @@ N = [
   'COI, Olympic AI Agenda (documentos)', 'https://olympics.com/ioc/olympic-ai-agenda'),
 ]
 
+# ---------------- v5: Señales y matemática, Electrónica y cómputo, estaciones de la IA
+N += [
+ ('calculo', 1687, 0, 'se', 0, 'h', 3, 'B', 0, 'Cálculo infinitesimal (Leibniz y Newton)',
+  'Derivadas e integrales: de la posición a la velocidad, la aceleración y el impulso. Base de toda la biomecánica cuantitativa.',
+  'Leibniz G, Acta Eruditorum 1684; Newton I, Principia 1687', ''),
+ ('gauss', 1809, 0, 'se', 0, 'p', 2, 'B', 0, 'Mínimos cuadrados (Gauss)',
+  'Ajustar modelos a datos con error: calibración de sensores, regresión y modelos de rendimiento.',
+  'Gauss CF, Theoria motus corporum coelestium, 1809', ''),
+ ('fourier', 1822, 0, 'se', 0, 'p', 3, 'B', 0, 'Análisis de Fourier',
+  'Toda señal se puede descomponer en senos y cosenos: nace el análisis en frecuencia de la marcha, el EMG o la frecuencia cardíaca.',
+  'Fourier J, Théorie analytique de la chaleur, 1822', ''),
+ ('nyquist', 1928, 0, 'se', 1, 'p', 2, 'B', 0, 'Criterio de muestreo (Nyquist)',
+  'Hay que muestrear al menos al doble de la frecuencia de la señal para no perder información; define a cuántos Hz grabar video, fuerza o IMU.',
+  'Nyquist H, Trans AIEE 1928;47:617-644', 'https://doi.org/10.1109/T-AIEE.1928.5055024'),
+ ('shannon', 1948, 0, 'se', 1, 'p', 3, 'B', 0, 'Teoría de la información (Shannon)',
+  'Formaliza la información, el ruido y la transmisión digital; base de la telemetría y de los sensores digitales.',
+  'Shannon CE, Bell Syst Tech J 1948;27:379-423', 'https://doi.org/10.1002/j.1538-7305.1948.tb01338.x'),
+ ('fft', 1965, 0, 'se', 1, 'p', 3, 'A', 0, 'Transformada rápida de Fourier (FFT)',
+  'Cooley y Tukey bajan el costo del espectro de N² a N·log N operaciones: el análisis en frecuencia se vuelve rutina en la computadora.',
+  'Cooley JW, Tukey JW, Math Comp 1965;19:297-301', 'https://doi.org/10.1090/S0025-5718-1965-0178586-1'),
+ ('wavelet', 1988, 0, 'se', 1, 'p', 2, 'B', 0, 'Ondículas (wavelets) de Daubechies',
+  'Análisis tiempo-frecuencia para señales que cambian: EMG en fatiga, eventos de la marcha, impactos.',
+  'Daubechies I, Commun Pure Appl Math 1988;41:909-996', 'https://doi.org/10.1002/cpa.3160410705'),
+ ('butterworth', 1930, 0, 'se', 2, 'p', 2, 'B', 0, 'Filtro Butterworth',
+  'Filtro de respuesta plana en la banda de paso; su versión digital es el estándar para limpiar señales en biomecánica.',
+  'Butterworth S, Wireless Engineer 1930;7:536-541', ''),
+ ('kalman', 1960, 0, 'se', 2, 'p', 3, 'B', 0, 'Filtro de Kalman',
+  'Combina un modelo y mediciones ruidosas para estimar el estado de un sistema; base de la navegación GPS y de la fusión de sensores inerciales.',
+  'Kalman RE, J Basic Eng 1960;82:35-45', 'https://doi.org/10.1115/1.3662552'),
+ ('savgol', 1964, 0, 'se', 2, 'p', 1, 'B', 0, 'Suavizado Savitzky-Golay',
+  'Ajuste polinómico local para suavizar y derivar señales sin aplanar sus picos.',
+  'Savitzky A, Golay MJE, Anal Chem 1964;36:1627-1639', 'https://doi.org/10.1021/ac60214a047'),
+ ('winter74', 1974, 0, 'se', 2, 'p', 3, 'A', 0, 'Ruido en la cinemática (Winter, Sidwall y Hobson)',
+  'Filtro digital Butterworth de 2.º orden con corte en 6 Hz para limpiar las coordenadas antes de derivar velocidad y aceleración; fija la práctica en biomecánica.',
+  'Winter DA, Sidwall HG, Hobson DA, J Biomech 1974;7:157-159', 'https://doi.org/10.1016/0021-9290(74)90056-6'),
+ ('woltring', 1986, 0, 'se', 2, 'p', 2, 'B', 0, 'Splines con validación cruzada (Woltring, GCVSPL)',
+  'Suavizado y derivación de datos biomecánicos con elección objetiva del grado de suavizado.',
+  'Woltring HJ, Adv Eng Softw 1986;8:104-113', ''),
+ ('madgwick', 2011, 0, 'se', 2, 'p', 3, 'A', 0, 'Filtro de orientación de Madgwick',
+  'Estima la orientación de una IMU con muy poco cálculo; su precisión iguala a la de un filtro de Kalman comercial.',
+  'Madgwick SOH, Harrison AJL, Vaidyanathan R, IEEE ICORR 2011', 'https://doi.org/10.1109/ICORR.2011.5975346'),
+ # Electrónica y cómputo
+ ('wheatstone', 1843, 0, 'el', 0, 'h', 1, 'B', 0, 'Puente de Wheatstone',
+  'Circuito que detecta cambios mínimos de resistencia; el corazón de las celdas de carga con galgas.',
+  'Wheatstone C, Phil Trans R Soc 1843', ''),
+ ('curie', 1880, 0, 'el', 0, 'p', 2, 'B', 0, 'Efecto piezoeléctrico (hermanos Curie)',
+  'Algunos cristales generan carga eléctrica al comprimirse; base de las plataformas de fuerza de cuarzo.',
+  'Curie J, Curie P, 1880', ''),
+ ('triodo', 1906, 0, 'el', 0, 'pt', 1, 'B', 0, 'Tubo de vacío triodo',
+  'Primer amplificador electrónico; permite registrar señales biológicas débiles.',
+  'De Forest L, audión, 1906', ''),
+ ('galga', 1938, 0, 'el', 0, 'pt', 2, 'B', 0, 'Galga extensométrica',
+  'Resistencia que cambia al deformarse; mide fuerza en celdas de carga, dinamómetros y plataformas.',
+  'Simmons EE; Ruge AC, 1938', ''),
+ ('transistor', 1947, 0, 'el', 0, 'h', 3, 'B', 0, 'Transistor (Bell Labs)',
+  'Bardeen, Brattain y Shockley reemplazan el tubo de vacío: electrónica pequeña, de bajo consumo y portátil.',
+  'Bardeen J, Brattain WH, Phys Rev 1948;74:230-231', 'https://doi.org/10.1103/PhysRev.74.230'),
+ ('chip', 1958, 0, 'el', 0, 'pt', 3, 'B', 0, 'Circuito integrado',
+  'Kilby (1958) y Noyce (1959) integran varios componentes en un chip; empieza la miniaturización.',
+  'Kilby JS, Texas Instruments, 1958', ''),
+ ('ccd', 1969, 0, 'el', 0, 'p', 2, 'B', 0, 'Sensor de imagen CCD',
+  'Boyle y Smith inventan el dispositivo de carga acoplada: la imagen se vuelve digital.',
+  'Boyle WS, Smith GE, Bell Labs, 1969', ''),
+ ('cmos', 1993, 0, 'el', 0, 'p', 2, 'B', 0, 'Sensor de imagen CMOS de píxel activo',
+  'Cámaras baratas y de bajo consumo en un solo chip; llegan a celulares y cámaras deportivas.',
+  'Fossum ER, JPL/NASA, 1993', ''),
+ ('eniac', 1945, 0, 'el', 1, 'h', 2, 'B', 0, 'ENIAC',
+  'Una de las primeras computadoras electrónicas de propósito general.',
+  'Universidad de Pensilvania, 1945', ''),
+ ('fortran', 1957, 0, 'el', 1, 'pr', 2, 'B', 0, 'FORTRAN',
+  'Primer lenguaje de alto nivel de uso amplio para cálculo científico; en él se programan los primeros análisis biomecánicos.',
+  'IBM, 1957', ''),
+ ('micro', 1971, 0, 'el', 1, 'pr', 3, 'B', 0, 'Microprocesador Intel 4004',
+  'Una computadora en un chip: instrumentos y monitores con procesamiento propio.',
+  'Intel, 1971', ''),
+ ('pc', 1981, 0, 'el', 1, 'pr', 2, 'B', 0, 'Computadora personal (IBM PC)',
+  'La computadora llega al laboratorio y al club; el análisis de datos deja de depender de centros de cómputo.',
+  'IBM, 1981', ''),
+ ('matlab', 1984, 0, 'el', 1, 'pr', 2, 'B', 0, 'MATLAB',
+  'Entorno de cálculo matricial que se vuelve estándar para procesar señales de fuerza, EMG e IMU.',
+  'MathWorks, 1984', ''),
+ ('labview', 1986, 0, 'el', 1, 'pr', 1, 'B', 0, 'LabVIEW',
+  'Programación gráfica para adquirir datos de sensores en el laboratorio.',
+  'National Instruments, 1986', ''),
+ ('python', 1991, 0, 'el', 1, 'pr', 3, 'B', 0, 'Python',
+  'Lenguaje abierto que, con NumPy, SciPy y pandas, domina hoy el análisis de datos deportivos y la IA.',
+  'van Rossum G, 1991', ''),
+ ('rlang', 2000, 0, 'el', 1, 'pr', 2, 'B', 0, 'R 1.0',
+  'Lenguaje estadístico libre; base de muchos análisis de carga, lesión y rendimiento.',
+  'R Core Team, versión 1.0, 2000', ''),
+ ('cuda', 2007, 0, 'el', 1, 'pr', 2, 'B', 0, 'Cómputo en GPU (CUDA)',
+  'Programar tarjetas gráficas para cálculo masivo hace posible entrenar redes profundas.',
+  'NVIDIA, 2007', ''),
+ ('github', 2008, 0, 'el', 1, 'pr', 1, 'B', 0, 'GitHub y la ciencia abierta',
+  'Código y datos versionados y compartidos; OpenSim, OpenPose y este océano viven en repositorios abiertos.',
+  'GitHub, 2008', 'https://github.com/sbravoc2000/oceano-tecnologias-deporte'),
+ ('www', 1991, 0, 'el', 2, 'h', 2, 'B', 0, 'World Wide Web',
+  'La web permite compartir datos, videos y resultados deportivos al instante.',
+  'Berners-Lee T, CERN, 1991', ''),
+ ('liion', 1991, 0, 'el', 2, 'pr', 2, 'B', 0, 'Batería de ion de litio',
+  'Energía densa y recargable para relojes, GPS y sensores que duran todo un entrenamiento.',
+  'Sony, 1991', ''),
+ ('bluetooth', 1999, 0, 'el', 2, 'n', 2, 'B', 0, 'Bluetooth 1.0',
+  'Estándar inalámbrico de corto alcance para enlazar sensores y teléfonos.',
+  'Bluetooth SIG, 1999', ''),
+ ('ble', 2010, 0, 'el', 2, 'n', 2, 'B', 0, 'Bluetooth de bajo consumo (4.0)',
+  'Sensores de frecuencia cardíaca, potencia e IMU conectados al celular con baterías de botón.',
+  'Bluetooth SIG, 2010', ''),
+ # IA: primaveras e inviernos
+ ('lighthill', 1973, 0, 'ia', 0, 'n', 2, 'B', 1, 'Informe Lighthill: llega el primer invierno',
+  'Informe al Science Research Council británico muy crítico con la IA; le siguen recortes en el Reino Unido y en DARPA (1974).',
+  'Lighthill J, Artificial Intelligence: A General Survey, 1973', ''),
+ ('expertos', 1980, 0, 'ia', 0, 'h', 2, 'B', 1, 'Sistemas expertos: segunda primavera',
+  'Programas de reglas para dominios acotados (como XCON) reactivan la inversión en IA.',
+  'McDermott J, R1/XCON, 1980', ''),
+ ('lisp87', 1987, 0, 'ia', 0, 'h', 2, 'B', 1, 'Colapso de las máquinas Lisp: segundo invierno',
+  'Cae el mercado de los sistemas expertos y de su hardware especializado.',
+  'Historia de la IA; colapso del mercado en 1987', ''),
+ ('svm', 1995, 0, 'ia', 1, 'p', 2, 'B', 1, 'Máquinas de vectores de soporte',
+  'Clasificadores estadísticos robustos; muy usados para reconocer actividades con acelerómetros.',
+  'Cortes C, Vapnik V, Mach Learn 1995;20:273-297', 'https://doi.org/10.1007/BF00994018'),
+ ('lstm', 1997, 0, 'ia', 1, 'p', 2, 'B', 1, 'Redes LSTM',
+  'Redes recurrentes con memoria de largo plazo, aptas para series temporales de sensores.',
+  'Hochreiter S, Schmidhuber J, Neural Comput 1997;9:1735-1780', 'https://doi.org/10.1162/neco.1997.9.8.1735'),
+ ('dbn', 2006, 0, 'ia', 1, 'p', 2, 'B', 1, 'Redes de creencia profunda (Hinton)',
+  'El preentrenamiento por capas reaviva las redes profundas antes de AlexNet.',
+  'Hinton GE, Osindero S, Teh YW, Neural Comput 2006;18:1527-1554', 'https://doi.org/10.1162/neco.2006.18.7.1527'),
+ ('imagenet', 2009, 0, 'ia', 1, 'p', 2, 'B', 1, 'ImageNet',
+  'Gran base de imágenes etiquetadas para entrenar y comparar la visión artificial.',
+  'Deng J et al., CVPR 2009', ''),
+ ('nobel24', 2024, 0, 'ia', 0, 'h', 2, 'B', 1, 'Nobel de Física para Hopfield y Hinton',
+  'Reconoce a las redes neuronales artificiales que sostienen el aprendizaje automático.',
+  'Premio Nobel de Física 2024', 'https://www.nobelprize.org/prizes/physics/2024/summary/'),
+]
+
 # Pulpos: id, año, aprox, enlaces, nombre, etiqueta, evidencia, usa_IA, descripción, referencia, enlace
 P = [
  ('forerunner', 2003, 0, ['gps', 'polar', 'manpokei'], 'Reloj GPS (Garmin Forerunner)', 'Garmin Forerunner', 'B', 0,
@@ -420,6 +559,41 @@ P = [
  ('opencap', 2023, 0, ['openpose', 'iphone', 'vicon', 'opensim'], 'OpenCap', 'OpenCap', 'A', 1,
   'Cinemática y dinámica 3D desde videos de smartphones con aprendizaje profundo y OpenSim.',
   'Uhlrich SD et al., PLoS Comput Biol 2023;19:e1011462', 'https://doi.org/10.1371/journal.pcbi.1011462'),
+]
+
+# Pulpos históricos (convergencias anteriores a la IA)
+P += [
+ ('estacionmarey', 1882, 1, ['marey', 'pedobaro', 'rieussec'], 'Estación fisiológica de Marey', 'Estación de Marey', 'B', 0,
+  'Marey reúne cronofotografía, registro de presiones del pie y cronometría para estudiar la locomoción en París.',
+  'Marey EJ, Le mouvement, 1894', ''),
+ ('ergoespiro', 1973, 0, ['douglas', 'hill', 'transistor'], 'Ergoespirometría respiración a respiración', 'Ergoespirometría', 'A', 0,
+  'Analizadores rápidos de gases y una computadora en línea calculan el intercambio gaseoso en cada respiración durante la prueba de esfuerzo.',
+  'Beaver WL, Wasserman K, Whipp BJ, J Appl Physiol 1973;34:128-132', 'https://doi.org/10.1152/jappl.1973.34.1.128'),
+ ('gaitlab', 1990, 0, ['vicon', 'amti', 'winter74', 'pc'], 'Laboratorio de análisis de movimiento 3D', 'Laboratorio 3D', 'B', 0,
+  'Cámaras infrarrojas, plataformas de fuerza, filtrado digital y computadora personal se integran con un protocolo de marcadores (Helen Hayes) para calcular cinemática y cinética articular.',
+  'Kadaba MP, Ramakrishnan HK, Wootten ME, J Orthop Res 1990;8:383-392', 'https://doi.org/10.1002/jor.1100080310'),
+ ('vfc', 1996, 0, ['holter', 'fft', 'polar'], 'Variabilidad de la frecuencia cardíaca (VFC)', 'VFC', 'A', 0,
+  'ECG continuo o pulsómetro más análisis espectral; la guía de 1996 estandariza las bandas de frecuencia. Hoy orienta la recuperación del deportista.',
+  'Task Force ESC/NASPE, Circulation 1996;93:1043-1065', 'https://doi.org/10.1161/01.CIR.93.5.1043'),
+ ('kinovea', 2009, 1, ['replay', 'muybridge', 'pc'], 'Kinovea: análisis de video libre', 'Kinovea', 'C', 0,
+  'Software libre para medir ángulos, tiempos y trayectorias en video, en la cancha y en el laboratorio.',
+  'Kinovea, software libre; fecha aproximada', 'https://www.kinovea.org'),
+]
+
+# Estaciones de la IA (fechas aproximadas; varían según la fuente)
+SEASONS = [
+ dict(kind='primavera', a=1956, b=1973, name='Primera primavera',
+      desc='De Dartmouth al optimismo simbólico: programas que prueban teoremas y juegan damas.'),
+ dict(kind='invierno', a=1974, b=1980, name='Primer invierno',
+      desc='Tras el informe Lighthill (1973) y los recortes de DARPA (1974) cae el financiamiento.'),
+ dict(kind='primavera', a=1980, b=1987, name='Segunda primavera',
+      desc='Auge de los sistemas expertos y del proyecto japonés de Quinta Generación.'),
+ dict(kind='invierno', a=1987, b=1993, name='Segundo invierno',
+      desc='Colapsa el mercado de las máquinas Lisp y de los sistemas expertos.'),
+ dict(kind='deshielo', a=1993, b=2011, name='Deshielo estadístico',
+      desc='Aprendizaje automático estadístico (SVM, bosques aleatorios), Deep Blue, más datos y más cómputo.'),
+ dict(kind='primavera', a=2012, b=2026, name='Gran primavera actual',
+      desc='El aprendizaje profundo (AlexNet, 2012) y la IA generativa (2022) llegan al deporte.'),
 ]
 
 # Conexiones explícitas (además de evolución por linaje y convergencia de pulpos)
@@ -469,6 +643,33 @@ EXTRA = [
 ]
 
 
+EXTRA += [
+ ('fourier', 'fft', 'Transferencia', 'La serie de Fourier se vuelve algoritmo de computadora'),
+ ('fft', 'winter74', 'Transferencia', 'Análisis espectral para elegir la frecuencia de corte'),
+ ('butterworth', 'winter74', 'Transferencia', 'El filtro Butterworth digital llega a la cinemática'),
+ ('nyquist', 'vicon', 'Transferencia', 'Frecuencia de muestreo de las cámaras'),
+ ('calculo', 'elftman', 'Transferencia', 'Derivar posiciones para obtener fuerzas y momentos'),
+ ('calculo', 'villarreal', 'Transferencia', 'Trabajo mecánico calculado con la mecánica clásica'),
+ ('gauss', 'banister', 'Transferencia', 'Ajuste del modelo de rendimiento por mínimos cuadrados'),
+ ('kalman', 'gps', 'Transferencia', 'Filtro de Kalman en los receptores de navegación'),
+ ('kalman', 'xsens', 'Transferencia', 'Fusión sensorial para estimar la orientación'),
+ ('curie', 'kistler', 'Transferencia', 'Cristales de cuarzo piezoeléctricos'),
+ ('galga', 'amti', 'Transferencia', 'Celdas con galgas extensométricas'),
+ ('transistor', 'holter', 'Transferencia', 'Electrónica portátil para el ECG ambulatorio'),
+ ('micro', 'polar', 'Transferencia', 'Procesamiento dentro del monitor de pulso'),
+ ('chip', 'adxl', 'Transferencia', 'Sensor y electrónica integrados en un mismo chip'),
+ ('ccd', 'hawkeye', 'Transferencia', 'Cámaras digitales de alta velocidad'),
+ ('cmos', 'iphone', 'Transferencia', 'La cámara entra al teléfono'),
+ ('liion', 'iphone', 'Transferencia', 'Batería recargable de alta densidad'),
+ ('ble', 'stryd', 'Transferencia', 'Sensores conectados al celular'),
+ ('python', 'dlc', 'Transferencia', 'DeepLabCut está escrito en Python'),
+ ('python', 'opencap', 'Transferencia', 'Procesamiento abierto en Python'),
+ ('cuda', 'alexnet', 'Transferencia', 'Entrenamiento de redes en GPU'),
+ ('eniac', 'turing', 'Transferencia', 'Las computadoras digitales inspiran la pregunta de Turing'),
+ ('pc', 'opta', 'Transferencia', 'Registro de eventos del partido en computadora'),
+]
+
+
 def build():
     ids = {n[0] for n in N} | {p[0] for p in P}
     nodes = []
@@ -504,7 +705,7 @@ def build():
     frontier = ['trionda', 'avatars', 'aipro', 'abs2026', 'refcam', 'apphtn', 'stelo', 'ioc_trust']
     for f in frontier:
         assert f in ids, f
-    return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier)
+    return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier, seasons=SEASONS)
 
 
 if __name__ == '__main__':

@@ -36,6 +36,8 @@ a{color:var(--gold)}
 .lm.big{font-size:15px}
 .lp{font-size:12.5px;color:var(--gold)}
 .lt{font-size:12px;color:var(--mute)}
+.card ul.seas{margin:4px 0 8px;padding-left:0;list-style:none}.card ul.seas li{font-size:12px;margin:5px 0;line-height:1.35}
+.ls{font:600 11px/1.1 Sora,system-ui,sans-serif;opacity:.92;white-space:nowrap}
 .tip{position:fixed;left:0;top:0;padding:6px 10px;border-radius:10px;background:rgba(3,20,29,.94);border:1px solid var(--line);font-size:13.5px;pointer-events:none;max-width:280px}
 .tip em{color:var(--gold);font-style:normal;white-space:nowrap}
 .err{position:fixed;inset:auto 0 45% 0;text-align:center;color:var(--mute);padding:0 24px}
@@ -126,7 +128,7 @@ h1{font:600 clamp(15px,1.6vw,19px)/1.15 Sora,system-ui,sans-serif;margin:0;text-
 </style>
 <div class="top">
   <h1>Océano de tecnologías del deporte</h1>
-  <p class="sub">Medusas = áreas, con tentáculos hasta sus orígenes · medusa central = IA · pulpos dorados = convergencia · profundidad = tiempo, la cima es hoy · sólido verificado, translúcido referenciable, alambre aproximado.</p>
+  <p class="sub">Medusas = áreas, con tentáculos hasta sus orígenes · medusa central = IA con sus primaveras e inviernos · pulpos dorados = convergencia · profundidad = tiempo, la cima es hoy · sólido verificado, translúcido referenciable, alambre aproximado.</p>
 </div>
 <aside class="card" id="card" hidden></aside>
 <div class="bottom" id="dock">
@@ -172,7 +174,7 @@ if(!window.THREE){$('#tank').innerHTML='<p class="err">No se pudo cargar el moto
 else{
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const MOT=reduced?.15:1;
-const R=60,BR=9,BRIA=12,K=42,MAXD=Math.log10(12027);
+const R=66,BR=9,BRIA=12,K=42,MAXD=Math.log10(12027);
 const yOf=yr=>-K*Math.log10(Math.max(1,2027-yr));
 const sToYear=s=>Math.round(2027-Math.pow(10,MAXD*(1-s)));
 const yearToS=yr=>1-Math.log10(Math.max(1,2027-yr))/MAXD;
@@ -249,6 +251,16 @@ const XE=DATA.edges.filter(e=>e.kind==='Impulso IA'||e.kind==='Transferencia'||e
   if(ia){o.dots=[sprite(glowT,IAC,2,.95),sprite(glowT,IAC,2,.95)];o.dots.forEach(s=>scene.add(s))}
   return o});
 
+// estaciones de la IA: anillos de primavera, invierno y deshielo alrededor de la medusa central
+const SCOL={primavera:'#9dffb8',invierno:'#cfeeff',deshielo:'#ffe7a3'},SOP={primavera:.07,invierno:.2,deshielo:.05};
+const SEAS=(DATA.seasons||[]).map((d,i)=>{const yt=yOf(d.b),yb=yOf(d.a),h=Math.max(.6,yt-yb),col=new THREE.Color(SCOL[d.kind]);
+  const g=new THREE.Group();g.position.y=(yt+yb)/2;
+  const cyl=new THREE.Mesh(new THREE.CylinderGeometry(14.5,14.5,h,48,1,true),new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:SOP[d.kind],side:THREE.DoubleSide,depthWrite:false,blending:THREE.AdditiveBlending}));
+  g.add(cyl);
+  [h/2,-h/2].forEach(y=>{const t=new THREE.Mesh(new THREE.TorusGeometry(14.5,d.kind==='invierno'?.22:.1,6,64),new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:d.kind==='invierno'?.85:.45,blending:THREE.AdditiveBlending,depthWrite:false}));t.rotation.x=Math.PI/2;t.position.y=y;g.add(t)});
+  if(d.kind==='invierno'){for(let k=0;k<26;k++){const f=sprite(glowT,col,1.3,.9),an=k/26*Math.PI*2;f.position.set(Math.cos(an)*14.5,(hash(d.name+k)-.5)*h,Math.sin(an)*14.5);g.add(f)}}
+  scene.add(g);return Object.assign({},d,{g,cyl,ym:(yt+yb)/2})});
+
 // pulpo de la frontera: camina por la superficie y siembra lo más nuevo
 const FRONT=DATA.frontier.map(id=>byId[id]);
 const FO=(()=>{
@@ -289,6 +301,7 @@ const mkLb=(cls,txt,col)=>{const d=document.createElement('div');d.className='lb
 AREAS.forEach(a=>a.lb=mkLb('lm'+(a.center?' big':''),a.name,a.color));
 P.forEach(p=>p.lb=mkLb('lp',p.short));
 FO.lb=mkLb('lm big','Pulpo de la frontera · 2024-2026','#ffe1a0');
+SEAS.forEach(z=>z.lb=mkLb('ls',(z.kind==='invierno'?'❄ ':z.kind==='primavera'?'✿ ':'≈ ')+z.name+' · '+z.a+'–'+(z.b>=2026?'hoy':z.b),SCOL[z.kind]));
 AO.lb=mkLb('lm big','Pulpo autómata','#e8d4ff');
 const TICKS=[2020,2010,2000,1980,1950,1900,1800,1500,1000,1,-1000,-3000,-10000].map(t=>({yr:t,y:yOf(t),el:mkLb('lt','— '+(t===1?'año 1':fmt(t,0)))}));
 $('#ticks').innerHTML=[[-10000,'10 000 a. C.',''],[1,'año 1','opt'],[1500,'1500','opt'],[1900,'1900',''],[1980,'1980','opt'],[2010,'2010',''],[2026,'hoy','']].map(([y,l,c])=>`<span class="${c}" style="left:${(yearToS(y)*100).toFixed(1)}%">${l}</span>`).join('');
@@ -296,7 +309,7 @@ $('#techs').innerHTML=ALL.map(n=>`<option value="${esc(n.name)}">`).join('');
 
 const v=new THREE.Vector3(),lv=new THREE.Vector3();let W=1,H=1;
 function scr(p){v.copy(p).project(camera);return(v.z<1&&v.z>-1)?[(v.x+1)/2*W,(1-v.y)/2*H]:null}
-function place(el,p,show,mode){const s=show&&scr(p);if(!s){if(el.style.display!=='none')el.style.display='none';return}if(el.style.display)el.style.display='';el.style.transform=mode==='t'?`translate(${s[0]+8}px,${s[1]}px) translate(0,-50%)`:`translate(${s[0]}px,${s[1]}px) translate(-50%,-100%)`}
+function place(el,p,show,mode){const s=show&&scr(p);if(!s){if(el.style.display!=='none')el.style.display='none';return}if(el.style.display)el.style.display='';el.style.transform=mode==='t'?`translate(${s[0]+8}px,${s[1]}px) translate(0,-50%)`:mode==='tl'?`translate(${s[0]-8}px,${s[1]}px) translate(-100%,-50%)`:`translate(${s[0]}px,${s[1]}px) translate(-50%,-100%)`}
 
 // estado
 const typeOn={p:true,pt:true,pr:true,h:true,n:true,cv:true},evOn={A:true,B:true,C:true};
@@ -341,6 +354,9 @@ function showIA(){
   <div class="bar"><span>Pulpos (convergencia)</span><b>${ppa} de ${pp.length}</b><div class="t"><i style="width:${pp.length?Math.round(ppa/pp.length*100):0}%;background:var(--gold)"></i></div></div></div>
   <p>Dos vías dominan: la visión artificial que nace con AlexNet (2012) y alimenta la captura sin marcadores, el tracking y el arbitraje; y la IA generativa posterior a ChatGPT (2022), que llega a wearables y apps como asesor conversacional.</p>
   <p class="src">Fuera de esta muestra curada, la producción científica también crece: una revisión con 1215 documentos en Scopus describe un aumento exponencial (<a href="https://www.mdpi.com/1660-4601/20/1/173" target="_blank" rel="noopener">Dindorf et al., 2023</a>) y un análisis de 2026 cuenta 5811 publicaciones de IA en deporte entre 2014 y 2024 en Web of Science (<a href="https://scholarworks.boisestate.edu/ijpah/vol5/iss1/174/" target="_blank" rel="noopener">IJPAH, 2026</a>). Las barras cuentan hitos de esta base, no el universo de tecnologías.</p>
+  <h3>Primaveras e inviernos de la IA</h3>
+  <ul class="seas">${SEAS.map(z=>`<li><b style="color:${SCOL[z.kind]}">${z.kind==='invierno'?'❄':z.kind==='primavera'?'✿':'≈'} ${esc(z.name)} · ${z.a}–${z.b>=2026?'hoy':z.b}</b> ${esc(z.desc)}</li>`).join('')}</ul>
+  <p class="src">Los anillos alrededor de la medusa central marcan estas estaciones; las fechas son aproximadas y varían según la fuente.</p>
   <h3>Activa «Modo IA» abajo para ver solo lo que la IA toca.</h3>`;
   card.hidden=false;card.scrollTop=0}
 function showFrontier(){
@@ -373,7 +389,7 @@ const arr=v=>Array.isArray(v)?v.map(x=>String(x)).slice(0,24):[];
 const areaName=n=>n.kind==='n'?A[n.area].name:'Convergencia (pulpo)';
 const brief=n=>({id:n.id,nombre:n.name,anio:n.year,area:areaName(n),linaje:n.kind==='n'?A[n.area].strands[n.strand]:'',evidencia:n.ev,usa_ia:!!n.ai,descripcion:n.desc});
 const STOP=new Set('para con que del las los una uno por sus este esta como entre sobre desde hacia sistema crear integrada integrado sirva sirve explora explorar oceano conecta conectar nuevas nuevo nueva deporte deportes etc'.split(' '));
-const SYN={baropodometr:['presion','plantar','plantilla','pedobarograf','huella'],presion:['presion','plantar','plantilla'],plantar:['plantar','huella','plantilla'],velostat:['velostat','piezorresistiv','bajo costo'],plataforma:['plataforma','fuerza','reaccion del suelo'],fuerza:['fuerza','plataforma','potencia'],imu:['imu','inercial','acelerometr','mems'],inercial:['inercial','acelerometr','imu'],ia:['inteligencia artificial','aprendizaje','redes neuronales','profundo'],datos:['datos','analitica','carga','estadistic'],analisis:['analisis','analitica','datos'],salto:['salto','vuelo','bosco'],marcha:['marcha'],video:['video','camara','sin marcadores'],lesion:['lesion','riesgo']};
+const SYN={baropodometr:['presion','plantar','plantilla','pedobarograf','huella'],presion:['presion','plantar','plantilla'],plantar:['plantar','huella','plantilla'],velostat:['velostat','piezorresistiv','bajo costo'],plataforma:['plataforma','fuerza','reaccion del suelo'],fuerza:['fuerza','plataforma','potencia'],imu:['imu','inercial','acelerometr','mems'],inercial:['inercial','acelerometr','imu'],ia:['inteligencia artificial','aprendizaje','redes neuronales','profundo'],datos:['datos','analitica','carga','estadistic'],analisis:['analisis','analitica','datos'],salto:['salto','vuelo','bosco'],marcha:['marcha'],video:['video','camara','sin marcadores'],lesion:['lesion','riesgo'],fourier:['fourier','espectr','frecuencia'],senal:['senal','muestreo','filtro','espectr'],filtro:['filtro','suavizado','ruido','kalman'],emg:['emg','electromiograf','senal'],electronica:['transistor','circuito','chip','galga','piezoelectric'],sensor:['sensor','galga','piezoelectric','mems'],software:['python','matlab','software','codigo','abierto'],python:['python','codigo'],bluetooth:['bluetooth','inalambric','bateria'],orientacion:['orientacion','kalman','madgwick','imu']};
 function expand(q){const toks=norm(q).split(/[^a-z0-9]+/).filter(t=>t.length>1&&!STOP.has(t));const out=new Set(toks);for(const t of toks)for(const k in SYN)if((t.length>3&&k.startsWith(t.slice(0,6)))||t.startsWith(k))SYN[k].forEach(x=>out.add(x));return[...out]}
 const hayOf=n=>norm(n.name+' '+n.desc+' '+(n.ref||'')+' '+(n.kind==='n'?A[n.area].name+' '+A[n.area].strands[n.strand]:'convergencia '+(n.short||'')));
 function buscar(q,k=10){const toks=expand(q);return ALL.map(n=>{const h=hayOf(n);let s=0;for(const t of toks){if(t==='ia'){if(n.ai)s+=1;continue}if(t.length<3)continue;if(h.includes(t))s+=t.length>5?2:1}if(s)s+=(n.ev==='A'?.4:n.ev==='B'?.2:0)+(n.year>=2010?.3:0);return{n,s}}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,k).map(x=>x.n)}
@@ -631,7 +647,7 @@ function frame(now){
       for(let k=0;k<14;k++){const w=Math.sin(T*1.2+k*.5+f.ang*3)*k*.12*MOT;pts.push(V(fx+Math.cos(f.ang)*w,fy-k/13*f.len,fz+Math.sin(f.ang)*w))}setPts(f.line,pts)}
   }
   for(const p of P){
-    const vis=pulpoOn(p)&&p.links.some(n=>n.vis)&&!(iaMode&&!p.ai);p.shown=vis;p.g.visible=vis;
+    const vis=pulpoOn(p)&&p.arms.some(m=>m.n.vis)&&!(iaMode&&!p.ai);p.shown=vis;p.g.visible=vis;
     p.pos.set(p.bx+Math.sin(T*.23+p.ph)*5*MOT,p.by+Math.sin(T*.4+p.ph)*1.5*MOT,p.bz+Math.cos(T*.19+p.ph*1.3)*5*MOT);
     p.g.position.copy(p.pos);p.g.rotation.y=T*.3+p.ph;
     p.legs.forEach((l,k)=>{l.line.visible=vis;if(!vis)return;const pts=[];for(let j=0;j<8;j++){const r=1.2+j*.45,an=l.ang+T*.3+p.ph+Math.sin(T*1.6+j*.6+k)*.35;pts.push(V(p.pos.x+Math.cos(an)*r,p.pos.y-1.3-j*.55+Math.sin(T*1.3+k)*j*.06,p.pos.z+Math.sin(an)*r))}setPts(l.line,pts)});
@@ -681,6 +697,8 @@ function frame(now){
        const knee=tie?V((body.x+l.foot.x)/2,Math.max(body.y,l.foot.y)+5,(body.z+l.foot.z)/2):V(AO.pos.x+Math.cos(ang)*4,AO.pos.y-3,AO.pos.z+Math.sin(ang)*4);
        setPts(l.line,new THREE.CatmullRomCurve3([body,knee,l.foot.clone()]).getPoints(15))}}
    AO.legs.forEach(l=>{l.line.visible=act});place(AO.lb,lv.set(AO.pos.x,AO.pos.y+6,AO.pos.z),act)}
+  for(const z of SEAS){const on=A.ia.on&&z.a<=curYear;z.g.visible=on;if(!on)continue;z.g.rotation.y=T*.04;
+    z.cyl.material.opacity=SOP[z.kind]*(iaMode?2.2:1)*(z.kind==='invierno'?.8+.2*Math.sin(T*1.5):1)}
   for(const p of PEARLS){const on=curYear>=2026;p.g.visible=on;
     p.pos.set(Math.cos(p.ang+T*.05)*p.rad,bellY+32+p.hy+Math.sin(T+p.ang)*.8,Math.sin(p.ang+T*.05)*p.rad);p.g.position.copy(p.pos);
     for(const t of p.threads){t.line.visible=on;if(!on)continue;
@@ -691,6 +709,7 @@ function frame(now){
   for(const a of AREAS)place(a.lb,lv.set(a.cx,bellY+a.br+(a.center?7:2),a.cz),a.on);
   for(const p of P)place(p.lb,lv.set(p.pos.x,p.pos.y+3.4,p.pos.z),p.shown);
   for(const t of TICKS)place(t.el,lv.set(0,t.y,0),t.yr<=curYear,'t');
+  SEAS.forEach((z,i)=>{const sg=i%2?-1:1;place(z.lb,lv.set(-14.5*sg*Math.sin(az),z.ym,14.5*sg*Math.cos(az)),A.ia.on&&z.a<=curYear&&(z.kind!=='deshielo'||iaMode),i%2?'tl':'t')});
   renderer.render(scene,camera);requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
 }

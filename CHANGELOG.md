@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 5.0.0 · 2026-12-07
+
+- Corrección: los pulpos de convergencia no se mostraban (la condición de visibilidad comparaba identificadores en lugar de nodos).
+- Nueva medusa «Señales y matemática»: cálculo, mínimos cuadrados, Fourier, Nyquist, Shannon, FFT, wavelets, Butterworth, Kalman, Savitzky-Golay, Winter 1974, Woltring y Madgwick.
+- Nueva medusa «Electrónica y cómputo»: Wheatstone, piezoelectricidad, triodo, galga, transistor, circuito integrado, CCD, CMOS, ENIAC, FORTRAN, microprocesador, PC, MATLAB, LabVIEW, Python, R, CUDA, GitHub, web, ion de litio, Bluetooth y BLE.
+- Primaveras e inviernos de la IA como anillos en la medusa central, con nuevos hitos (Lighthill, sistemas expertos, máquinas Lisp, SVM, LSTM, redes de creencia profunda, ImageNet, Nobel 2024).
+- Cinco pulpos históricos sin IA: Marey (1882), ergoespirometría (1973), laboratorio 3D (1990), VFC (1996) y Kinovea (2009).
+- 23 conexiones nuevas de transferencia entre la base técnica y el deporte.
+
 ## 4.0.0 · 2026-12-07
 
 - Pulpo autómata con consigna: explora el océano, ata 8 nodos y registra invenciones con código y ficha.

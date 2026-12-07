@@ -72,6 +72,26 @@
    ]
   },
   {
+   "id": "se",
+   "name": "Señales y matemática",
+   "color": "#a6e36b",
+   "strands": [
+    "Análisis matemático",
+    "Muestreo, información y espectro",
+    "Filtrado y fusión de sensores"
+   ]
+  },
+  {
+   "id": "el",
+   "name": "Electrónica y cómputo",
+   "color": "#cfd8e3",
+   "strands": [
+    "Componentes y sensores",
+    "Computadoras y software",
+    "Conectividad y energía"
+   ]
+  },
+  {
    "id": "ia",
    "name": "Inteligencia artificial",
    "color": "#e8d4ff",
@@ -1890,6 +1910,651 @@
    "desc": "Documento del COI de septiembre de 2026 para un uso responsable de la IA.",
    "ref": "COI, Olympic AI Agenda (documentos)",
    "link": "https://olympics.com/ioc/olympic-ai-agenda"
+  },
+  {
+   "id": "calculo",
+   "year": 1687,
+   "approx": 0,
+   "area": "se",
+   "strand": 0,
+   "type": "h",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cálculo infinitesimal (Leibniz y Newton)",
+   "desc": "Derivadas e integrales: de la posición a la velocidad, la aceleración y el impulso. Base de toda la biomecánica cuantitativa.",
+   "ref": "Leibniz G, Acta Eruditorum 1684; Newton I, Principia 1687",
+   "link": ""
+  },
+  {
+   "id": "gauss",
+   "year": 1809,
+   "approx": 0,
+   "area": "se",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Mínimos cuadrados (Gauss)",
+   "desc": "Ajustar modelos a datos con error: calibración de sensores, regresión y modelos de rendimiento.",
+   "ref": "Gauss CF, Theoria motus corporum coelestium, 1809",
+   "link": ""
+  },
+  {
+   "id": "fourier",
+   "year": 1822,
+   "approx": 0,
+   "area": "se",
+   "strand": 0,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Análisis de Fourier",
+   "desc": "Toda señal se puede descomponer en senos y cosenos: nace el análisis en frecuencia de la marcha, el EMG o la frecuencia cardíaca.",
+   "ref": "Fourier J, Théorie analytique de la chaleur, 1822",
+   "link": ""
+  },
+  {
+   "id": "nyquist",
+   "year": 1928,
+   "approx": 0,
+   "area": "se",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Criterio de muestreo (Nyquist)",
+   "desc": "Hay que muestrear al menos al doble de la frecuencia de la señal para no perder información; define a cuántos Hz grabar video, fuerza o IMU.",
+   "ref": "Nyquist H, Trans AIEE 1928;47:617-644",
+   "link": "https://doi.org/10.1109/T-AIEE.1928.5055024"
+  },
+  {
+   "id": "shannon",
+   "year": 1948,
+   "approx": 0,
+   "area": "se",
+   "strand": 1,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Teoría de la información (Shannon)",
+   "desc": "Formaliza la información, el ruido y la transmisión digital; base de la telemetría y de los sensores digitales.",
+   "ref": "Shannon CE, Bell Syst Tech J 1948;27:379-423",
+   "link": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+  },
+  {
+   "id": "fft",
+   "year": 1965,
+   "approx": 0,
+   "area": "se",
+   "strand": 1,
+   "type": "p",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Transformada rápida de Fourier (FFT)",
+   "desc": "Cooley y Tukey bajan el costo del espectro de N² a N·log N operaciones: el análisis en frecuencia se vuelve rutina en la computadora.",
+   "ref": "Cooley JW, Tukey JW, Math Comp 1965;19:297-301",
+   "link": "https://doi.org/10.1090/S0025-5718-1965-0178586-1"
+  },
+  {
+   "id": "wavelet",
+   "year": 1988,
+   "approx": 0,
+   "area": "se",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Ondículas (wavelets) de Daubechies",
+   "desc": "Análisis tiempo-frecuencia para señales que cambian: EMG en fatiga, eventos de la marcha, impactos.",
+   "ref": "Daubechies I, Commun Pure Appl Math 1988;41:909-996",
+   "link": "https://doi.org/10.1002/cpa.3160410705"
+  },
+  {
+   "id": "butterworth",
+   "year": 1930,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Filtro Butterworth",
+   "desc": "Filtro de respuesta plana en la banda de paso; su versión digital es el estándar para limpiar señales en biomecánica.",
+   "ref": "Butterworth S, Wireless Engineer 1930;7:536-541",
+   "link": ""
+  },
+  {
+   "id": "kalman",
+   "year": 1960,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Filtro de Kalman",
+   "desc": "Combina un modelo y mediciones ruidosas para estimar el estado de un sistema; base de la navegación GPS y de la fusión de sensores inerciales.",
+   "ref": "Kalman RE, J Basic Eng 1960;82:35-45",
+   "link": "https://doi.org/10.1115/1.3662552"
+  },
+  {
+   "id": "savgol",
+   "year": 1964,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Suavizado Savitzky-Golay",
+   "desc": "Ajuste polinómico local para suavizar y derivar señales sin aplanar sus picos.",
+   "ref": "Savitzky A, Golay MJE, Anal Chem 1964;36:1627-1639",
+   "link": "https://doi.org/10.1021/ac60214a047"
+  },
+  {
+   "id": "winter74",
+   "year": 1974,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Ruido en la cinemática (Winter, Sidwall y Hobson)",
+   "desc": "Filtro digital Butterworth de 2.º orden con corte en 6 Hz para limpiar las coordenadas antes de derivar velocidad y aceleración; fija la práctica en biomecánica.",
+   "ref": "Winter DA, Sidwall HG, Hobson DA, J Biomech 1974;7:157-159",
+   "link": "https://doi.org/10.1016/0021-9290(74)90056-6"
+  },
+  {
+   "id": "woltring",
+   "year": 1986,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Splines con validación cruzada (Woltring, GCVSPL)",
+   "desc": "Suavizado y derivación de datos biomecánicos con elección objetiva del grado de suavizado.",
+   "ref": "Woltring HJ, Adv Eng Softw 1986;8:104-113",
+   "link": ""
+  },
+  {
+   "id": "madgwick",
+   "year": 2011,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Filtro de orientación de Madgwick",
+   "desc": "Estima la orientación de una IMU con muy poco cálculo; su precisión iguala a la de un filtro de Kalman comercial.",
+   "ref": "Madgwick SOH, Harrison AJL, Vaidyanathan R, IEEE ICORR 2011",
+   "link": "https://doi.org/10.1109/ICORR.2011.5975346"
+  },
+  {
+   "id": "wheatstone",
+   "year": 1843,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Puente de Wheatstone",
+   "desc": "Circuito que detecta cambios mínimos de resistencia; el corazón de las celdas de carga con galgas.",
+   "ref": "Wheatstone C, Phil Trans R Soc 1843",
+   "link": ""
+  },
+  {
+   "id": "curie",
+   "year": 1880,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Efecto piezoeléctrico (hermanos Curie)",
+   "desc": "Algunos cristales generan carga eléctrica al comprimirse; base de las plataformas de fuerza de cuarzo.",
+   "ref": "Curie J, Curie P, 1880",
+   "link": ""
+  },
+  {
+   "id": "triodo",
+   "year": 1906,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "pt",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Tubo de vacío triodo",
+   "desc": "Primer amplificador electrónico; permite registrar señales biológicas débiles.",
+   "ref": "De Forest L, audión, 1906",
+   "link": ""
+  },
+  {
+   "id": "galga",
+   "year": 1938,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "pt",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Galga extensométrica",
+   "desc": "Resistencia que cambia al deformarse; mide fuerza en celdas de carga, dinamómetros y plataformas.",
+   "ref": "Simmons EE; Ruge AC, 1938",
+   "link": ""
+  },
+  {
+   "id": "transistor",
+   "year": 1947,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "h",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Transistor (Bell Labs)",
+   "desc": "Bardeen, Brattain y Shockley reemplazan el tubo de vacío: electrónica pequeña, de bajo consumo y portátil.",
+   "ref": "Bardeen J, Brattain WH, Phys Rev 1948;74:230-231",
+   "link": "https://doi.org/10.1103/PhysRev.74.230"
+  },
+  {
+   "id": "chip",
+   "year": 1958,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "pt",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Circuito integrado",
+   "desc": "Kilby (1958) y Noyce (1959) integran varios componentes en un chip; empieza la miniaturización.",
+   "ref": "Kilby JS, Texas Instruments, 1958",
+   "link": ""
+  },
+  {
+   "id": "ccd",
+   "year": 1969,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Sensor de imagen CCD",
+   "desc": "Boyle y Smith inventan el dispositivo de carga acoplada: la imagen se vuelve digital.",
+   "ref": "Boyle WS, Smith GE, Bell Labs, 1969",
+   "link": ""
+  },
+  {
+   "id": "cmos",
+   "year": 1993,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Sensor de imagen CMOS de píxel activo",
+   "desc": "Cámaras baratas y de bajo consumo en un solo chip; llegan a celulares y cámaras deportivas.",
+   "ref": "Fossum ER, JPL/NASA, 1993",
+   "link": ""
+  },
+  {
+   "id": "eniac",
+   "year": 1945,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "ENIAC",
+   "desc": "Una de las primeras computadoras electrónicas de propósito general.",
+   "ref": "Universidad de Pensilvania, 1945",
+   "link": ""
+  },
+  {
+   "id": "fortran",
+   "year": 1957,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "FORTRAN",
+   "desc": "Primer lenguaje de alto nivel de uso amplio para cálculo científico; en él se programan los primeros análisis biomecánicos.",
+   "ref": "IBM, 1957",
+   "link": ""
+  },
+  {
+   "id": "micro",
+   "year": 1971,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Microprocesador Intel 4004",
+   "desc": "Una computadora en un chip: instrumentos y monitores con procesamiento propio.",
+   "ref": "Intel, 1971",
+   "link": ""
+  },
+  {
+   "id": "pc",
+   "year": 1981,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Computadora personal (IBM PC)",
+   "desc": "La computadora llega al laboratorio y al club; el análisis de datos deja de depender de centros de cómputo.",
+   "ref": "IBM, 1981",
+   "link": ""
+  },
+  {
+   "id": "matlab",
+   "year": 1984,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "MATLAB",
+   "desc": "Entorno de cálculo matricial que se vuelve estándar para procesar señales de fuerza, EMG e IMU.",
+   "ref": "MathWorks, 1984",
+   "link": ""
+  },
+  {
+   "id": "labview",
+   "year": 1986,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "LabVIEW",
+   "desc": "Programación gráfica para adquirir datos de sensores en el laboratorio.",
+   "ref": "National Instruments, 1986",
+   "link": ""
+  },
+  {
+   "id": "python",
+   "year": 1991,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Python",
+   "desc": "Lenguaje abierto que, con NumPy, SciPy y pandas, domina hoy el análisis de datos deportivos y la IA.",
+   "ref": "van Rossum G, 1991",
+   "link": ""
+  },
+  {
+   "id": "rlang",
+   "year": 2000,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "R 1.0",
+   "desc": "Lenguaje estadístico libre; base de muchos análisis de carga, lesión y rendimiento.",
+   "ref": "R Core Team, versión 1.0, 2000",
+   "link": ""
+  },
+  {
+   "id": "cuda",
+   "year": 2007,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cómputo en GPU (CUDA)",
+   "desc": "Programar tarjetas gráficas para cálculo masivo hace posible entrenar redes profundas.",
+   "ref": "NVIDIA, 2007",
+   "link": ""
+  },
+  {
+   "id": "github",
+   "year": 2008,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "GitHub y la ciencia abierta",
+   "desc": "Código y datos versionados y compartidos; OpenSim, OpenPose y este océano viven en repositorios abiertos.",
+   "ref": "GitHub, 2008",
+   "link": "https://github.com/sbravoc2000/oceano-tecnologias-deporte"
+  },
+  {
+   "id": "www",
+   "year": 1991,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "World Wide Web",
+   "desc": "La web permite compartir datos, videos y resultados deportivos al instante.",
+   "ref": "Berners-Lee T, CERN, 1991",
+   "link": ""
+  },
+  {
+   "id": "liion",
+   "year": 1991,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Batería de ion de litio",
+   "desc": "Energía densa y recargable para relojes, GPS y sensores que duran todo un entrenamiento.",
+   "ref": "Sony, 1991",
+   "link": ""
+  },
+  {
+   "id": "bluetooth",
+   "year": 1999,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Bluetooth 1.0",
+   "desc": "Estándar inalámbrico de corto alcance para enlazar sensores y teléfonos.",
+   "ref": "Bluetooth SIG, 1999",
+   "link": ""
+  },
+  {
+   "id": "ble",
+   "year": 2010,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Bluetooth de bajo consumo (4.0)",
+   "desc": "Sensores de frecuencia cardíaca, potencia e IMU conectados al celular con baterías de botón.",
+   "ref": "Bluetooth SIG, 2010",
+   "link": ""
+  },
+  {
+   "id": "lighthill",
+   "year": 1973,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Informe Lighthill: llega el primer invierno",
+   "desc": "Informe al Science Research Council británico muy crítico con la IA; le siguen recortes en el Reino Unido y en DARPA (1974).",
+   "ref": "Lighthill J, Artificial Intelligence: A General Survey, 1973",
+   "link": ""
+  },
+  {
+   "id": "expertos",
+   "year": 1980,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Sistemas expertos: segunda primavera",
+   "desc": "Programas de reglas para dominios acotados (como XCON) reactivan la inversión en IA.",
+   "ref": "McDermott J, R1/XCON, 1980",
+   "link": ""
+  },
+  {
+   "id": "lisp87",
+   "year": 1987,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Colapso de las máquinas Lisp: segundo invierno",
+   "desc": "Cae el mercado de los sistemas expertos y de su hardware especializado.",
+   "ref": "Historia de la IA; colapso del mercado en 1987",
+   "link": ""
+  },
+  {
+   "id": "svm",
+   "year": 1995,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Máquinas de vectores de soporte",
+   "desc": "Clasificadores estadísticos robustos; muy usados para reconocer actividades con acelerómetros.",
+   "ref": "Cortes C, Vapnik V, Mach Learn 1995;20:273-297",
+   "link": "https://doi.org/10.1007/BF00994018"
+  },
+  {
+   "id": "lstm",
+   "year": 1997,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Redes LSTM",
+   "desc": "Redes recurrentes con memoria de largo plazo, aptas para series temporales de sensores.",
+   "ref": "Hochreiter S, Schmidhuber J, Neural Comput 1997;9:1735-1780",
+   "link": "https://doi.org/10.1162/neco.1997.9.8.1735"
+  },
+  {
+   "id": "dbn",
+   "year": 2006,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Redes de creencia profunda (Hinton)",
+   "desc": "El preentrenamiento por capas reaviva las redes profundas antes de AlexNet.",
+   "ref": "Hinton GE, Osindero S, Teh YW, Neural Comput 2006;18:1527-1554",
+   "link": "https://doi.org/10.1162/neco.2006.18.7.1527"
+  },
+  {
+   "id": "imagenet",
+   "year": 2009,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "ImageNet",
+   "desc": "Gran base de imágenes etiquetadas para entrenar y comparar la visión artificial.",
+   "ref": "Deng J et al., CVPR 2009",
+   "link": ""
+  },
+  {
+   "id": "nobel24",
+   "year": 2024,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Nobel de Física para Hopfield y Hinton",
+   "desc": "Reconoce a las redes neuronales artificiales que sostienen el aprendizaje automático.",
+   "ref": "Premio Nobel de Física 2024",
+   "link": "https://www.nobelprize.org/prizes/physics/2024/summary/"
   }
  ],
  "pulpos": [
@@ -2030,6 +2695,92 @@
    "desc": "Cinemática y dinámica 3D desde videos de smartphones con aprendizaje profundo y OpenSim.",
    "ref": "Uhlrich SD et al., PLoS Comput Biol 2023;19:e1011462",
    "link": "https://doi.org/10.1371/journal.pcbi.1011462"
+  },
+  {
+   "id": "estacionmarey",
+   "year": 1882,
+   "approx": 1,
+   "links": [
+    "marey",
+    "pedobaro",
+    "rieussec"
+   ],
+   "name": "Estación fisiológica de Marey",
+   "short": "Estación de Marey",
+   "ev": "B",
+   "ai": 0,
+   "desc": "Marey reúne cronofotografía, registro de presiones del pie y cronometría para estudiar la locomoción en París.",
+   "ref": "Marey EJ, Le mouvement, 1894",
+   "link": ""
+  },
+  {
+   "id": "ergoespiro",
+   "year": 1973,
+   "approx": 0,
+   "links": [
+    "douglas",
+    "hill",
+    "transistor"
+   ],
+   "name": "Ergoespirometría respiración a respiración",
+   "short": "Ergoespirometría",
+   "ev": "A",
+   "ai": 0,
+   "desc": "Analizadores rápidos de gases y una computadora en línea calculan el intercambio gaseoso en cada respiración durante la prueba de esfuerzo.",
+   "ref": "Beaver WL, Wasserman K, Whipp BJ, J Appl Physiol 1973;34:128-132",
+   "link": "https://doi.org/10.1152/jappl.1973.34.1.128"
+  },
+  {
+   "id": "gaitlab",
+   "year": 1990,
+   "approx": 0,
+   "links": [
+    "vicon",
+    "amti",
+    "winter74",
+    "pc"
+   ],
+   "name": "Laboratorio de análisis de movimiento 3D",
+   "short": "Laboratorio 3D",
+   "ev": "B",
+   "ai": 0,
+   "desc": "Cámaras infrarrojas, plataformas de fuerza, filtrado digital y computadora personal se integran con un protocolo de marcadores (Helen Hayes) para calcular cinemática y cinética articular.",
+   "ref": "Kadaba MP, Ramakrishnan HK, Wootten ME, J Orthop Res 1990;8:383-392",
+   "link": "https://doi.org/10.1002/jor.1100080310"
+  },
+  {
+   "id": "vfc",
+   "year": 1996,
+   "approx": 0,
+   "links": [
+    "holter",
+    "fft",
+    "polar"
+   ],
+   "name": "Variabilidad de la frecuencia cardíaca (VFC)",
+   "short": "VFC",
+   "ev": "A",
+   "ai": 0,
+   "desc": "ECG continuo o pulsómetro más análisis espectral; la guía de 1996 estandariza las bandas de frecuencia. Hoy orienta la recuperación del deportista.",
+   "ref": "Task Force ESC/NASPE, Circulation 1996;93:1043-1065",
+   "link": "https://doi.org/10.1161/01.CIR.93.5.1043"
+  },
+  {
+   "id": "kinovea",
+   "year": 2009,
+   "approx": 1,
+   "links": [
+    "replay",
+    "muybridge",
+    "pc"
+   ],
+   "name": "Kinovea: análisis de video libre",
+   "short": "Kinovea",
+   "ev": "C",
+   "ai": 0,
+   "desc": "Software libre para medir ángulos, tiempos y trayectorias en video, en la cancha y en el laboratorio.",
+   "ref": "Kinovea, software libre; fecha aproximada",
+   "link": "https://www.kinovea.org"
   }
  ],
  "edges": [
@@ -2644,7 +3395,35 @@
   },
   {
    "src": "dartmouth",
+   "dst": "lighthill",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "lighthill",
+   "dst": "expertos",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "expertos",
+   "dst": "lisp87",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "lisp87",
    "dst": "deepblue",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "deepblue",
+   "dst": "nobel24",
    "kind": "Evolución",
    "note": "Mismo linaje: Fundamentos",
    "ev": "B"
@@ -2658,6 +3437,20 @@
   },
   {
    "src": "backprop",
+   "dst": "svm",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "svm",
+   "dst": "lstm",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "lstm",
    "dst": "rf",
    "kind": "Evolución",
    "note": "Mismo linaje: Aprendizaje automático y profundo",
@@ -2665,6 +3458,20 @@
   },
   {
    "src": "rf",
+   "dst": "dbn",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "dbn",
+   "dst": "imagenet",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "imagenet",
    "dst": "alexnet",
    "kind": "Evolución",
    "note": "Mismo linaje: Aprendizaje automático y profundo",
@@ -2697,6 +3504,209 @@
    "kind": "Evolución",
    "note": "Mismo linaje: IA generativa y gobernanza",
    "ev": "A"
+  },
+  {
+   "src": "calculo",
+   "dst": "gauss",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Análisis matemático",
+   "ev": "B"
+  },
+  {
+   "src": "gauss",
+   "dst": "fourier",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Análisis matemático",
+   "ev": "B"
+  },
+  {
+   "src": "nyquist",
+   "dst": "shannon",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Muestreo, información y espectro",
+   "ev": "B"
+  },
+  {
+   "src": "shannon",
+   "dst": "fft",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Muestreo, información y espectro",
+   "ev": "B"
+  },
+  {
+   "src": "fft",
+   "dst": "wavelet",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Muestreo, información y espectro",
+   "ev": "B"
+  },
+  {
+   "src": "butterworth",
+   "dst": "kalman",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "kalman",
+   "dst": "savgol",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "savgol",
+   "dst": "winter74",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "winter74",
+   "dst": "woltring",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "woltring",
+   "dst": "madgwick",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "wheatstone",
+   "dst": "curie",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "curie",
+   "dst": "triodo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "triodo",
+   "dst": "galga",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "galga",
+   "dst": "transistor",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "transistor",
+   "dst": "chip",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "chip",
+   "dst": "ccd",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "ccd",
+   "dst": "cmos",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "eniac",
+   "dst": "fortran",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "fortran",
+   "dst": "micro",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "micro",
+   "dst": "pc",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "pc",
+   "dst": "matlab",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "matlab",
+   "dst": "labview",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "labview",
+   "dst": "python",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "python",
+   "dst": "rlang",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "rlang",
+   "dst": "cuda",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "cuda",
+   "dst": "github",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "www",
+   "dst": "liion",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "bluetooth",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
+  },
+  {
+   "src": "bluetooth",
+   "dst": "ble",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
   },
   {
    "src": "gps",
@@ -2879,6 +3889,118 @@
    "kind": "Convergencia",
    "note": "Integra en OpenCap",
    "ev": "A"
+  },
+  {
+   "src": "marey",
+   "dst": "estacionmarey",
+   "kind": "Convergencia",
+   "note": "Integra en Estación de Marey",
+   "ev": "B"
+  },
+  {
+   "src": "pedobaro",
+   "dst": "estacionmarey",
+   "kind": "Convergencia",
+   "note": "Integra en Estación de Marey",
+   "ev": "B"
+  },
+  {
+   "src": "rieussec",
+   "dst": "estacionmarey",
+   "kind": "Convergencia",
+   "note": "Integra en Estación de Marey",
+   "ev": "B"
+  },
+  {
+   "src": "douglas",
+   "dst": "ergoespiro",
+   "kind": "Convergencia",
+   "note": "Integra en Ergoespirometría",
+   "ev": "B"
+  },
+  {
+   "src": "hill",
+   "dst": "ergoespiro",
+   "kind": "Convergencia",
+   "note": "Integra en Ergoespirometría",
+   "ev": "B"
+  },
+  {
+   "src": "transistor",
+   "dst": "ergoespiro",
+   "kind": "Convergencia",
+   "note": "Integra en Ergoespirometría",
+   "ev": "B"
+  },
+  {
+   "src": "vicon",
+   "dst": "gaitlab",
+   "kind": "Convergencia",
+   "note": "Integra en Laboratorio 3D",
+   "ev": "B"
+  },
+  {
+   "src": "amti",
+   "dst": "gaitlab",
+   "kind": "Convergencia",
+   "note": "Integra en Laboratorio 3D",
+   "ev": "B"
+  },
+  {
+   "src": "winter74",
+   "dst": "gaitlab",
+   "kind": "Convergencia",
+   "note": "Integra en Laboratorio 3D",
+   "ev": "B"
+  },
+  {
+   "src": "pc",
+   "dst": "gaitlab",
+   "kind": "Convergencia",
+   "note": "Integra en Laboratorio 3D",
+   "ev": "B"
+  },
+  {
+   "src": "holter",
+   "dst": "vfc",
+   "kind": "Convergencia",
+   "note": "Integra en VFC",
+   "ev": "A"
+  },
+  {
+   "src": "fft",
+   "dst": "vfc",
+   "kind": "Convergencia",
+   "note": "Integra en VFC",
+   "ev": "A"
+  },
+  {
+   "src": "polar",
+   "dst": "vfc",
+   "kind": "Convergencia",
+   "note": "Integra en VFC",
+   "ev": "A"
+  },
+  {
+   "src": "replay",
+   "dst": "kinovea",
+   "kind": "Convergencia",
+   "note": "Integra en Kinovea",
+   "ev": "C"
+  },
+  {
+   "src": "muybridge",
+   "dst": "kinovea",
+   "kind": "Convergencia",
+   "note": "Integra en Kinovea",
+   "ev": "C"
+  },
+  {
+   "src": "pc",
+   "dst": "kinovea",
+   "kind": "Convergencia",
+   "note": "Integra en Kinovea",
+   "ev": "C"
   },
   {
    "src": "rf",
@@ -3145,6 +4267,167 @@
    "kind": "Regulación",
    "note": "Marco de gobernanza de la IA",
    "ev": "A"
+  },
+  {
+   "src": "fourier",
+   "dst": "fft",
+   "kind": "Transferencia",
+   "note": "La serie de Fourier se vuelve algoritmo de computadora",
+   "ev": "B"
+  },
+  {
+   "src": "fft",
+   "dst": "winter74",
+   "kind": "Transferencia",
+   "note": "Análisis espectral para elegir la frecuencia de corte",
+   "ev": "A"
+  },
+  {
+   "src": "butterworth",
+   "dst": "winter74",
+   "kind": "Transferencia",
+   "note": "El filtro Butterworth digital llega a la cinemática",
+   "ev": "B"
+  },
+  {
+   "src": "nyquist",
+   "dst": "vicon",
+   "kind": "Transferencia",
+   "note": "Frecuencia de muestreo de las cámaras",
+   "ev": "B"
+  },
+  {
+   "src": "calculo",
+   "dst": "elftman",
+   "kind": "Transferencia",
+   "note": "Derivar posiciones para obtener fuerzas y momentos",
+   "ev": "B"
+  },
+  {
+   "src": "calculo",
+   "dst": "villarreal",
+   "kind": "Transferencia",
+   "note": "Trabajo mecánico calculado con la mecánica clásica",
+   "ev": "B"
+  },
+  {
+   "src": "gauss",
+   "dst": "banister",
+   "kind": "Transferencia",
+   "note": "Ajuste del modelo de rendimiento por mínimos cuadrados",
+   "ev": "B"
+  },
+  {
+   "src": "kalman",
+   "dst": "gps",
+   "kind": "Transferencia",
+   "note": "Filtro de Kalman en los receptores de navegación",
+   "ev": "B"
+  },
+  {
+   "src": "kalman",
+   "dst": "xsens",
+   "kind": "Transferencia",
+   "note": "Fusión sensorial para estimar la orientación",
+   "ev": "B"
+  },
+  {
+   "src": "curie",
+   "dst": "kistler",
+   "kind": "Transferencia",
+   "note": "Cristales de cuarzo piezoeléctricos",
+   "ev": "B"
+  },
+  {
+   "src": "galga",
+   "dst": "amti",
+   "kind": "Transferencia",
+   "note": "Celdas con galgas extensométricas",
+   "ev": "B"
+  },
+  {
+   "src": "transistor",
+   "dst": "holter",
+   "kind": "Transferencia",
+   "note": "Electrónica portátil para el ECG ambulatorio",
+   "ev": "B"
+  },
+  {
+   "src": "micro",
+   "dst": "polar",
+   "kind": "Transferencia",
+   "note": "Procesamiento dentro del monitor de pulso",
+   "ev": "B"
+  },
+  {
+   "src": "chip",
+   "dst": "adxl",
+   "kind": "Transferencia",
+   "note": "Sensor y electrónica integrados en un mismo chip",
+   "ev": "B"
+  },
+  {
+   "src": "ccd",
+   "dst": "hawkeye",
+   "kind": "Transferencia",
+   "note": "Cámaras digitales de alta velocidad",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "iphone",
+   "kind": "Transferencia",
+   "note": "La cámara entra al teléfono",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "iphone",
+   "kind": "Transferencia",
+   "note": "Batería recargable de alta densidad",
+   "ev": "B"
+  },
+  {
+   "src": "ble",
+   "dst": "stryd",
+   "kind": "Transferencia",
+   "note": "Sensores conectados al celular",
+   "ev": "C"
+  },
+  {
+   "src": "python",
+   "dst": "dlc",
+   "kind": "Transferencia",
+   "note": "DeepLabCut está escrito en Python",
+   "ev": "B"
+  },
+  {
+   "src": "python",
+   "dst": "opencap",
+   "kind": "Transferencia",
+   "note": "Procesamiento abierto en Python",
+   "ev": "B"
+  },
+  {
+   "src": "cuda",
+   "dst": "alexnet",
+   "kind": "Transferencia",
+   "note": "Entrenamiento de redes en GPU",
+   "ev": "B"
+  },
+  {
+   "src": "eniac",
+   "dst": "turing",
+   "kind": "Transferencia",
+   "note": "Las computadoras digitales inspiran la pregunta de Turing",
+   "ev": "B"
+  },
+  {
+   "src": "pc",
+   "dst": "opta",
+   "kind": "Transferencia",
+   "note": "Registro de eventos del partido en computadora",
+   "ev": "B"
   }
  ],
  "frontier": [
@@ -3156,5 +4439,49 @@
   "apphtn",
   "stelo",
   "ioc_trust"
+ ],
+ "seasons": [
+  {
+   "kind": "primavera",
+   "a": 1956,
+   "b": 1973,
+   "name": "Primera primavera",
+   "desc": "De Dartmouth al optimismo simbólico: programas que prueban teoremas y juegan damas."
+  },
+  {
+   "kind": "invierno",
+   "a": 1974,
+   "b": 1980,
+   "name": "Primer invierno",
+   "desc": "Tras el informe Lighthill (1973) y los recortes de DARPA (1974) cae el financiamiento."
+  },
+  {
+   "kind": "primavera",
+   "a": 1980,
+   "b": 1987,
+   "name": "Segunda primavera",
+   "desc": "Auge de los sistemas expertos y del proyecto japonés de Quinta Generación."
+  },
+  {
+   "kind": "invierno",
+   "a": 1987,
+   "b": 1993,
+   "name": "Segundo invierno",
+   "desc": "Colapsa el mercado de las máquinas Lisp y de los sistemas expertos."
+  },
+  {
+   "kind": "deshielo",
+   "a": 1993,
+   "b": 2011,
+   "name": "Deshielo estadístico",
+   "desc": "Aprendizaje automático estadístico (SVM, bosques aleatorios), Deep Blue, más datos y más cómputo."
+  },
+  {
+   "kind": "primavera",
+   "a": 2012,
+   "b": 2026,
+   "name": "Gran primavera actual",
+   "desc": "El aprendizaje profundo (AlexNet, 2012) y la IA generativa (2022) llegan al deporte."
+  }
  ]
 }
