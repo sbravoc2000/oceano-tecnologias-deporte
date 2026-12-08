@@ -1,6 +1,6 @@
 # Océano de tecnologías del deporte
 
-Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el arco y la sandalia griega hasta 2026. Cada área es una medusa cuyos tentáculos bajan hasta sus orígenes; la inteligencia artificial es una medusa central que muestra hacia dónde se extiende; los pulpos dorados representan tecnologías que combinan varias áreas. Un **pulpo autómata** recibe una consigna, explora el océano, ata 8 tecnologías y propone una invención que queda registrada con un código y una ficha.
+Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el arco y la sandalia griega hasta 2026. Cada área del deporte es una medusa cuyos tentáculos bajan hasta sus orígenes. En el centro, la inteligencia artificial, las señales y la matemática, y la electrónica y el cómputo forman un **núcleo en triple hélice**. Los pulpos se ordenan por altura: los **pulpos dorados de innovación** en la profundidad, el **pulpo de la frontera** en la cima, el **pulpo autómata** encima (analiza en permanencia y crea nodos superiores, siempre con IA) y el **pulpo con consigna** más arriba (inventa según la misión que le des). Todo lo que inventan queda registrado con un código y una ficha.
 
 **Ver el océano:** https://sbravoc2000.github.io/oceano-tecnologias-deporte/
 
@@ -11,28 +11,29 @@ Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el a
 | Elemento | Significado |
 |---|---|
 | Profundidad | Tiempo en escala logarítmica: la superficie (la cima) es hoy; el fondo, 10 000 a. C. |
-| Medusa | Un área tecnológica; cada tentáculo es un linaje |
-| Medusa central | Inteligencia artificial; sus brazos violetas llegan a las tecnologías que la usan y sus anillos marcan primaveras (✿) e inviernos (❄) |
-| Pulpo dorado | Tecnología de convergencia que integra varias áreas |
-| Pulpo de la frontera | Camina por la cima y siembra las tecnologías de 2024-2026 |
-| Pulpo autómata | Agente que, con una consigna, ata 8 nodos e inventa una aplicación |
-| Perla | Invención registrada, atada a sus 8 nodos |
+| Medusa | Un área del deporte; cada tentáculo es un linaje |
+| Núcleo en triple hélice | Tres hebras entrelazadas: inteligencia artificial, señales y matemática, electrónica y cómputo; los peldaños unen las tres bases técnicas. Sus brazos violetas llegan a las tecnologías que usan IA y sus anillos marcan las primaveras (✿) e inviernos (❄) de la IA |
+| Pulpo dorado (profundidad) | Pulpo de innovación: tecnología de convergencia que integra varias áreas |
+| Pulpo de la frontera (cima) | Faro de cristal que camina por la superficie y siembra las tecnologías de 2024-2026 |
+| Pulpo autómata (sobre la cima) | Analiza en permanencia (solo se enciende o apaga), siempre incluye IA y registra nodos superiores con código AUT |
+| Pulpo con consigna (lo más alto) | Recibe una misión, ata 8 nodos e inventa una aplicación con código PUL |
+| Perla o cristal | Nodo superior: invención registrada (perla = consigna; cristal violeta = autómata), en niveles por encima de la cima |
 | Forma del nodo | ● paper · ◆ patente · ■ producto · ▲ hito histórico · ⬢ norma o política |
 | Aspecto del nodo | Sólido = evidencia A · translúcido = evidencia B · alambre = evidencia C |
 
-Controles: arrastrar para girar; ▲ ▼ o las flechas del teclado para subir y bajar; rueda o pellizco para acercar; ▶ para recorrer la historia; **Lo más nuevo** para ir a la cima; **Impacto IA** para ver la penetración de la IA por área.
+Controles: arrastrar para girar; ▲ ▼ o las flechas del teclado para subir y bajar; rueda o pellizco para acercar; ▶ para recorrer la historia; **Cima** para ver los pulpos de arriba; **Autómata** para encender o apagar el pulpo autómata; **Registro** para ver y exportar las invenciones; **Lo más nuevo** para ir a la frontera; **Impacto IA** para ver la penetración de la IA por área. Las etiquetas que chocarían entre sí o con los paneles se ocultan automáticamente.
 
 ## Base de datos
 
-Versión 5: **163 tecnologías, 13 pulpos de convergencia y 235 conexiones** en 10 áreas (equipamiento y calzado; imagen y cinemática; cinética y fuerza, incluida presión plantar y baropodometría; fisiología; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica; señales y matemática; electrónica y cómputo; inteligencia artificial).
+Versión 6: **486 tecnologías, 22 pulpos de innovación y 633 conexiones** en 10 áreas: siete del deporte (equipamiento y calzado; imagen y cinemática; cinética y fuerza, con presión plantar y baropodometría; fisiología, con un linaje nuevo de músculo y electromiografía; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica, con un linaje de normas, ética y ciencia abierta) y tres del núcleo técnico (señales y matemática, con estadística y medición; electrónica y cómputo; inteligencia artificial, con normas y regulación). La versión 6 casi triplica la base de la versión 5 (163 tecnologías): las normas pasan de 9 a 48 y las patentes de 6 a 12.
 
-Las medusas de **señales y matemática** (del cálculo y Fourier a la FFT, el filtro de Kalman, el filtrado de Winter y el filtro de Madgwick) y de **electrónica y cómputo** (del piezoeléctrico y el transistor al microprocesador, Python, la GPU y el Bluetooth de bajo consumo) muestran la base técnica sobre la que se construyeron las tecnologías del deporte. Los anillos alrededor de la medusa de IA marcan sus **primaveras e inviernos** (1956-1973, 1974-1980, 1980-1987, 1987-1993, 1993-2011 y 2012-hoy; fechas aproximadas). Los pulpos dorados ahora también aparecen en la profundidad: la estación fisiológica de Marey (1882), la ergoespirometría respiración a respiración (1973), el laboratorio de movimiento 3D (1990), la variabilidad de la frecuencia cardíaca (1996) y Kinovea (2009).
+Las primaveras e inviernos de la IA van de 1956-1973, 1974-1980, 1980-1987 y 1987-1993 a 1993-2011 y 2012-hoy (fechas aproximadas). Los pulpos de innovación aparecen desde 1882 (estación fisiológica de Marey) hasta 2020, con la esgrima eléctrica de 1936, la telemetría del ECG, el isocinético, el laboratorio 3D, la VFC, Kinovea, Next Gen Stats, Statcast y la línea de gol del Mundial 2014.
 
 | Nivel de evidencia | Criterio | Nodos |
 |---|---|---|
-| A · verificada | Fuente primaria o institucional consultada (DOI, nota oficial de empresa, federación u organismo) | 60 |
-| B · referenciable | Hito establecido con referencia citada, no re-verificado en línea | 56 |
-| C · aproximada | Fecha o atribución estimada; requiere verificación | 12 |
+| A · verificada | Fuente primaria o institucional consultada (DOI, nota oficial de empresa, federación u organismo) | 78 |
+| B · referenciable | Hito establecido con referencia citada, no re-verificado en línea | 332 |
+| C · aproximada | Fecha o atribución estimada; requiere verificación | 76 |
 
 Tipos de conexión: evolución (mismo linaje), convergencia (pulpo), impulso de la IA, transferencia entre áreas y regulación.
 
@@ -40,23 +41,25 @@ Archivos:
 
 - `datos/oceano_datos.json`: nodos, pulpos y conexiones (lo que lee la página).
 - `datos/Oceano_tecnologias_deporte_base.xlsx`: la misma base en Excel, con hojas Nodos, Conexiones e IA por área.
-- `src/data.py`: **fuente única** de la base; cada nodo lleva año, área, linaje, tipo, evidencia, uso de IA, descripción, referencia y enlace.
+- `src/data.py` y `src/data_v6.py`: **fuente única** de la base; cada nodo lleva año, área, linaje, tipo, evidencia, uso de IA, descripción, referencia y enlace.
 
-## Pulpo autómata e invenciones
+## Pulpos que inventan y registro de nodos superiores
 
-En la versión publicada como artefacto de Claude, el pulpo usa a Claude (con permiso del usuario) para explorar el océano con tres herramientas (`buscar_nodos`, `ver_nodo`, `atar_nodo`), atar 8 nodos de al menos 4 áreas y redactar una ficha de invención que se guarda en una base de datos. En GitHub Pages funciona en **modo local**: elige los nodos por conceptos de la consigna y genera una ficha preliminar, y muestra en solo lectura las invenciones registradas en este repositorio.
+- **Pulpo autómata (código AUT).** Mientras está encendido camina sobre la cima y, cada medio minuto aproximadamente, combina 8 tecnologías: siempre una de IA, una de señales y matemática, una de electrónica y cómputo, y otras de varias áreas del deporte; a veces reutiliza invenciones anteriores y así crea niveles más altos. Puntúa cada combinación por novedad, evidencia, diversidad de áreas y actualidad, e inscribe solo las buenas (hasta 20 por día). Funciona en el navegador, sin gastar uso de Claude; cada ficha se puede profundizar con Claude cuando valga la pena.
+- **Pulpo con consigna (código PUL).** Recibe una misión, explora con Claude (o en modo local), ata 8 nodos de al menos 4 áreas y redacta la ficha.
+- **Dónde queda registrado.** En el artefacto de Claude, en su base de datos; además, cada navegador guarda una copia local, de modo que nada se pierde al cerrar o cambiar de vista, y lo pendiente se sube a la base cuando vuelve a estar disponible. En GitHub Pages las invenciones nuevas quedan en el navegador. El botón **Exportar registro** descarga un JSON; al copiarlo en `inventos/` y ejecutar `python build.py`, cada invención queda como `inventos/PUL-…json` o `inventos/AUT-…json`, versionada en Git.
 
 | Código | Invención | TRL | Archivos |
 |---|---|---|---|
 | PUL-2026-001 | BaroForce LCM: alfombra baropodométrica de Velostat sobre plataforma de fuerza, con IMU e IA | 2 | [ficha](inventos/PUL-2026-001.json) · [profundización](inventos/PUL-2026-001/profundizacion-1.md) · [firmware](inventos/PUL-2026-001/firmware/baroforce_v01.ino) · [calibración](inventos/PUL-2026-001/analisis/calibracion.py) |
 
-Cada invención nueva se registra como `inventos/PUL-AAAA-NNN.json`, con su carpeta de desarrollo (`inventos/PUL-AAAA-NNN/`). El código de PUL-2026-001 es un punto de partida: no se ha compilado ni probado en hardware.
+Cada invención se guarda como `inventos/PUL-AAAA-NNN.json` o `inventos/AUT-AAAA-NNNN.json`, con su carpeta de desarrollo cuando se profundiza. El código de PUL-2026-001 es un punto de partida: no se ha compilado ni probado en hardware.
 
 ![Pulpo autómata explorando](capturas/pulpo-automata.png)
 
 ## Cómo actualizar
 
-1. Edita `src/data.py` (agrega nodos o conexiones; asigna el nivel de evidencia con su referencia).
+1. Edita `src/data_v6.py` o `src/data.py` (agrega nodos o conexiones; asigna el nivel de evidencia con su referencia).
 2. Ejecuta `python build.py` (o `python build.py --xlsx` para regenerar también el Excel; requiere `openpyxl`).
 3. Haz commit: el historial de Git deja trazable cada cambio de la base.
 
@@ -90,7 +93,7 @@ Las referencias de cada tecnología están en `src/data.py` y en el Excel.
 
 ## Cómo citar
 
-Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 5.0.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
+Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 6.0.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
 
 Ver también `CITATION.cff`.
 

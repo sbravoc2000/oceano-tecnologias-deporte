@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 6.0.0 · 2026-12-08
+
+- Base casi triplicada: de 163 a 486 tecnologías, de 13 a 22 pulpos de innovación y de 235 a 633 conexiones; normas de 9 a 48 y patentes de 6 a 12. 78 nodos con evidencia A, incluidas referencias verificadas en esta versión (World Athletics 2024, IFAB y FIFA EPTS, línea de gol, SENIAM, ISB, SPM, Hulin, Pose2Sim, TabPFN, Ley de IA de la UE, Ley 31814 y su reglamento).
+- Linajes nuevos: músculo y electromiografía; estadística y medición; normas, ética y ciencia abierta; normas y regulación de la IA.
+- Núcleo en triple hélice: IA, señales y matemática, y electrónica y cómputo dejan de ser medusas y se entrelazan en el centro.
+- Etiquetas sin superposición: se colocan por prioridad y se ocultan si chocan entre sí o con los paneles.
+- Pulpos por niveles: innovación en la profundidad, frontera (nuevo diseño de faro de cristal) en la cima, autómata encima y consigna en lo más alto.
+- Pulpo autómata permanente (solo encender o apagar), siempre con IA, que registra nodos superiores con código AUT y sube de nivel al reutilizar invenciones.
+- Registro persistente: base de datos del artefacto, copia en el navegador, subida de pendientes y exportación a JSON; build.py importa los registros exportados.
+
 ## 5.0.0 · 2026-12-07
 
 - Corrección: los pulpos de convergencia no se mostraban (la condición de visibilidad comparaba identificadores en lugar de nodos).

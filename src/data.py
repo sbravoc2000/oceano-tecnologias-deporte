@@ -1,4 +1,4 @@
-"""Base de datos del Océano de tecnologías del deporte (v5).
+"""Base de datos del Océano de tecnologías del deporte (v6).
 Fuente única: genera data.json (para el aplicativo) y sirve al libro Excel.
 
 Evidencia:
@@ -668,6 +668,19 @@ EXTRA += [
  ('eniac', 'turing', 'Transferencia', 'Las computadoras digitales inspiran la pregunta de Turing'),
  ('pc', 'opta', 'Transferencia', 'Registro de eventos del partido en computadora'),
 ]
+
+
+# ---------------- v6: casi triplica la base y crea el núcleo de triple hélice
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import data_v6 as _v6
+for _a in AREAS:
+    _a['strands'] = _a['strands'] + _v6.NEW_STRANDS.get(_a['id'], [])
+    if _a['id'] in _v6.CORE:
+        _a['core'] = True
+N += _v6.N
+P += _v6.P
+EXTRA += _v6.E
 
 
 def build():

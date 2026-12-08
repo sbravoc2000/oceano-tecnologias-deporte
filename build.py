@@ -20,9 +20,26 @@ datos = build()
 with open('datos/oceano_datos.json', 'w', encoding='utf-8') as f:
     json.dump(datos, f, ensure_ascii=False, indent=1)
 
-# Invenciones registradas: cada ficha es inventos/PUL-AAAA-NNN.json; index.json las reúne para la página.
+# Registros exportados desde la página (botón «Exportar registro»): se separan en una ficha por invención.
+for ruta in sorted(glob.glob('inventos/*registro*.json')):
+    with open(ruta, encoding='utf-8') as f:
+        reg = json.load(f)
+    for inv in reg.get('inventos', []):
+        cod = inv.get('codigo')
+        if not cod or not (cod.startswith('PUL-') or cod.startswith('AUT-')):
+            continue
+        destino = os.path.join('inventos', cod + '.json')
+        previo = {}
+        if os.path.exists(destino):
+            with open(destino, encoding='utf-8') as f:
+                previo = json.load(f)
+        if str(inv.get('actualizado') or inv.get('creado') or '') >= str(previo.get('actualizado') or previo.get('creado') or ''):
+            with open(destino, 'w', encoding='utf-8') as f:
+                json.dump(inv, f, ensure_ascii=False, indent=1)
+
+# Invenciones registradas: cada ficha es inventos/PUL-AAAA-NNN.json (consigna) o AUT-AAAA-NNNN.json (autómata).
 inventos = []
-for ruta in sorted(glob.glob('inventos/PUL-*.json')):
+for ruta in sorted(glob.glob('inventos/PUL-*.json') + glob.glob('inventos/AUT-*.json')):
     with open(ruta, encoding='utf-8') as f:
         inv = json.load(f)
     for p in inv.get('profundizaciones', []):

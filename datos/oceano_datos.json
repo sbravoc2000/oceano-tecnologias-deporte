@@ -38,7 +38,8 @@
    "strands": [
     "Corazón",
     "Gases y metabolismo",
-    "Oxigenación y percepción del esfuerzo"
+    "Oxigenación y percepción del esfuerzo",
+    "Músculo y electromiografía"
    ]
   },
   {
@@ -68,7 +69,8 @@
    "strands": [
     "Modelos de carga y lesión",
     "Estadística de juego",
-    "Plataformas y video"
+    "Plataformas y video",
+    "Normas, ética y ciencia abierta"
    ]
   },
   {
@@ -78,8 +80,10 @@
    "strands": [
     "Análisis matemático",
     "Muestreo, información y espectro",
-    "Filtrado y fusión de sensores"
-   ]
+    "Filtrado y fusión de sensores",
+    "Estadística y medición"
+   ],
+   "core": true
   },
   {
    "id": "el",
@@ -89,7 +93,8 @@
     "Componentes y sensores",
     "Computadoras y software",
     "Conectividad y energía"
-   ]
+   ],
+   "core": true
   },
   {
    "id": "ia",
@@ -99,8 +104,10 @@
    "strands": [
     "Fundamentos",
     "Aprendizaje automático y profundo",
-    "IA generativa y gobernanza"
-   ]
+    "IA generativa y gobernanza",
+    "Normas y regulación de la IA"
+   ],
+   "core": true
   }
  ],
  "types": {
@@ -2555,6 +2562,4851 @@
    "desc": "Reconoce a las redes neuronales artificiales que sostienen el aprendizaje automático.",
    "ref": "Premio Nobel de Física 2024",
    "link": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+  },
+  {
+   "id": "plimsoll",
+   "year": 1876,
+   "approx": 1,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Zapatilla de lona con suela de goma",
+   "desc": "Calzado de lona y caucho vulcanizado para playa y deporte; antecesor de la zapatilla moderna.",
+   "ref": "Historia del calzado deportivo, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "converse",
+   "year": 1917,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Converse All Star",
+   "desc": "Zapatilla de lona y caucho para baloncesto; el calzado de cancha más vendido del siglo XX.",
+   "ref": "Converse, 1917",
+   "link": ""
+  },
+  {
+   "id": "adidas49",
+   "year": 1949,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Nacen Adidas y Puma",
+   "desc": "La separación de los hermanos Dassler crea dos marcas que impulsan el calzado de fútbol y atletismo.",
+   "ref": "Adidas, 1949; Puma, 1948",
+   "link": ""
+  },
+  {
+   "id": "onitsuka",
+   "year": 1949,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Onitsuka Tiger (Asics)",
+   "desc": "Calzado japonés de baloncesto y maratón; base de Asics.",
+   "ref": "Onitsuka, 1949",
+   "link": ""
+  },
+  {
+   "id": "eva",
+   "year": 1975,
+   "approx": 1,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Mediasuela de EVA",
+   "desc": "La espuma de etileno-vinil-acetato aligera y amortigua la zapatilla de correr.",
+   "ref": "Historia del calzado de running, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "rudyair",
+   "year": 1977,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pt",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Patente de la cámara de aire (Rudy)",
+   "desc": "Plantilla con gas encapsulado que da origen a Nike Air.",
+   "ref": "Rudy MF, patente US 4,183,156 (presentada en 1977)",
+   "link": ""
+  },
+  {
+   "id": "gel",
+   "year": 1986,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Amortiguación GEL (Asics)",
+   "desc": "Gel de silicona en el talón para disipar el impacto.",
+   "ref": "Asics, 1986",
+   "link": ""
+  },
+  {
+   "id": "pump",
+   "year": 1989,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Reebok Pump",
+   "desc": "Cámara inflable para ajustar la zapatilla al pie.",
+   "ref": "Reebok, 1989",
+   "link": ""
+  },
+  {
+   "id": "nikefree",
+   "year": 2004,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Nike Free",
+   "desc": "Zapatilla flexible inspirada en correr descalzo.",
+   "ref": "Nike, 2004",
+   "link": ""
+  },
+  {
+   "id": "hoka",
+   "year": 2009,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Calzado maximalista (Hoka)",
+   "desc": "Mediasuelas altas y blandas con geometría de balancín.",
+   "ref": "Hoka One One, 2009",
+   "link": ""
+  },
+  {
+   "id": "lieberman2010",
+   "year": 2010,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Pisada descalza y calzada (Lieberman)",
+   "desc": "El apoyo de antepié de los corredores descalzos reduce el pico de impacto.",
+   "ref": "Lieberman DE et al., Nature 2010;463:531-535",
+   "link": "https://doi.org/10.1038/nature08723"
+  },
+  {
+   "id": "boost",
+   "year": 2013,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Espuma Boost (Adidas)",
+   "desc": "Mediasuela de TPU expandido con alto retorno de energía.",
+   "ref": "Adidas, 2013",
+   "link": ""
+  },
+  {
+   "id": "nigg2015",
+   "year": 2015,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Calzado y lesión: el filtro de confort",
+   "desc": "Cuestiona el control de la pronación y propone el confort y la trayectoria de movimiento preferida.",
+   "ref": "Nigg BM et al., Br J Sports Med 2015;49:1290-1294",
+   "link": "https://doi.org/10.1136/bjsports-2015-095054"
+  },
+  {
+   "id": "futurecraft",
+   "year": 2017,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Mediasuela impresa en 3D (Futurecraft 4D)",
+   "desc": "Retícula impresa con luz digital que ajusta la amortiguación por zonas.",
+   "ref": "Adidas y Carbon, 2017",
+   "link": ""
+  },
+  {
+   "id": "hoogkamer2018",
+   "year": 2018,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Ahorro energético con zapatillas de placa",
+   "desc": "Mide en laboratorio un 4 % menos de costo energético con el prototipo Vaporfly.",
+   "ref": "Hoogkamer W et al., Sports Med 2018;48:1009-1019",
+   "link": "https://doi.org/10.1007/s40279-017-0811-2"
+  },
+  {
+   "id": "kipchoge159",
+   "year": 2019,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "h",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Maratón en menos de dos horas (INEOS 1:59)",
+   "desc": "Kipchoge corre 1:59:40 en Viena con 41 liebres, láser guía y calzado de placa; no es récord oficial.",
+   "ref": "World Athletics, 12 de octubre de 2019",
+   "link": "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna"
+  },
+  {
+   "id": "smartinsole",
+   "year": 2023,
+   "approx": 1,
+   "area": "eq",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 1,
+   "name": "Plantillas con sensores e IA",
+   "desc": "Estiman carga, cadencia y técnica de carrera con algoritmos.",
+   "ref": "Productos comerciales, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "wa2024",
+   "year": 2024,
+   "approx": 0,
+   "area": "eq",
+   "strand": 0,
+   "type": "n",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Suela de 20 mm en pista (World Athletics)",
+   "desc": "Desde el 1 de noviembre de 2024 toda prueba de pista limita la suela a 20 mm (ruta, 40 mm); prohíbe tecnología de sensores en el calzado.",
+   "ref": "World Athletics, reglamento de calzado aprobado en 2021",
+   "link": "https://worldathletics.org/news/press-releases/new-athletic-shoe-regulations-approved-2022"
+  },
+  {
+   "id": "golfdimples",
+   "year": 1905,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "pt",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Patente de la pelota de golf con hoyuelos",
+   "desc": "Los hoyuelos reducen la resistencia y aumentan la sustentación.",
+   "ref": "Taylor W, patente británica, 1905",
+   "link": ""
+  },
+  {
+   "id": "telstar",
+   "year": 1970,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Balón Telstar",
+   "desc": "Balón de 32 paneles blanco y negro diseñado para verse en televisión.",
+   "ref": "Adidas, Mundial 1970",
+   "link": ""
+  },
+  {
+   "id": "nocsae",
+   "year": 1973,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "n",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Norma de cascos NOCSAE",
+   "desc": "Primera norma de desempeño para cascos de fútbol americano.",
+   "ref": "NOCSAE, 1973",
+   "link": ""
+  },
+  {
+   "id": "raquetahead",
+   "year": 1976,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "pt",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Raqueta de gran tamaño (Head)",
+   "desc": "Howard Head patenta la raqueta de cabeza grande con mayor punto dulce.",
+   "ref": "Head H, patente de EE. UU., 1976",
+   "link": ""
+  },
+  {
+   "id": "metalwood",
+   "year": 1979,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Madera metálica de golf",
+   "desc": "Cabeza hueca de acero que aumenta la distancia del golpe.",
+   "ref": "TaylorMade, 1979",
+   "link": ""
+  },
+  {
+   "id": "jabalina86",
+   "year": 1986,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Nueva jabalina (IAAF 1986)",
+   "desc": "Se adelanta el centro de gravedad para acortar los lanzamientos y que la jabalina clave de punta.",
+   "ref": "IAAF, reglamento 1986",
+   "link": ""
+  },
+  {
+   "id": "aerobars",
+   "year": 1989,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Manillar aerodinámico en el Tour",
+   "desc": "LeMond gana el Tour de 1989 por 8 s con manillar de triatlón y casco aerodinámico.",
+   "ref": "Tour de Francia 1989",
+   "link": ""
+  },
+  {
+   "id": "lotus108",
+   "year": 1992,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Bicicleta monocasco de carbono (Lotus 108)",
+   "desc": "Cuadro monocasco aerodinámico; Boardman gana el oro en Barcelona 1992.",
+   "ref": "Lotus Engineering, 1992",
+   "link": ""
+  },
+  {
+   "id": "parabolic",
+   "year": 1993,
+   "approx": 1,
+   "area": "eq",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Esquí parabólico",
+   "desc": "Esquís con cintura marcada que facilitan el giro conducido.",
+   "ref": "Elan SCX, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "ucilugano",
+   "year": 1996,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Carta de Lugano (UCI)",
+   "desc": "La UCI limita la forma de las bicicletas para que prime el atleta sobre la máquina.",
+   "ref": "UCI, 1996",
+   "link": ""
+  },
+  {
+   "id": "mips",
+   "year": 2007,
+   "approx": 1,
+   "area": "eq",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Casco con capa de baja fricción (MIPS)",
+   "desc": "Capa interna que reduce la rotación de la cabeza en impactos oblicuos.",
+   "ref": "MIPS, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "jabulani",
+   "year": 2010,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Balón Jabulani",
+   "desc": "Balón termosellado de 8 paneles; su vuelo irregular impulsó estudios aerodinámicos.",
+   "ref": "Adidas, Mundial 2010",
+   "link": ""
+  },
+  {
+   "id": "smartball",
+   "year": 2014,
+   "approx": 0,
+   "area": "eq",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Balón inteligente miCoach",
+   "desc": "Balón con sensores que mide velocidad, efecto y trayectoria del disparo.",
+   "ref": "Adidas, 2014",
+   "link": ""
+  },
+  {
+   "id": "mondotrack",
+   "year": 1976,
+   "approx": 0,
+   "area": "eq",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Pista prefabricada de caucho (Mondo)",
+   "desc": "Superficie de atletismo vulcanizada usada en Montreal 1976.",
+   "ref": "Mondo, 1976",
+   "link": ""
+  },
+  {
+   "id": "hockeyturf",
+   "year": 1976,
+   "approx": 0,
+   "area": "eq",
+   "strand": 2,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Hockey olímpico en césped sintético",
+   "desc": "Montreal 1976 lleva el hockey al césped artificial y cambia el juego.",
+   "ref": "Juegos Olímpicos de Montreal 1976",
+   "link": ""
+  },
+  {
+   "id": "turf3g",
+   "year": 1997,
+   "approx": 1,
+   "area": "eq",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Césped artificial de tercera generación",
+   "desc": "Fibras largas con relleno de caucho y arena que imitan el césped natural.",
+   "ref": "Industria del césped, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "fastskin",
+   "year": 2000,
+   "approx": 0,
+   "area": "eq",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Bañador Fastskin",
+   "desc": "Tejido inspirado en la piel de tiburón que cubre el cuerpo.",
+   "ref": "Speedo, 2000",
+   "link": ""
+  },
+  {
+   "id": "fifaturf",
+   "year": 2001,
+   "approx": 0,
+   "area": "eq",
+   "strand": 2,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Concepto de calidad FIFA para césped artificial",
+   "desc": "Ensayos de rebote, rodadura y tracción para certificar campos sintéticos.",
+   "ref": "FIFA Quality Concept, 2001",
+   "link": ""
+  },
+  {
+   "id": "compression",
+   "year": 2003,
+   "approx": 1,
+   "area": "eq",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Ropa de compresión deportiva",
+   "desc": "Prendas de compresión graduada para rendimiento y recuperación.",
+   "ref": "Productos comerciales, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "smarttextile",
+   "year": 2013,
+   "approx": 1,
+   "area": "eq",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Camiseta con sensores",
+   "desc": "Textil con electrodos que registra ECG, respiración y movimiento.",
+   "ref": "Hexoskin y otros, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "daguerre",
+   "year": 1839,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Daguerrotipo",
+   "desc": "Primer proceso fotográfico práctico; empieza el registro visual del cuerpo.",
+   "ref": "Daguerre, 1839",
+   "link": ""
+  },
+  {
+   "id": "lumiere",
+   "year": 1895,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cinematógrafo",
+   "desc": "Imágenes en movimiento que permiten estudiar el gesto cuadro a cuadro.",
+   "ref": "Hermanos Lumière, 1895",
+   "link": ""
+  },
+  {
+   "id": "edgerton",
+   "year": 1931,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "pt",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Estroboscopio electrónico (Edgerton)",
+   "desc": "Destellos de microsegundos que congelan el movimiento rápido.",
+   "ref": "Edgerton HE, MIT, 1931",
+   "link": ""
+  },
+  {
+   "id": "tv1936",
+   "year": 1936,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Primeros Juegos televisados",
+   "desc": "Berlín 1936 se transmite por televisión en circuito cerrado.",
+   "ref": "Juegos Olímpicos de Berlín 1936",
+   "link": ""
+  },
+  {
+   "id": "ampex",
+   "year": 1956,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Grabadora de video Ampex",
+   "desc": "Primera grabadora de video comercial; permite repetir jugadas.",
+   "ref": "Ampex VRX-1000, 1956",
+   "link": ""
+  },
+  {
+   "id": "steadicam",
+   "year": 1975,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Steadicam",
+   "desc": "Estabilizador que permite seguir al deportista en movimiento.",
+   "ref": "Brown G, 1975",
+   "link": ""
+  },
+  {
+   "id": "highspeed",
+   "year": 1997,
+   "approx": 1,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Cámaras digitales de alta velocidad",
+   "desc": "Miles de cuadros por segundo para impactos, lanzamientos y saltos.",
+   "ref": "Industria, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "dartfish",
+   "year": 1999,
+   "approx": 1,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Dartfish: análisis de video deportivo",
+   "desc": "Superposición y comparación de gestos en video.",
+   "ref": "Dartfish, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "gopro",
+   "year": 2004,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cámara de acción GoPro",
+   "desc": "Cámara pequeña y resistente con el punto de vista del deportista.",
+   "ref": "GoPro, 2004",
+   "link": ""
+  },
+  {
+   "id": "drone",
+   "year": 2013,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Drones con cámara",
+   "desc": "Toma aérea estable para táctica y deportes al aire libre.",
+   "ref": "DJI Phantom, 2013",
+   "link": ""
+  },
+  {
+   "id": "slowmophone",
+   "year": 2013,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cámara lenta en el celular",
+   "desc": "Video a 120 cuadros por segundo en un teléfono: el análisis de salto y técnica llega a todos.",
+   "ref": "Apple iPhone 5s, 2013",
+   "link": ""
+  },
+  {
+   "id": "bernstein",
+   "year": 1926,
+   "approx": 1,
+   "area": "im",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Ciclografía de Bernstein",
+   "desc": "Fotografía de puntos luminosos para estudiar la coordinación motora.",
+   "ref": "Bernstein N, década de 1920",
+   "link": ""
+  },
+  {
+   "id": "dlt",
+   "year": 1971,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Transformación lineal directa (DLT)",
+   "desc": "Calibración de cámaras para reconstruir coordenadas 3D desde varias vistas.",
+   "ref": "Abdel-Aziz YI, Karara HM, 1971 (reimpr. Photogramm Eng Remote Sens 2015;81:103-107)",
+   "link": "https://doi.org/10.14358/PERS.81.2.103"
+  },
+  {
+   "id": "motionanalysis",
+   "year": 1982,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Motion Analysis Corporation",
+   "desc": "Captura óptica con video para laboratorios de marcha y deporte.",
+   "ref": "Motion Analysis, 1982",
+   "link": ""
+  },
+  {
+   "id": "grood",
+   "year": 1983,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Sistema de coordenadas articulares (Grood y Suntay)",
+   "desc": "Ángulos de rodilla en términos clínicos; base de los estándares de la ISB.",
+   "ref": "Grood ES, Suntay WJ, J Biomech Eng 1983;105:136-144",
+   "link": "https://doi.org/10.1115/1.3138397"
+  },
+  {
+   "id": "c3d",
+   "year": 1987,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Formato C3D",
+   "desc": "Archivo estándar para marcadores, fuerzas y señales analógicas.",
+   "ref": "Motion Lab Systems, 1987",
+   "link": "https://www.c3d.org"
+  },
+  {
+   "id": "qualisys",
+   "year": 1989,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Qualisys",
+   "desc": "Cámaras infrarrojas de captura de movimiento; patrón de oro del LCM.",
+   "ref": "Qualisys AB, 1989",
+   "link": ""
+  },
+  {
+   "id": "delp1990",
+   "year": 1990,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Modelo musculoesquelético SIMM (Delp)",
+   "desc": "Modelo gráfico de la extremidad inferior; antecesor de OpenSim.",
+   "ref": "Delp SL et al., IEEE Trans Biomed Eng 1990;37:757-767",
+   "link": "https://doi.org/10.1109/10.102791"
+  },
+  {
+   "id": "davis1991",
+   "year": 1991,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Protocolo de marcha de Davis",
+   "desc": "Técnica de recolección y reducción de datos para la marcha clínica.",
+   "ref": "Davis RB et al., Hum Mov Sci 1991;10:575-587",
+   "link": "https://doi.org/10.1016/0167-9457(91)90046-Z"
+  },
+  {
+   "id": "cappozzo",
+   "year": 1995,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Calibración anatómica (CAST)",
+   "desc": "Marcadores técnicos y puntos anatómicos calibrados para estimar la pose de cada hueso.",
+   "ref": "Cappozzo A et al., Clin Biomech 1995;10:171-178",
+   "link": "https://doi.org/10.1016/0268-0033(95)91394-T"
+  },
+  {
+   "id": "isb2002",
+   "year": 2002,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "n",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Estándar ISB de ejes articulares (tobillo, cadera, columna)",
+   "desc": "La Sociedad Internacional de Biomecánica fija cómo reportar los ángulos articulares.",
+   "ref": "Wu G et al., J Biomech 2002;35:543-548",
+   "link": "https://doi.org/10.1016/S0021-9290(01)00222-6"
+  },
+  {
+   "id": "isb2005",
+   "year": 2005,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "n",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Estándar ISB (hombro, codo, muñeca y mano)",
+   "desc": "Segunda parte del estándar de ejes articulares.",
+   "ref": "Wu G et al., J Biomech 2005;38:981-992",
+   "link": "https://doi.org/10.1016/j.jbiomech.2004.05.042"
+  },
+  {
+   "id": "anybody",
+   "year": 2006,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "AnyBody Modeling System",
+   "desc": "Simulación musculoesquelética de cuerpo completo para estimar fuerzas musculares.",
+   "ref": "Damsgaard M et al., Simul Model Pract Theory 2006;14:1100-1111",
+   "link": "https://doi.org/10.1016/j.simpat.2006.09.001"
+  },
+  {
+   "id": "smpl",
+   "year": 2015,
+   "approx": 0,
+   "area": "im",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Modelo corporal SMPL",
+   "desc": "Modelo paramétrico de forma y pose humana para reconstruir cuerpos en 3D desde video.",
+   "ref": "Loper M et al., ACM Trans Graph 2015;34:248",
+   "link": "https://doi.org/10.1145/2816795.2818013"
+  },
+  {
+   "id": "kinatrax",
+   "year": 2017,
+   "approx": 1,
+   "area": "im",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 1,
+   "name": "Biomecánica sin marcadores en béisbol",
+   "desc": "Cámaras en el estadio que calculan la cinemática del lanzador en partido.",
+   "ref": "KinaTrax, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "blazepose",
+   "year": 2020,
+   "approx": 0,
+   "area": "im",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "MediaPipe BlazePose",
+   "desc": "Estimación de pose ligera en tiempo real en el celular.",
+   "ref": "Bazarevsky V et al., arXiv 2020",
+   "link": "https://arxiv.org/abs/2006.10204"
+  },
+  {
+   "id": "needham2021",
+   "year": 2021,
+   "approx": 0,
+   "area": "im",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Exactitud de la pose sin marcadores (Needham)",
+   "desc": "Compara OpenPose, AlphaPose y DeepLabCut con captura óptica al correr, saltar y caminar.",
+   "ref": "Needham L et al., Sci Rep 2021;11:20673",
+   "link": "https://doi.org/10.1038/s41598-021-00212-x"
+  },
+  {
+   "id": "pose2sim",
+   "year": 2022,
+   "approx": 0,
+   "area": "im",
+   "strand": 2,
+   "type": "pr",
+   "peso": 3,
+   "ev": "A",
+   "ai": 1,
+   "name": "Pose2Sim",
+   "desc": "Paquete abierto en Python: triangula poses 2D de varias cámaras y calcula cinemática 3D con OpenSim.",
+   "ref": "Pagnon D, Domalain M, Reveret L, J Open Source Softw 2022;7:4362",
+   "link": "https://doi.org/10.21105/joss.04362"
+  },
+  {
+   "id": "sportsvlm",
+   "year": 2025,
+   "approx": 1,
+   "area": "im",
+   "strand": 2,
+   "type": "h",
+   "peso": 1,
+   "ev": "C",
+   "ai": 1,
+   "name": "Modelos de visión y lenguaje para video deportivo",
+   "desc": "Modelos multimodales que describen técnica y jugadas a partir del video.",
+   "ref": "Tendencia 2025, aproximada",
+   "link": ""
+  },
+  {
+   "id": "bertec",
+   "year": 1987,
+   "approx": 0,
+   "area": "ci",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Bertec",
+   "desc": "Plataformas de fuerza y cintas instrumentadas para investigación.",
+   "ref": "Bertec, 1987",
+   "link": ""
+  },
+  {
+   "id": "imtp",
+   "year": 1997,
+   "approx": 0,
+   "area": "ci",
+   "strand": 0,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Tirón isométrico a medio muslo (IMTP)",
+   "desc": "Prueba de fuerza máxima isométrica sobre plataforma.",
+   "ref": "Haff GG et al., J Strength Cond Res 1997;11:269-272",
+   "link": ""
+  },
+  {
+   "id": "kram1998",
+   "year": 1998,
+   "approx": 0,
+   "area": "ci",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cinta de correr instrumentada (Kram)",
+   "desc": "Cinta con plataforma de fuerza que mide las fuerzas de reacción en cada paso.",
+   "ref": "Kram R et al., J Appl Physiol 1998;85:764-769",
+   "link": "https://doi.org/10.1152/jappl.1998.85.2.764"
+  },
+  {
+   "id": "forcedecks",
+   "year": 2016,
+   "approx": 1,
+   "area": "ci",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Plataformas dobles portátiles (ForceDecks)",
+   "desc": "Plataformas con análisis automático de salto y asimetría para clubes.",
+   "ref": "VALD, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "hawkin",
+   "year": 2017,
+   "approx": 1,
+   "area": "ci",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Hawkin Dynamics",
+   "desc": "Plataformas inalámbricas con análisis en la nube.",
+   "ref": "Hawkin Dynamics, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "hill1938",
+   "year": 1938,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Relación fuerza-velocidad del músculo (Hill)",
+   "desc": "Ecuación hiperbólica entre fuerza y velocidad de acortamiento.",
+   "ref": "Hill AV, Proc R Soc B 1938;126:136-195",
+   "link": "https://doi.org/10.1098/rspb.1938.0050"
+  },
+  {
+   "id": "jamar",
+   "year": 1954,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Dinamómetro de mano Jamar",
+   "desc": "Dinamómetro hidráulico de prensión, referencia clínica.",
+   "ref": "Bechtol CO, 1954",
+   "link": ""
+  },
+  {
+   "id": "wingate",
+   "year": 1974,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Test de Wingate",
+   "desc": "Prueba de 30 s en cicloergómetro para potencia anaeróbica.",
+   "ref": "Ayalon A, Inbar O, Bar-Or O, 1974",
+   "link": ""
+  },
+  {
+   "id": "winter1979",
+   "year": 1979,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Biomecánica del movimiento humano (Winter)",
+   "desc": "Libro que sistematiza dinámica inversa, energía y filtrado.",
+   "ref": "Winter DA, Wiley, 1979",
+   "link": ""
+  },
+  {
+   "id": "concept2",
+   "year": 1981,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Ergómetro de remo Concept2",
+   "desc": "Remoergómetro de volante de aire con monitor de potencia.",
+   "ref": "Concept2, 1981",
+   "link": ""
+  },
+  {
+   "id": "biodex",
+   "year": 1985,
+   "approx": 1,
+   "area": "ci",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Dinamómetro isocinético Biodex",
+   "desc": "Dinamometría isocinética computarizada para evaluación y rehabilitación.",
+   "ref": "Biodex, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "tendo",
+   "year": 1996,
+   "approx": 1,
+   "area": "ci",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Encoder lineal para pesas (Tendo)",
+   "desc": "Transductor de cable que mide la velocidad de la barra.",
+   "ref": "Tendo Sports Machines, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "powertap",
+   "year": 1998,
+   "approx": 1,
+   "area": "ci",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Buje con potenciómetro (PowerTap)",
+   "desc": "Potencia medida en la rueda trasera.",
+   "ref": "PowerTap, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "gymaware",
+   "year": 2004,
+   "approx": 1,
+   "area": "ci",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "GymAware",
+   "desc": "Encoder lineal con app para potencia y velocidad en levantamientos.",
+   "ref": "Kinetic Performance, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "samozino",
+   "year": 2008,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Perfil fuerza-velocidad (Samozino)",
+   "desc": "Método simple para fuerza, velocidad y potencia en el salto.",
+   "ref": "Samozino P et al., J Biomech 2008;41:2940-2945",
+   "link": "https://doi.org/10.1016/j.jbiomech.2008.07.028"
+  },
+  {
+   "id": "badillo2010",
+   "year": 2010,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "La velocidad de la barra dosifica la carga",
+   "desc": "La velocidad media predice el porcentaje de 1RM en press de banca.",
+   "ref": "González-Badillo JJ, Sánchez-Medina L, Int J Sports Med 2010;31:347-352",
+   "link": "https://doi.org/10.1055/s-0030-1248333"
+  },
+  {
+   "id": "vector",
+   "year": 2012,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Pedales con potenciómetro (Garmin Vector)",
+   "desc": "Potencia de cada pierna en los pedales.",
+   "ref": "Garmin, 2012",
+   "link": ""
+  },
+  {
+   "id": "kinvent",
+   "year": 2018,
+   "approx": 1,
+   "area": "ci",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Dinamómetros conectados",
+   "desc": "Sensores de fuerza portátiles con app para evaluación clínica.",
+   "ref": "Kinvent y otros, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "sargent",
+   "year": 1921,
+   "approx": 0,
+   "area": "ci",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Test de salto de Sargent",
+   "desc": "Salto vertical marcado en la pared como prueba física.",
+   "ref": "Sargent DA, Am Phys Educ Rev 1921;26:188-194",
+   "link": ""
+  },
+  {
+   "id": "komibosco",
+   "year": 1978,
+   "approx": 0,
+   "area": "ci",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Energía elástica en el salto (Komi y Bosco)",
+   "desc": "El contramovimiento mejora el salto por almacenamiento elástico.",
+   "ref": "Komi PV, Bosco C, Med Sci Sports 1978;10:261-265",
+   "link": ""
+  },
+  {
+   "id": "linthorne",
+   "year": 2001,
+   "approx": 0,
+   "area": "ci",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Salto vertical con plataforma de fuerza (Linthorne)",
+   "desc": "Cómo calcular altura, potencia e impulso desde la curva de fuerza.",
+   "ref": "Linthorne NP, Am J Phys 2001;69:1198-1204",
+   "link": "https://doi.org/10.1119/1.1397460"
+  },
+  {
+   "id": "optojump",
+   "year": 2002,
+   "approx": 1,
+   "area": "ci",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Barras ópticas OptoJump",
+   "desc": "Barras LED que miden tiempos de contacto y vuelo.",
+   "ref": "Microgate, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "rsi",
+   "year": 2008,
+   "approx": 1,
+   "area": "ci",
+   "strand": 2,
+   "type": "p",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Índice de fuerza reactiva (RSI)",
+   "desc": "Altura de salto entre tiempo de contacto para el ciclo estiramiento-acortamiento.",
+   "ref": "Literatura de pliometría, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "harrismat",
+   "year": 1947,
+   "approx": 0,
+   "area": "ci",
+   "strand": 3,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Alfombra de Harris-Beath",
+   "desc": "Alfombra de tinta con relieve que marca zonas de presión en la huella.",
+   "ref": "Harris RI, Beath T, 1947",
+   "link": ""
+  },
+  {
+   "id": "chippaux",
+   "year": 1956,
+   "approx": 1,
+   "area": "ci",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Índice de Chippaux-Smirak",
+   "desc": "Ancho del mediopié entre ancho del antepié en la huella; base de ChakiYupana.",
+   "ref": "Chippaux y Smirak, mediados del siglo XX (fecha aproximada)",
+   "link": ""
+  },
+  {
+   "id": "emed",
+   "year": 1983,
+   "approx": 1,
+   "area": "ci",
+   "strand": 3,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Plataformas y plantillas de presión (emed y pedar)",
+   "desc": "Sensores capacitivos de presión plantar en plataforma y dentro del calzado.",
+   "ref": "novel GmbH, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "cavanagh87",
+   "year": 1987,
+   "approx": 0,
+   "area": "ci",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Índice del arco (Cavanagh y Rodgers)",
+   "desc": "Proporción del área del mediopié en la huella para clasificar el arco.",
+   "ref": "Cavanagh PR, Rodgers MM, J Biomech 1987;20:547-551",
+   "link": "https://doi.org/10.1016/0021-9290(87)90255-7"
+  },
+  {
+   "id": "forriol",
+   "year": 1990,
+   "approx": 0,
+   "area": "ci",
+   "strand": 3,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Huella plantar de 3 a 17 años (Forriol y Pascual)",
+   "desc": "Miles de huellas infantiles analizadas con el índice de Chippaux-Smirak.",
+   "ref": "Forriol F, Pascual J, Foot Ankle 1990;11:101-104",
+   "link": "https://doi.org/10.1177/107110079001100208"
+  },
+  {
+   "id": "loadsol",
+   "year": 2015,
+   "approx": 1,
+   "area": "ci",
+   "strand": 3,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Plantillas de fuerza inalámbricas (loadsol)",
+   "desc": "Miden la fuerza normal bajo el pie en tiempo real con el celular.",
+   "ref": "novel, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "laennec",
+   "year": 1816,
+   "approx": 0,
+   "area": "fi",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Estetoscopio (Laennec)",
+   "desc": "Primer instrumento para escuchar corazón y pulmones.",
+   "ref": "Laennec RTH, 1816",
+   "link": ""
+  },
+  {
+   "id": "rivarocci",
+   "year": 1896,
+   "approx": 0,
+   "area": "fi",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Esfigmomanómetro de Riva-Rocci",
+   "desc": "Manguito para medir la presión arterial; Korotkoff añade los ruidos en 1905.",
+   "ref": "Riva-Rocci S, 1896",
+   "link": ""
+  },
+  {
+   "id": "karvonen",
+   "year": 1957,
+   "approx": 0,
+   "area": "fi",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Frecuencia cardíaca de reserva (Karvonen)",
+   "desc": "Fórmula para prescribir la intensidad con la FC de reserva.",
+   "ref": "Karvonen MJ et al., Ann Med Exp Biol Fenn 1957;35:307-315",
+   "link": ""
+  },
+  {
+   "id": "conconi",
+   "year": 1982,
+   "approx": 0,
+   "area": "fi",
+   "strand": 0,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Test de Conconi",
+   "desc": "Estima el umbral por la deflexión de la frecuencia cardíaca.",
+   "ref": "Conconi F et al., J Appl Physiol 1982;52:869-873",
+   "link": "https://doi.org/10.1152/jappl.1982.52.4.869"
+  },
+  {
+   "id": "ecgpatch",
+   "year": 2010,
+   "approx": 1,
+   "area": "fi",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Parche ECG de varios días",
+   "desc": "Parches adhesivos que registran ECG continuo durante días.",
+   "ref": "Industria, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "kubios",
+   "year": 2014,
+   "approx": 0,
+   "area": "fi",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Kubios HRV",
+   "desc": "Software de variabilidad de la frecuencia cardíaca muy usado en deporte.",
+   "ref": "Tarvainen MP et al., Comput Methods Programs Biomed 2014;113:210-220",
+   "link": "https://doi.org/10.1016/j.cmpb.2013.07.024"
+  },
+  {
+   "id": "appleheart",
+   "year": 2019,
+   "approx": 0,
+   "area": "fi",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Apple Heart Study",
+   "desc": "Más de 400 000 participantes para evaluar la detección de fibrilación auricular con el reloj.",
+   "ref": "Perez MV et al., N Engl J Med 2019;381:1909-1917",
+   "link": "https://doi.org/10.1056/NEJMoa1901183"
+  },
+  {
+   "id": "lavoisier",
+   "year": 1777,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "La respiración como combustión (Lavoisier)",
+   "desc": "Oxígeno consumido y calor producido: nace la calorimetría.",
+   "ref": "Lavoisier A, 1777",
+   "link": ""
+  },
+  {
+   "id": "haldane",
+   "year": 1912,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Analizador de gases de Haldane",
+   "desc": "Análisis químico de O2 y CO2 en el aire espirado.",
+   "ref": "Haldane JS, 1912",
+   "link": ""
+  },
+  {
+   "id": "harvardfatigue",
+   "year": 1927,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Harvard Fatigue Laboratory",
+   "desc": "Estudia ejercicio, altura y calor; forma la fisiología del ejercicio moderna.",
+   "ref": "Universidad de Harvard, 1927-1947",
+   "link": ""
+  },
+  {
+   "id": "wasserman64",
+   "year": 1964,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Umbral anaeróbico (Wasserman)",
+   "desc": "Introduce el umbral anaeróbico en la prueba de esfuerzo.",
+   "ref": "Wasserman K, McIlroy MB, Am J Cardiol 1964;14:844-852",
+   "link": "https://doi.org/10.1016/0002-9149(64)90012-8"
+  },
+  {
+   "id": "mader",
+   "year": 1976,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Umbral de lactato de 4 mmol/L",
+   "desc": "Propone 4 mmol/L como referencia para el entrenamiento.",
+   "ref": "Mader A et al., 1976",
+   "link": ""
+  },
+  {
+   "id": "vslope",
+   "year": 1986,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Método V-slope",
+   "desc": "Umbral ventilatorio por la pendiente de VCO2 frente a VO2.",
+   "ref": "Beaver WL, Wasserman K, Whipp BJ, J Appl Physiol 1986;60:2020-2027",
+   "link": "https://doi.org/10.1152/jappl.1986.60.6.2020"
+  },
+  {
+   "id": "bia",
+   "year": 1985,
+   "approx": 1,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Bioimpedancia eléctrica",
+   "desc": "Estima agua y masa libre de grasa con una corriente débil.",
+   "ref": "Lukaski HC y otros, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "dxa",
+   "year": 1987,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Densitometría DXA",
+   "desc": "Rayos X de doble energía para masa ósea, grasa y magra.",
+   "ref": "Hologic, 1987",
+   "link": ""
+  },
+  {
+   "id": "bodpod",
+   "year": 1995,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Pletismografía por desplazamiento de aire (BOD POD)",
+   "desc": "Mide el volumen corporal para estimar la composición.",
+   "ref": "Life Measurement, 1995",
+   "link": ""
+  },
+  {
+   "id": "lactatepro",
+   "year": 1998,
+   "approx": 1,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Lactatómetro portátil",
+   "desc": "Lactato con una gota de sangre en la pista.",
+   "ref": "Arkray Lactate Pro, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "k4",
+   "year": 1998,
+   "approx": 1,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Analizador de gases portátil (K4)",
+   "desc": "Ergoespirómetro de mochila para medir VO2 en el campo.",
+   "ref": "COSMED, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "cgm",
+   "year": 1999,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Monitor continuo de glucosa",
+   "desc": "Sensor subcutáneo que registra la glucosa de forma continua.",
+   "ref": "MiniMed, aprobación FDA 1999",
+   "link": ""
+  },
+  {
+   "id": "coretemp",
+   "year": 2020,
+   "approx": 1,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Temperatura central no invasiva",
+   "desc": "Estima la temperatura central con un sensor en el pecho.",
+   "ref": "CORE, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "gx2021",
+   "year": 2021,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "Parche de sudor Gx",
+   "desc": "Parche de microfluidos de un solo uso; estima tasa de sudoración y pérdida de sodio y se lee con la cámara del celular.",
+   "ref": "Gatorade y Epicore Biosystems, 2021",
+   "link": "https://www.cnbc.com/2021/03/01/gatorade-launches-gx-sweat-patch-that-measures-sweat-hydration-levels.html"
+  },
+  {
+   "id": "borgcr10",
+   "year": 1982,
+   "approx": 0,
+   "area": "fi",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Escala CR10 de Borg",
+   "desc": "Escala de categorías con razón para el esfuerzo percibido.",
+   "ref": "Borg GA, Med Sci Sports Exerc 1982;14:377-381",
+   "link": ""
+  },
+  {
+   "id": "hbmass",
+   "year": 2005,
+   "approx": 0,
+   "area": "fi",
+   "strand": 2,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Masa de hemoglobina por reinhalación de CO",
+   "desc": "Método optimizado para medir la masa total de hemoglobina.",
+   "ref": "Schmidt W, Prommer N, Eur J Appl Physiol 2005;95:486-495",
+   "link": ""
+  },
+  {
+   "id": "abp",
+   "year": 2009,
+   "approx": 0,
+   "area": "fi",
+   "strand": 2,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Pasaporte biológico del deportista",
+   "desc": "Seguimiento longitudinal de marcadores sanguíneos contra el dopaje.",
+   "ref": "Agencia Mundial Antidopaje, 2009",
+   "link": ""
+  },
+  {
+   "id": "nirs",
+   "year": 2013,
+   "approx": 1,
+   "area": "fi",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Oxímetro muscular portátil (NIRS)",
+   "desc": "Saturación de oxígeno del músculo en tiempo real por infrarrojo cercano.",
+   "ref": "Moxy y otros, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "galvani",
+   "year": 1791,
+   "approx": 0,
+   "area": "fi",
+   "strand": 3,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Electricidad animal (Galvani)",
+   "desc": "Los músculos se contraen con estímulos eléctricos.",
+   "ref": "Galvani L, 1791",
+   "link": ""
+  },
+  {
+   "id": "duboisreymond",
+   "year": 1849,
+   "approx": 0,
+   "area": "fi",
+   "strand": 3,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Señal eléctrica de la contracción (Du Bois-Reymond)",
+   "desc": "Detecta la actividad eléctrica de una contracción voluntaria.",
+   "ref": "Du Bois-Reymond E, 1849",
+   "link": ""
+  },
+  {
+   "id": "adrianbronk",
+   "year": 1929,
+   "approx": 0,
+   "area": "fi",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Electrodo de aguja concéntrico (Adrian y Bronk)",
+   "desc": "Registra unidades motoras individuales.",
+   "ref": "Adrian ED, Bronk DW, J Physiol 1929;67:119-151",
+   "link": "https://doi.org/10.1113/jphysiol.1929.sp002608"
+  },
+  {
+   "id": "basmajian",
+   "year": 1962,
+   "approx": 0,
+   "area": "fi",
+   "strand": 3,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Muscles Alive (Basmajian)",
+   "desc": "Libro que funda la electromiografía cinesiológica.",
+   "ref": "Basmajian JV, Muscles Alive, 1962",
+   "link": ""
+  },
+  {
+   "id": "kawakami93",
+   "year": 1993,
+   "approx": 0,
+   "area": "fi",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Arquitectura muscular por ecografía",
+   "desc": "Ángulo de penación y grosor muscular in vivo con ultrasonido.",
+   "ref": "Kawakami Y, Abe T, Fukunaga T, J Appl Physiol 1993;74:2740-2744",
+   "link": "https://doi.org/10.1152/jappl.1993.74.6.2740"
+  },
+  {
+   "id": "deluca97",
+   "year": 1997,
+   "approx": 0,
+   "area": "fi",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "La EMG de superficie en biomecánica (De Luca)",
+   "desc": "Qué puede y qué no puede decir la EMG de superficie.",
+   "ref": "De Luca CJ, J Appl Biomech 1997;13:135-163",
+   "link": "https://doi.org/10.1123/jab.13.2.135"
+  },
+  {
+   "id": "tmg",
+   "year": 1997,
+   "approx": 1,
+   "area": "fi",
+   "strand": 3,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Tensiomiografía (TMG)",
+   "desc": "Desplazamiento radial del músculo ante un estímulo eléctrico.",
+   "ref": "TMG, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "seniam",
+   "year": 2000,
+   "approx": 0,
+   "area": "fi",
+   "strand": 3,
+   "type": "n",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Recomendaciones SENIAM de EMG de superficie",
+   "desc": "Normas europeas de sensores y ubicación de electrodos de EMG.",
+   "ref": "Hermens HJ et al., J Electromyogr Kinesiol 2000;10:361-374",
+   "link": "https://doi.org/10.1016/S1050-6411(00)00027-4"
+  },
+  {
+   "id": "wirelessemg",
+   "year": 2009,
+   "approx": 1,
+   "area": "fi",
+   "strand": 3,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "EMG inalámbrica con IMU integrada",
+   "desc": "Sensores de EMG con inerciales para campo y laboratorio.",
+   "ref": "Delsys Trigno y otros, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "myoton",
+   "year": 2010,
+   "approx": 1,
+   "area": "fi",
+   "strand": 3,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Miotonometría (MyotonPRO)",
+   "desc": "Tono, rigidez y elasticidad muscular con un toque mecánico.",
+   "ref": "Myoton AS, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "hdemg",
+   "year": 2010,
+   "approx": 1,
+   "area": "fi",
+   "strand": 3,
+   "type": "p",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "EMG de alta densidad",
+   "desc": "Matrices de electrodos que separan la actividad de unidades motoras.",
+   "ref": "Literatura de neurofisiología, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "perrelet",
+   "year": 1780,
+   "approx": 1,
+   "area": "wb",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Podómetro mecánico",
+   "desc": "Relojeros del siglo XVIII construyen podómetros de péndulo.",
+   "ref": "Perrelet AL, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "caltrac",
+   "year": 1984,
+   "approx": 1,
+   "area": "wb",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Acelerómetro Caltrac",
+   "desc": "Uno de los primeros contadores de actividad comerciales.",
+   "ref": "Caltrac, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "csa7164",
+   "year": 1995,
+   "approx": 1,
+   "area": "wb",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Acelerómetro de investigación (ActiGraph 7164)",
+   "desc": "Monitor de actividad de los grandes estudios epidemiológicos.",
+   "ref": "Computer Science and Applications, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "troiano",
+   "year": 2008,
+   "approx": 0,
+   "area": "wb",
+   "strand": 0,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Actividad física medida con acelerómetro (NHANES)",
+   "desc": "Menos del 5 % de los adultos cumple las recomendaciones medidas objetivamente.",
+   "ref": "Troiano RP et al., Med Sci Sports Exerc 2008;40:181-188",
+   "link": "https://doi.org/10.1249/mss.0b013e31815a51b3"
+  },
+  {
+   "id": "gt3x",
+   "year": 2009,
+   "approx": 1,
+   "area": "wb",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "ActiGraph GT3X",
+   "desc": "Acelerómetro triaxial de investigación.",
+   "ref": "ActiGraph, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "ggir",
+   "year": 2013,
+   "approx": 0,
+   "area": "wb",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Acelerometría cruda de muñeca (van Hees)",
+   "desc": "Separa gravedad y movimiento; base del paquete GGIR.",
+   "ref": "van Hees VT et al., PLoS One 2013;8:e61691",
+   "link": "https://doi.org/10.1371/journal.pone.0061691"
+  },
+  {
+   "id": "ukbiobank",
+   "year": 2017,
+   "approx": 0,
+   "area": "wb",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Acelerometría en UK Biobank",
+   "desc": "Más de 100 000 personas con acelerómetro de muñeca durante una semana.",
+   "ref": "Doherty A et al., PLoS One 2017;12:e0169649",
+   "link": "https://doi.org/10.1371/journal.pone.0169649"
+  },
+  {
+   "id": "who2020",
+   "year": 2020,
+   "approx": 0,
+   "area": "wb",
+   "strand": 0,
+   "type": "n",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Directrices de la OMS sobre actividad física 2020",
+   "desc": "Recomendaciones de actividad física y sedentarismo para todas las edades.",
+   "ref": "Bull FC et al., Br J Sports Med 2020;54:1451-1462",
+   "link": "https://doi.org/10.1136/bjsports-2020-102955"
+  },
+  {
+   "id": "paluch2022",
+   "year": 2022,
+   "approx": 0,
+   "area": "wb",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Pasos diarios y mortalidad",
+   "desc": "Metaanálisis: más pasos por día, menor mortalidad, hasta un plateau según la edad.",
+   "ref": "Paluch AE et al., Lancet Public Health 2022;7:e219-e228",
+   "link": "https://doi.org/10.1016/S2468-2667(21)00302-9"
+  },
+  {
+   "id": "foucault",
+   "year": 1852,
+   "approx": 0,
+   "area": "wb",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Giroscopio (Foucault)",
+   "desc": "Demuestra la rotación terrestre; antecesor de los giroscopios.",
+   "ref": "Foucault L, 1852",
+   "link": ""
+  },
+  {
+   "id": "memsgyro",
+   "year": 1991,
+   "approx": 1,
+   "area": "wb",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Giroscopio MEMS",
+   "desc": "Giroscopios de silicio que hacen posible la IMU de bajo costo.",
+   "ref": "Draper Laboratory, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "aminian2002",
+   "year": 2002,
+   "approx": 0,
+   "area": "wb",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Marcha con giroscopios (Aminian)",
+   "desc": "Parámetros espaciotemporales de la marcha con giroscopios en la pierna.",
+   "ref": "Aminian K et al., J Biomech 2002;35:689-699",
+   "link": "https://doi.org/10.1016/S0021-9290(02)00008-8"
+  },
+  {
+   "id": "opal",
+   "year": 2010,
+   "approx": 1,
+   "area": "wb",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Sensores APDM Opal",
+   "desc": "IMU sincronizadas para marcha y equilibrio clínico.",
+   "ref": "APDM, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "awinda",
+   "year": 2013,
+   "approx": 1,
+   "area": "wb",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Xsens MTw Awinda",
+   "desc": "IMU inalámbricas sincronizadas para captura de movimiento.",
+   "ref": "Xsens, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "movesense",
+   "year": 2017,
+   "approx": 1,
+   "area": "wb",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Movesense",
+   "desc": "Sensor abierto con IMU y ECG programable.",
+   "ref": "Movesense, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "bluetrident",
+   "year": 2019,
+   "approx": 1,
+   "area": "wb",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "IMU de alto rango para impactos",
+   "desc": "Acelerómetro de alta g para impactos deportivos.",
+   "ref": "Vicon Blue Trident, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "jawbone",
+   "year": 2011,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Jawbone UP",
+   "desc": "Pulsera de actividad y sueño de consumo masivo.",
+   "ref": "Jawbone, 2011",
+   "link": ""
+  },
+  {
+   "id": "healthkit",
+   "year": 2014,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Apple HealthKit",
+   "desc": "Centraliza datos de salud y ejercicio en el teléfono.",
+   "ref": "Apple, 2014",
+   "link": ""
+  },
+  {
+   "id": "zwift",
+   "year": 2014,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Zwift",
+   "desc": "Ciclismo virtual con rodillo inteligente y potencia en línea.",
+   "ref": "Zwift, 2014",
+   "link": ""
+  },
+  {
+   "id": "peloton",
+   "year": 2014,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Peloton",
+   "desc": "Bicicleta conectada con clases en vivo y métricas.",
+   "ref": "Peloton, 2014",
+   "link": ""
+  },
+  {
+   "id": "oura",
+   "year": 2015,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Anillo Oura",
+   "desc": "Anillo con temperatura, pulso y movimiento para sueño y recuperación.",
+   "ref": "Oura, 2015",
+   "link": ""
+  },
+  {
+   "id": "whoopstrap",
+   "year": 2015,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Banda WHOOP",
+   "desc": "Banda sin pantalla que estima esfuerzo y recuperación con VFC.",
+   "ref": "WHOOP, 2015",
+   "link": ""
+  },
+  {
+   "id": "pokemongo",
+   "year": 2016,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Pokémon GO",
+   "desc": "Juego de realidad aumentada que hizo caminar a millones de personas.",
+   "ref": "Niantic, 2016",
+   "link": ""
+  },
+  {
+   "id": "polarh10",
+   "year": 2017,
+   "approx": 1,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Banda de pecho Polar H10",
+   "desc": "Banda ECG con Bluetooth usada como referencia de frecuencia cardíaca.",
+   "ref": "Polar, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "googlefitbit",
+   "year": 2021,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Google compra Fitbit",
+   "desc": "Los datos de actividad pasan a un gigante tecnológico; debate sobre privacidad.",
+   "ref": "Google, 2021",
+   "link": ""
+  },
+  {
+   "id": "smartring",
+   "year": 2024,
+   "approx": 1,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 1,
+   "name": "Anillos inteligentes con resúmenes por IA",
+   "desc": "Varias marcas lanzan anillos con sensores y asistentes.",
+   "ref": "Mercado 2024, aproximado",
+   "link": ""
+  },
+  {
+   "id": "airpods3",
+   "year": 2025,
+   "approx": 0,
+   "area": "wb",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "Auriculares con frecuencia cardíaca (AirPods Pro 3)",
+   "desc": "Sensores de pulso en el oído que miden la FC durante el entrenamiento.",
+   "ref": "Apple, 2025",
+   "link": "https://support.apple.com/guide/airpods/dev1b40fb47d"
+  },
+  {
+   "id": "stockholm1912",
+   "year": 1912,
+   "approx": 0,
+   "area": "tr",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cronometraje eléctrico en Estocolmo 1912",
+   "desc": "Primeros Juegos con cronometraje eléctrico semiautomático y foto en la meta.",
+   "ref": "Juegos Olímpicos de Estocolmo 1912",
+   "link": ""
+  },
+  {
+   "id": "heuer1916",
+   "year": 1916,
+   "approx": 0,
+   "area": "tr",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cronógrafo de centésimas (Heuer Mikrograph)",
+   "desc": "Primer cronómetro mecánico con precisión de 1/100 s.",
+   "ref": "Heuer, 1916",
+   "link": ""
+  },
+  {
+   "id": "kirby1932",
+   "year": 1932,
+   "approx": 0,
+   "area": "tr",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cámara de llegada Kirby",
+   "desc": "Cámara de cine con cronómetro integrado en la meta de Los Ángeles 1932.",
+   "ref": "Juegos Olímpicos de Los Ángeles 1932",
+   "link": ""
+  },
+  {
+   "id": "touchpad",
+   "year": 1967,
+   "approx": 0,
+   "area": "tr",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Placas de toque en natación",
+   "desc": "El toque del nadador detiene el cronómetro.",
+   "ref": "Omega, Juegos Panamericanos 1967",
+   "link": ""
+  },
+  {
+   "id": "iaaf1977",
+   "year": 1977,
+   "approx": 0,
+   "area": "tr",
+   "strand": 0,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cronometraje automático obligatorio para récords",
+   "desc": "La IAAF exige tiempos electrónicos para récords en pruebas cortas.",
+   "ref": "IAAF, 1977",
+   "link": ""
+  },
+  {
+   "id": "falsestart",
+   "year": 1990,
+   "approx": 1,
+   "area": "tr",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Detección electrónica de salida falsa",
+   "desc": "Sensores en los tacos que miden el tiempo de reacción.",
+   "ref": "Industria del cronometraje, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "transit",
+   "year": 1964,
+   "approx": 0,
+   "area": "tr",
+   "strand": 1,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Sistema satelital Transit",
+   "desc": "Primer sistema de navegación por satélite.",
+   "ref": "Marina de EE. UU., 1964",
+   "link": ""
+  },
+  {
+   "id": "navstar",
+   "year": 1978,
+   "approx": 0,
+   "area": "tr",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Primer satélite GPS",
+   "desc": "Lanzamiento del primer satélite NAVSTAR.",
+   "ref": "Departamento de Defensa de EE. UU., 1978",
+   "link": ""
+  },
+  {
+   "id": "gpsfoc",
+   "year": 1995,
+   "approx": 0,
+   "area": "tr",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "GPS plenamente operativo",
+   "desc": "La constelación alcanza su capacidad operativa completa.",
+   "ref": "Departamento de Defensa de EE. UU., 1995",
+   "link": ""
+  },
+  {
+   "id": "glonass",
+   "year": 2011,
+   "approx": 0,
+   "area": "tr",
+   "strand": 1,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "GLONASS con cobertura global",
+   "desc": "La constelación rusa vuelve a cubrir todo el planeta.",
+   "ref": "Rusia, 2011",
+   "link": ""
+  },
+  {
+   "id": "lps",
+   "year": 2012,
+   "approx": 1,
+   "area": "tr",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Posicionamiento local por radio (LPS/UWB)",
+   "desc": "Antenas en el estadio que ubican a los jugadores con alta frecuencia.",
+   "ref": "Kinexon y otros, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "epts2015",
+   "year": 2015,
+   "approx": 0,
+   "area": "tr",
+   "strand": 1,
+   "type": "n",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "La IFAB permite el seguimiento electrónico en partidos (EPTS)",
+   "desc": "En marzo de 2015 se aprueban en principio los dispositivos de seguimiento y FIFA recibe el mandato de crear un estándar.",
+   "ref": "FIFA, 26 de abril de 2016",
+   "link": "https://inside.fifa.com/news/epts-workshop-hosted-in-london-2782963"
+  },
+  {
+   "id": "galileo",
+   "year": 2016,
+   "approx": 0,
+   "area": "tr",
+   "strand": 1,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Galileo inicia servicios",
+   "desc": "El sistema europeo de navegación empieza a operar.",
+   "ref": "Unión Europea, 2016",
+   "link": ""
+  },
+  {
+   "id": "scott2016",
+   "year": 2016,
+   "approx": 0,
+   "area": "tr",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Validez de los GPS deportivos",
+   "desc": "Revisión de validez y confiabilidad de los GPS en deportes de equipo.",
+   "ref": "Scott MTU et al., J Strength Cond Res 2016;30:1470-1490",
+   "link": "https://doi.org/10.1519/JSC.0000000000001221"
+  },
+  {
+   "id": "eptsqp",
+   "year": 2017,
+   "approx": 0,
+   "area": "tr",
+   "strand": 1,
+   "type": "n",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Programa de calidad FIFA para EPTS",
+   "desc": "Certifica la seguridad de los wearables (2017) y, desde 2019, la exactitud de sistemas ópticos y wearables frente a Vicon.",
+   "ref": "FIFA, 2017-2019",
+   "link": "https://inside.fifa.com/technical/football-technology/standards/epts/epts-testing-process"
+  },
+  {
+   "id": "radargun",
+   "year": 1975,
+   "approx": 1,
+   "area": "tr",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Pistola de radar",
+   "desc": "Mide la velocidad del lanzamiento o del saque.",
+   "ref": "Industria, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "cyclops",
+   "year": 1980,
+   "approx": 0,
+   "area": "tr",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cyclops en Wimbledon",
+   "desc": "Haz infrarrojo que avisa cuando el saque cae fuera.",
+   "ref": "Wimbledon, 1980",
+   "link": ""
+  },
+  {
+   "id": "nflreplay",
+   "year": 1986,
+   "approx": 0,
+   "area": "tr",
+   "strand": 2,
+   "type": "n",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Repetición para arbitrar en la NFL",
+   "desc": "Primera revisión de jugadas con video para arbitraje.",
+   "ref": "NFL, 1986",
+   "link": ""
+  },
+  {
+   "id": "amisco",
+   "year": 1998,
+   "approx": 1,
+   "area": "tr",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Amisco: tracking óptico en fútbol",
+   "desc": "Cámaras para seguir a todos los jugadores.",
+   "ref": "Amisco, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "tmo",
+   "year": 2001,
+   "approx": 1,
+   "area": "tr",
+   "strand": 2,
+   "type": "n",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Árbitro de video en rugby (TMO)",
+   "desc": "Revisión televisiva de ensayos.",
+   "ref": "Rugby, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "trackman",
+   "year": 2003,
+   "approx": 0,
+   "area": "tr",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "TrackMan: radar Doppler",
+   "desc": "Velocidad, giro y trayectoria de la pelota en golf y béisbol.",
+   "ref": "TrackMan, 2003",
+   "link": ""
+  },
+  {
+   "id": "pitchfx",
+   "year": 2006,
+   "approx": 0,
+   "area": "tr",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "A",
+   "ai": 0,
+   "name": "PITCHf/x",
+   "desc": "Primer seguimiento automático de lanzamientos (postemporada 2006; todos los estadios en 2008).",
+   "ref": "MLB",
+   "link": "https://www.mlb.com/glossary/miscellaneous/pitch-tracking-era"
+  },
+  {
+   "id": "drs",
+   "year": 2008,
+   "approx": 0,
+   "area": "tr",
+   "strand": 2,
+   "type": "n",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Revisión de decisiones en críquet (DRS)",
+   "desc": "Hawk-Eye y sonido para revisar decisiones arbitrales.",
+   "ref": "ICC, 2008",
+   "link": ""
+  },
+  {
+   "id": "glt2012",
+   "year": 2012,
+   "approx": 0,
+   "area": "tr",
+   "strand": 2,
+   "type": "n",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "La IFAB aprueba la tecnología de línea de gol",
+   "desc": "El 5 de julio de 2012 entra en las Reglas de Juego, con certificación de los sistemas.",
+   "ref": "IFAB, 2012",
+   "link": "https://inside.fifa.com/innovation/world-cup-2022/goal-line-technology"
+  },
+  {
+   "id": "hawkeyemlb",
+   "year": 2020,
+   "approx": 0,
+   "area": "tr",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "Hawk-Eye en Statcast (MLB)",
+   "desc": "Doce cámaras por estadio siguen pelota, jugadores y esqueletos; el bate desde 2023.",
+   "ref": "MLB, 2020",
+   "link": "https://www.mlb.com/news/2020-statcast-update-includes-pose-tracking-capabilities"
+  },
+  {
+   "id": "trimp",
+   "year": 1993,
+   "approx": 1,
+   "area": "da",
+   "strand": 0,
+   "type": "p",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "TRIMP por zonas",
+   "desc": "Carga de entrenamiento con zonas de frecuencia cardíaca.",
+   "ref": "Edwards S, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "tss",
+   "year": 2003,
+   "approx": 1,
+   "area": "da",
+   "strand": 0,
+   "type": "p",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Training Stress Score",
+   "desc": "Carga en ciclismo con potencia normalizada.",
+   "ref": "Coggan A, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "fuller2006",
+   "year": 2006,
+   "approx": 0,
+   "area": "da",
+   "strand": 0,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Consenso de vigilancia de lesiones en fútbol",
+   "desc": "Definiciones y métodos para registrar lesiones.",
+   "ref": "Fuller CW et al., Br J Sports Med 2006;40:193-201",
+   "link": "https://doi.org/10.1136/bjsm.2005.025270"
+  },
+  {
+   "id": "meeuwisse",
+   "year": 2007,
+   "approx": 0,
+   "area": "da",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Modelo dinámico de la lesión deportiva",
+   "desc": "La lesión como proceso recursivo de adaptación y exposición.",
+   "ref": "Meeuwisse WH et al., Clin J Sport Med 2007;17:215-219",
+   "link": "https://doi.org/10.1097/JSM.0b013e3180592a48"
+  },
+  {
+   "id": "hulin2014",
+   "year": 2014,
+   "approx": 0,
+   "area": "da",
+   "strand": 0,
+   "type": "p",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Razón de carga aguda:crónica (Hulin)",
+   "desc": "Los picos de carga semanal frente a la media de 4 semanas se asocian con más lesiones en lanzadores de críquet.",
+   "ref": "Hulin BT et al., Br J Sports Med 2014;48:708-712",
+   "link": "https://doi.org/10.1136/bjsports-2013-092524"
+  },
+  {
+   "id": "bahr2016",
+   "year": 2016,
+   "approx": 0,
+   "area": "da",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Por qué las pruebas de cribado no predicen lesiones",
+   "desc": "Límites estadísticos de predecir lesiones con pruebas.",
+   "ref": "Bahr R, Br J Sports Med 2016;50:776-780",
+   "link": "https://doi.org/10.1136/bjsports-2016-096256"
+  },
+  {
+   "id": "ioc2016",
+   "year": 2016,
+   "approx": 0,
+   "area": "da",
+   "strand": 0,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Consenso del COI sobre carga y lesión",
+   "desc": "Cómo la carga se relaciona con lesión y enfermedad.",
+   "ref": "Soligard T et al., Br J Sports Med 2016;50:1030-1041",
+   "link": "https://doi.org/10.1136/bjsports-2016-096581"
+  },
+  {
+   "id": "ioc2020",
+   "year": 2020,
+   "approx": 0,
+   "area": "da",
+   "strand": 0,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Consenso del COI de vigilancia epidemiológica",
+   "desc": "Métodos para registrar lesiones y enfermedades (STROBE-SIIS).",
+   "ref": "Bahr R et al., Br J Sports Med 2020;54:372-389",
+   "link": "https://doi.org/10.1136/bjsports-2019-101969"
+  },
+  {
+   "id": "chadwick",
+   "year": 1859,
+   "approx": 0,
+   "area": "da",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Box score de Chadwick",
+   "desc": "Henry Chadwick crea la planilla estadística del béisbol.",
+   "ref": "Chadwick H, 1859",
+   "link": ""
+  },
+  {
+   "id": "reep",
+   "year": 1968,
+   "approx": 0,
+   "area": "da",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Análisis de pases (Reep y Benjamin)",
+   "desc": "Primer análisis estadístico de secuencias de pases en fútbol.",
+   "ref": "Reep C, Benjamin B, J R Stat Soc A 1968;131:581-585",
+   "link": "https://doi.org/10.2307/2343726"
+  },
+  {
+   "id": "sabr",
+   "year": 1971,
+   "approx": 0,
+   "area": "da",
+   "strand": 1,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Sociedad de Investigación del Béisbol (SABR)",
+   "desc": "Origen del término sabermetría.",
+   "ref": "SABR, 1971",
+   "link": ""
+  },
+  {
+   "id": "elo",
+   "year": 1978,
+   "approx": 0,
+   "area": "da",
+   "strand": 1,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Sistema Elo",
+   "desc": "Clasificación por resultados esperados; hoy en fútbol y tenis.",
+   "ref": "Elo AE, 1978",
+   "link": ""
+  },
+  {
+   "id": "wyscout",
+   "year": 2004,
+   "approx": 1,
+   "area": "da",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Wyscout",
+   "desc": "Plataforma de video y eventos para scouting.",
+   "ref": "Wyscout, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "xg",
+   "year": 2012,
+   "approx": 1,
+   "area": "da",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "C",
+   "ai": 1,
+   "name": "Goles esperados (xG)",
+   "desc": "Probabilidad de gol de cada remate según posición y contexto.",
+   "ref": "Analítica de fútbol, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "pitchcontrol",
+   "year": 2018,
+   "approx": 1,
+   "area": "da",
+   "strand": 1,
+   "type": "p",
+   "peso": 1,
+   "ev": "C",
+   "ai": 1,
+   "name": "Control del espacio (pitch control)",
+   "desc": "Probabilidad de controlar cada zona del campo con datos de tracking.",
+   "ref": "Spearman W, MIT Sloan 2018",
+   "link": ""
+  },
+  {
+   "id": "bigdatabowl",
+   "year": 2019,
+   "approx": 0,
+   "area": "da",
+   "strand": 1,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "NFL Big Data Bowl",
+   "desc": "Concurso abierto con datos de tracking de la NFL.",
+   "ref": "NFL, 2019",
+   "link": ""
+  },
+  {
+   "id": "statsbomb360",
+   "year": 2020,
+   "approx": 1,
+   "area": "da",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 1,
+   "name": "StatsBomb 360",
+   "desc": "Eventos con la posición de todos los jugadores visibles.",
+   "ref": "StatsBomb, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "visicalc",
+   "year": 1979,
+   "approx": 0,
+   "area": "da",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "VisiCalc",
+   "desc": "Primera hoja de cálculo para computadora personal.",
+   "ref": "Bricklin D, Frankston B, 1979",
+   "link": ""
+  },
+  {
+   "id": "excel",
+   "year": 1985,
+   "approx": 0,
+   "area": "da",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Microsoft Excel",
+   "desc": "La hoja de cálculo más usada para registrar cargas y pruebas.",
+   "ref": "Microsoft, 1985",
+   "link": ""
+  },
+  {
+   "id": "sportscode",
+   "year": 1997,
+   "approx": 1,
+   "area": "da",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "SportsCode",
+   "desc": "Codificación de eventos sobre el video del partido.",
+   "ref": "Sportstec, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "hudl",
+   "year": 2006,
+   "approx": 0,
+   "area": "da",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Hudl",
+   "desc": "Video y análisis para equipos.",
+   "ref": "Hudl, 2006",
+   "link": ""
+  },
+  {
+   "id": "smartabase",
+   "year": 2007,
+   "approx": 1,
+   "area": "da",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Sistemas de gestión de deportistas",
+   "desc": "Bases de datos de carga, bienestar y salud del equipo.",
+   "ref": "Smartabase y otros, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "shiny",
+   "year": 2012,
+   "approx": 1,
+   "area": "da",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Tableros con R Shiny",
+   "desc": "Reportes web interactivos desde R.",
+   "ref": "RStudio, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "jupyter",
+   "year": 2014,
+   "approx": 0,
+   "area": "da",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Project Jupyter",
+   "desc": "Cuadernos interactivos para análisis reproducible.",
+   "ref": "Project Jupyter, 2014",
+   "link": ""
+  },
+  {
+   "id": "helsinki",
+   "year": 1964,
+   "approx": 0,
+   "area": "da",
+   "strand": 3,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Declaración de Helsinki",
+   "desc": "Principios éticos para investigar con seres humanos.",
+   "ref": "Asociación Médica Mundial, 1964",
+   "link": ""
+  },
+  {
+   "id": "wada",
+   "year": 1999,
+   "approx": 0,
+   "area": "da",
+   "strand": 3,
+   "type": "n",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Agencia Mundial Antidopaje",
+   "desc": "Código mundial y sistemas de datos antidopaje.",
+   "ref": "AMA, 1999",
+   "link": ""
+  },
+  {
+   "id": "ley29733",
+   "year": 2011,
+   "approx": 0,
+   "area": "da",
+   "strand": 3,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Ley peruana de protección de datos personales",
+   "desc": "Ley 29733: los datos de salud del deportista exigen consentimiento.",
+   "ref": "Ley N.° 29733, Perú, 2011",
+   "link": ""
+  },
+  {
+   "id": "osf",
+   "year": 2013,
+   "approx": 0,
+   "area": "da",
+   "strand": 3,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Open Science Framework",
+   "desc": "Preregistrar y compartir datos y materiales.",
+   "ref": "Center for Open Science, 2013",
+   "link": ""
+  },
+  {
+   "id": "fair2016",
+   "year": 2016,
+   "approx": 0,
+   "area": "da",
+   "strand": 3,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Principios FAIR",
+   "desc": "Datos encontrables, accesibles, interoperables y reutilizables.",
+   "ref": "Wilkinson MD et al., Sci Data 2016;3:160018",
+   "link": "https://doi.org/10.1038/sdata.2016.18"
+  },
+  {
+   "id": "gdpr",
+   "year": 2018,
+   "approx": 0,
+   "area": "da",
+   "strand": 3,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Reglamento General de Protección de Datos (UE)",
+   "desc": "Datos biométricos y de salud como categoría especial.",
+   "ref": "Reglamento (UE) 2016/679, aplicable desde 2018",
+   "link": ""
+  },
+  {
+   "id": "euclides",
+   "year": -300,
+   "approx": 1,
+   "area": "se",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Elementos de Euclides",
+   "desc": "Geometría axiomática: base de toda medición espacial.",
+   "ref": "Euclides, c. 300 a. C.",
+   "link": ""
+  },
+  {
+   "id": "descartes",
+   "year": 1637,
+   "approx": 0,
+   "area": "se",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Geometría analítica (Descartes)",
+   "desc": "Coordenadas cartesianas: el movimiento se describe con números.",
+   "ref": "Descartes R, La Géométrie, 1637",
+   "link": ""
+  },
+  {
+   "id": "euler1776",
+   "year": 1776,
+   "approx": 0,
+   "area": "se",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Ángulos de Euler",
+   "desc": "Orientación de un cuerpo rígido con tres rotaciones sucesivas.",
+   "ref": "Euler L, 1776",
+   "link": ""
+  },
+  {
+   "id": "lagrange",
+   "year": 1788,
+   "approx": 0,
+   "area": "se",
+   "strand": 0,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Mecánica analítica (Lagrange)",
+   "desc": "Dinámica formulada con energías; base de modelos musculoesqueléticos.",
+   "ref": "Lagrange JL, Mécanique analytique, 1788",
+   "link": ""
+  },
+  {
+   "id": "hamilton",
+   "year": 1843,
+   "approx": 0,
+   "area": "se",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Cuaterniones (Hamilton)",
+   "desc": "Rotaciones sin bloqueo de cardán; los usan las IMU.",
+   "ref": "Hamilton WR, 1843",
+   "link": ""
+  },
+  {
+   "id": "gabor",
+   "year": 1946,
+   "approx": 0,
+   "area": "se",
+   "strand": 1,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Análisis tiempo-frecuencia (Gabor)",
+   "desc": "Ventanas de tiempo y frecuencia para estudiar señales.",
+   "ref": "Gabor D, J IEE 1946;93:429-457",
+   "link": ""
+  },
+  {
+   "id": "welch",
+   "year": 1967,
+   "approx": 0,
+   "area": "se",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Espectro por el método de Welch",
+   "desc": "Promedio de periodogramas; estándar en EMG y VFC.",
+   "ref": "Welch PD, IEEE Trans Audio Electroacoust 1967;15:70-73",
+   "link": "https://doi.org/10.1109/TAU.1967.1161901"
+  },
+  {
+   "id": "dfa",
+   "year": 1995,
+   "approx": 0,
+   "area": "se",
+   "strand": 1,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Análisis de fluctuaciones sin tendencia (DFA)",
+   "desc": "Correlaciones fractales en la FC y en la marcha.",
+   "ref": "Peng CK et al., Chaos 1995;5:82-87",
+   "link": "https://doi.org/10.1063/1.166141"
+  },
+  {
+   "id": "sampen",
+   "year": 2000,
+   "approx": 0,
+   "area": "se",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Entropía muestral",
+   "desc": "Complejidad de series cortas como la VFC.",
+   "ref": "Richman JS, Moorman JR, Am J Physiol 2000;278:H2039-H2049",
+   "link": "https://doi.org/10.1152/ajpheart.2000.278.6.H2039"
+  },
+  {
+   "id": "wiener",
+   "year": 1949,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Filtro de Wiener",
+   "desc": "Filtrado óptimo de señales con ruido.",
+   "ref": "Wiener N, 1949",
+   "link": ""
+  },
+  {
+   "id": "dtw",
+   "year": 1978,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Alineamiento temporal dinámico (DTW)",
+   "desc": "Compara series a distinta velocidad; útil para gestos deportivos.",
+   "ref": "Sakoe H, Chiba S, IEEE Trans ASSP 1978;26:43-49",
+   "link": "https://doi.org/10.1109/TASSP.1978.1163055"
+  },
+  {
+   "id": "particle",
+   "year": 1993,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Filtro de partículas",
+   "desc": "Estimación bayesiana no lineal por muestreo.",
+   "ref": "Gordon NJ et al., IEE Proc F 1993;140:107-113",
+   "link": "https://doi.org/10.1049/ip-f-2.1993.0015"
+  },
+  {
+   "id": "mahony",
+   "year": 2008,
+   "approx": 0,
+   "area": "se",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Filtro complementario (Mahony)",
+   "desc": "Orientación con giroscopio y acelerómetro.",
+   "ref": "Mahony R et al., IEEE Trans Autom Control 2008;53:1203-1218",
+   "link": "https://doi.org/10.1109/TAC.2008.923738"
+  },
+  {
+   "id": "bayes",
+   "year": 1763,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Teorema de Bayes",
+   "desc": "Actualizar creencias con datos; base de la inferencia bayesiana.",
+   "ref": "Bayes T, Phil Trans R Soc 1763",
+   "link": ""
+  },
+  {
+   "id": "pearson1895",
+   "year": 1895,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Correlación de Pearson",
+   "desc": "Coeficiente de correlación lineal.",
+   "ref": "Pearson K, 1895",
+   "link": ""
+  },
+  {
+   "id": "gosset",
+   "year": 1908,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Prueba t de Student",
+   "desc": "Inferencia con muestras pequeñas.",
+   "ref": "Student, Biometrika 1908;6:1-25",
+   "link": "https://doi.org/10.1093/biomet/6.1.1"
+  },
+  {
+   "id": "fisher1925",
+   "year": 1925,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Métodos estadísticos de Fisher",
+   "desc": "Análisis de varianza y diseño experimental.",
+   "ref": "Fisher RA, 1925",
+   "link": ""
+  },
+  {
+   "id": "shroutfleiss",
+   "year": 1979,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Correlación intraclase (Shrout y Fleiss)",
+   "desc": "Formas del ICC para la confiabilidad entre evaluadores.",
+   "ref": "Shrout PE, Fleiss JL, Psychol Bull 1979;86:420-428",
+   "link": "https://doi.org/10.1037/0033-2909.86.2.420"
+  },
+  {
+   "id": "efron",
+   "year": 1979,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Bootstrap (Efron)",
+   "desc": "Remuestreo para estimar la incertidumbre.",
+   "ref": "Efron B, Ann Stat 1979;7:1-26",
+   "link": "https://doi.org/10.1214/aos/1176344552"
+  },
+  {
+   "id": "lairdware",
+   "year": 1982,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Modelos de efectos mixtos",
+   "desc": "Medidas repetidas, como el seguimiento de deportistas.",
+   "ref": "Laird NM, Ware JH, Biometrics 1982;38:963-974",
+   "link": "https://doi.org/10.2307/2529876"
+  },
+  {
+   "id": "blandaltman",
+   "year": 1986,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Límites de acuerdo de Bland-Altman",
+   "desc": "Método para comparar dos instrumentos de medición.",
+   "ref": "Bland JM, Altman DG, Lancet 1986;1:307-310",
+   "link": "https://doi.org/10.1016/S0140-6736(86)90837-8"
+  },
+  {
+   "id": "cohen1988",
+   "year": 1988,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Tamaño del efecto y potencia (Cohen)",
+   "desc": "Análisis de potencia y tamaños de efecto.",
+   "ref": "Cohen J, 1988",
+   "link": ""
+  },
+  {
+   "id": "hopkins2000",
+   "year": 2000,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Confiabilidad en medicina deportiva (Hopkins)",
+   "desc": "Error típico y cambio útil para seguir deportistas.",
+   "ref": "Hopkins WG, Sports Med 2000;30:1-15",
+   "link": "https://doi.org/10.2165/00007256-200030010-00001"
+  },
+  {
+   "id": "spm2010",
+   "year": 2010,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Mapeo estadístico paramétrico (SPM) en biomecánica",
+   "desc": "Analiza curvas completas de fuerza o cinemática en lugar de picos aislados.",
+   "ref": "Pataky TC, J Biomech 2010;43:1976-1982",
+   "link": "https://doi.org/10.1016/j.jbiomech.2010.03.008"
+  },
+  {
+   "id": "kooli2016",
+   "year": 2016,
+   "approx": 0,
+   "area": "se",
+   "strand": 3,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Guía para reportar el ICC (Koo y Li)",
+   "desc": "Cómo elegir y reportar el ICC.",
+   "ref": "Koo TK, Li MY, J Chiropr Med 2016;15:155-163",
+   "link": "https://doi.org/10.1016/j.jcm.2016.02.012"
+  },
+  {
+   "id": "volta",
+   "year": 1800,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Pila de Volta",
+   "desc": "Primera fuente continua de corriente eléctrica.",
+   "ref": "Volta A, 1800",
+   "link": ""
+  },
+  {
+   "id": "faraday",
+   "year": 1831,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Inducción electromagnética (Faraday)",
+   "desc": "Base de generadores, motores y sensores inductivos.",
+   "ref": "Faraday M, 1831",
+   "link": ""
+  },
+  {
+   "id": "hall",
+   "year": 1879,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Efecto Hall",
+   "desc": "Sensor de campo magnético en encoders y magnetómetros.",
+   "ref": "Hall EH, 1879",
+   "link": ""
+  },
+  {
+   "id": "piezores",
+   "year": 1954,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Piezorresistividad del silicio (Smith)",
+   "desc": "El silicio cambia su resistencia al deformarse: base de los sensores MEMS.",
+   "ref": "Smith CS, Phys Rev 1954;94:42-49",
+   "link": "https://doi.org/10.1103/PhysRev.94.42"
+  },
+  {
+   "id": "laser",
+   "year": 1960,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Láser (Maiman)",
+   "desc": "Luz coherente para medir distancias, velocidades y tiempos.",
+   "ref": "Maiman TH, 1960",
+   "link": ""
+  },
+  {
+   "id": "led",
+   "year": 1962,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "LED visible (Holonyak)",
+   "desc": "Diodo emisor de luz; base de fotocélulas y oxímetros.",
+   "ref": "Holonyak N, 1962",
+   "link": ""
+  },
+  {
+   "id": "fsr",
+   "year": 1977,
+   "approx": 1,
+   "area": "el",
+   "strand": 0,
+   "type": "pt",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Resistencia sensible a la fuerza (FSR)",
+   "desc": "Película cuya resistencia baja con la presión; linaje del Velostat en sensores plantares.",
+   "ref": "Eventoff F, Interlink, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "arm",
+   "year": 1985,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Arquitectura ARM",
+   "desc": "Procesadores de bajo consumo en relojes, celulares y sensores.",
+   "ref": "Acorn, 1985",
+   "link": ""
+  },
+  {
+   "id": "arduino",
+   "year": 2005,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "pr",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Arduino",
+   "desc": "Placa abierta que democratiza la instrumentación de bajo costo.",
+   "ref": "Banzi M et al., 2005",
+   "link": "https://www.arduino.cc"
+  },
+  {
+   "id": "tof",
+   "year": 2010,
+   "approx": 1,
+   "area": "el",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "C",
+   "ai": 0,
+   "name": "Cámaras de tiempo de vuelo (ToF)",
+   "desc": "Profundidad medida por el retraso de la luz.",
+   "ref": "Industria, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "raspberrypi",
+   "year": 2012,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Raspberry Pi",
+   "desc": "Computadora de placa única y bajo costo para laboratorios.",
+   "ref": "Raspberry Pi Foundation, 2012",
+   "link": ""
+  },
+  {
+   "id": "jetson",
+   "year": 2014,
+   "approx": 1,
+   "area": "el",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "C",
+   "ai": 1,
+   "name": "Cómputo en el borde (NVIDIA Jetson)",
+   "desc": "Módulos con GPU para visión artificial junto a la cámara.",
+   "ref": "NVIDIA, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "esp32",
+   "year": 2016,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "pr",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "ESP32",
+   "desc": "Microcontrolador con Wi-Fi y Bluetooth; corazón del firmware de BaroForce.",
+   "ref": "Espressif, 2016",
+   "link": ""
+  },
+  {
+   "id": "tpu",
+   "year": 2016,
+   "approx": 0,
+   "area": "el",
+   "strand": 0,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Procesadores para IA (TPU)",
+   "desc": "Chips especializados para redes neuronales.",
+   "ref": "Google, 2016",
+   "link": ""
+  },
+  {
+   "id": "babbage",
+   "year": 1837,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Máquina analítica (Babbage y Lovelace)",
+   "desc": "Computadora programable diseñada; Lovelace escribe el primer algoritmo.",
+   "ref": "Babbage C, 1837",
+   "link": ""
+  },
+  {
+   "id": "hollerith",
+   "year": 1890,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Tabuladora de Hollerith",
+   "desc": "Tarjetas perforadas para el censo; origen de IBM.",
+   "ref": "Hollerith H, 1890",
+   "link": ""
+  },
+  {
+   "id": "turing36",
+   "year": 1936,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Máquina de Turing",
+   "desc": "Define qué es computable.",
+   "ref": "Turing AM, Proc Lond Math Soc 1936;42:230-265",
+   "link": "https://doi.org/10.1112/plms/s2-42.1.230"
+  },
+  {
+   "id": "vonneumann",
+   "year": 1945,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Arquitectura de von Neumann",
+   "desc": "Programa almacenado en memoria.",
+   "ref": "von Neumann J, First Draft of a Report on the EDVAC, 1945",
+   "link": ""
+  },
+  {
+   "id": "spss",
+   "year": 1968,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "SPSS",
+   "desc": "Paquete estadístico de uso masivo en ciencias de la salud.",
+   "ref": "Nie N et al., 1968",
+   "link": ""
+  },
+  {
+   "id": "unix",
+   "year": 1969,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Unix",
+   "desc": "Sistema operativo que inspira Linux y macOS.",
+   "ref": "Bell Labs, 1969",
+   "link": ""
+  },
+  {
+   "id": "clang",
+   "year": 1972,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Lenguaje C",
+   "desc": "Lenguaje de sistemas y de firmware.",
+   "ref": "Ritchie D, Bell Labs, 1972",
+   "link": ""
+  },
+  {
+   "id": "apple2",
+   "year": 1977,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Apple II",
+   "desc": "Computadora personal de éxito masivo.",
+   "ref": "Apple, 1977",
+   "link": ""
+  },
+  {
+   "id": "linux",
+   "year": 1991,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Linux",
+   "desc": "Sistema operativo libre de servidores, nubes y robots.",
+   "ref": "Torvalds L, 1991",
+   "link": ""
+  },
+  {
+   "id": "aws",
+   "year": 2006,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Computación en la nube (AWS)",
+   "desc": "Servidores bajo demanda para guardar y procesar datos deportivos.",
+   "ref": "Amazon Web Services, 2006",
+   "link": ""
+  },
+  {
+   "id": "android",
+   "year": 2008,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Android y las tiendas de apps",
+   "desc": "El celular se vuelve plataforma de apps deportivas.",
+   "ref": "Google, 2008",
+   "link": ""
+  },
+  {
+   "id": "tensorflow",
+   "year": 2015,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "TensorFlow",
+   "desc": "Biblioteca abierta de aprendizaje profundo.",
+   "ref": "Google, 2015",
+   "link": ""
+  },
+  {
+   "id": "pytorch",
+   "year": 2016,
+   "approx": 0,
+   "area": "el",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "PyTorch",
+   "desc": "Biblioteca abierta de aprendizaje profundo dominante en investigación.",
+   "ref": "Meta AI, 2016",
+   "link": ""
+  },
+  {
+   "id": "marconi",
+   "year": 1895,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Radio (Marconi)",
+   "desc": "Transmisión inalámbrica; luego telemetría y radiodifusión deportiva.",
+   "ref": "Marconi G, 1895",
+   "link": ""
+  },
+  {
+   "id": "telemetria",
+   "year": 1957,
+   "approx": 1,
+   "area": "el",
+   "strand": 2,
+   "type": "h",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "Radiotelemetría fisiológica",
+   "desc": "Transmisión por radio del ECG del deportista en movimiento.",
+   "ref": "Literatura de fisiología, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "arpanet",
+   "year": 1969,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "ARPANET",
+   "desc": "Primera red de conmutación de paquetes, antecesora de Internet.",
+   "ref": "ARPA, 1969",
+   "link": ""
+  },
+  {
+   "id": "rfid",
+   "year": 1973,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "pt",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Patente RFID (Cardullo)",
+   "desc": "Etiqueta de radiofrecuencia con memoria; base del chip de carrera y del tracking.",
+   "ref": "Cardullo M, patente US 3,713,148 (1973)",
+   "link": ""
+  },
+  {
+   "id": "usb",
+   "year": 1996,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "n",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "USB",
+   "desc": "Conexión estándar para adquirir datos de sensores.",
+   "ref": "USB-IF, 1996",
+   "link": ""
+  },
+  {
+   "id": "wifi",
+   "year": 1997,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Wi-Fi (IEEE 802.11)",
+   "desc": "Norma de red inalámbrica local.",
+   "ref": "IEEE 802.11, 1997",
+   "link": ""
+  },
+  {
+   "id": "iot",
+   "year": 1999,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "Internet de las cosas",
+   "desc": "Kevin Ashton acuña el término: sensores conectados en todas partes.",
+   "ref": "Ashton K, 1999",
+   "link": ""
+  },
+  {
+   "id": "ant",
+   "year": 2004,
+   "approx": 1,
+   "area": "el",
+   "strand": 2,
+   "type": "n",
+   "peso": 1,
+   "ev": "C",
+   "ai": 0,
+   "name": "ANT+",
+   "desc": "Protocolo inalámbrico de bajo consumo para sensores deportivos.",
+   "ref": "Dynastream, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "lte",
+   "year": 2009,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "n",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "4G LTE",
+   "desc": "Datos móviles rápidos para video y datos en vivo.",
+   "ref": "3GPP, 2009",
+   "link": ""
+  },
+  {
+   "id": "g5",
+   "year": 2019,
+   "approx": 0,
+   "area": "el",
+   "strand": 2,
+   "type": "n",
+   "peso": 1,
+   "ev": "B",
+   "ai": 0,
+   "name": "5G",
+   "desc": "Baja latencia para estadios conectados.",
+   "ref": "3GPP, 2019",
+   "link": ""
+  },
+  {
+   "id": "mccullochpitts",
+   "year": 1943,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 1,
+   "name": "Neurona artificial (McCulloch y Pitts)",
+   "desc": "Primer modelo lógico de neurona.",
+   "ref": "McCulloch WS, Pitts W, Bull Math Biophys 1943;5:115-133",
+   "link": "https://doi.org/10.1007/BF02478259"
+  },
+  {
+   "id": "cybernetics",
+   "year": 1948,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Cibernética (Wiener)",
+   "desc": "Control y comunicación en el animal y la máquina.",
+   "ref": "Wiener N, 1948",
+   "link": ""
+  },
+  {
+   "id": "samuel",
+   "year": 1959,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Aprendizaje automático en damas (Samuel)",
+   "desc": "Acuña el término machine learning.",
+   "ref": "Samuel AL, IBM J Res Dev 1959;3:210-229",
+   "link": "https://doi.org/10.1147/rd.33.0210"
+  },
+  {
+   "id": "eliza",
+   "year": 1966,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "ELIZA",
+   "desc": "Primer programa conversacional.",
+   "ref": "Weizenbaum J, Commun ACM 1966;9:36-45",
+   "link": "https://doi.org/10.1145/365153.365168"
+  },
+  {
+   "id": "minsky69",
+   "year": 1969,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Perceptrons (Minsky y Papert)",
+   "desc": "Muestra los límites del perceptrón simple; contribuye al primer invierno.",
+   "ref": "Minsky M, Papert S, 1969",
+   "link": ""
+  },
+  {
+   "id": "fifthgen",
+   "year": 1982,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Proyecto japonés de Quinta Generación",
+   "desc": "Gran inversión estatal en IA lógica.",
+   "ref": "MITI, Japón, 1982",
+   "link": ""
+  },
+  {
+   "id": "hopfield82",
+   "year": 1982,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Redes de Hopfield",
+   "desc": "Memoria asociativa en redes neuronales recurrentes.",
+   "ref": "Hopfield JJ, PNAS 1982;79:2554-2558",
+   "link": "https://doi.org/10.1073/pnas.79.8.2554"
+  },
+  {
+   "id": "watson",
+   "year": 2011,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Watson gana Jeopardy!",
+   "desc": "IA de IBM que responde preguntas en lenguaje natural.",
+   "ref": "IBM, 2011",
+   "link": ""
+  },
+  {
+   "id": "alphago",
+   "year": 2016,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "p",
+   "peso": 3,
+   "ev": "B",
+   "ai": 1,
+   "name": "AlphaGo",
+   "desc": "Redes profundas y búsqueda vencen al campeón de go.",
+   "ref": "Silver D et al., Nature 2016;529:484-489",
+   "link": "https://doi.org/10.1038/nature16961"
+  },
+  {
+   "id": "alphafold",
+   "year": 2021,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "AlphaFold",
+   "desc": "Predice la estructura de proteínas con alta exactitud.",
+   "ref": "Jumper J et al., Nature 2021;596:583-589",
+   "link": "https://doi.org/10.1038/s41586-021-03819-2"
+  },
+  {
+   "id": "nobelchem24",
+   "year": 2024,
+   "approx": 0,
+   "area": "ia",
+   "strand": 0,
+   "type": "h",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Nobel de Química para la predicción de proteínas",
+   "desc": "Baker, Hassabis y Jumper premiados: la IA llega a la ciencia básica.",
+   "ref": "Premio Nobel de Química 2024",
+   "link": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
+  },
+  {
+   "id": "knn",
+   "year": 1951,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Vecinos más cercanos (Fix y Hodges)",
+   "desc": "Clasificación no paramétrica por similitud.",
+   "ref": "Fix E, Hodges JL, 1951",
+   "link": ""
+  },
+  {
+   "id": "cart",
+   "year": 1984,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Árboles de decisión CART",
+   "desc": "Clasificación y regresión con árboles interpretables.",
+   "ref": "Breiman L et al., 1984",
+   "link": ""
+  },
+  {
+   "id": "cnn89",
+   "year": 1989,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Red convolucional (LeCun)",
+   "desc": "Retropropagación aplicada a dígitos escritos a mano.",
+   "ref": "LeCun Y et al., Neural Comput 1989;1:541-551",
+   "link": "https://doi.org/10.1162/neco.1989.1.4.541"
+  },
+  {
+   "id": "adaboost",
+   "year": 1997,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Boosting (AdaBoost)",
+   "desc": "Combina clasificadores débiles en uno fuerte.",
+   "ref": "Freund Y, Schapire RE, J Comput Syst Sci 1997;55:119-139",
+   "link": "https://doi.org/10.1006/jcss.1997.1504"
+  },
+  {
+   "id": "lenet",
+   "year": 1998,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "LeNet-5",
+   "desc": "Red convolucional para reconocer documentos.",
+   "ref": "LeCun Y et al., Proc IEEE 1998;86:2278-2324",
+   "link": "https://doi.org/10.1109/5.726791"
+  },
+  {
+   "id": "gan",
+   "year": 2014,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Redes generativas adversarias (GAN)",
+   "desc": "Dos redes compiten para generar datos realistas.",
+   "ref": "Goodfellow I et al., NeurIPS 2014",
+   "link": ""
+  },
+  {
+   "id": "dqn",
+   "year": 2015,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Aprendizaje por refuerzo profundo (DQN)",
+   "desc": "Un agente aprende a jugar videojuegos desde píxeles.",
+   "ref": "Mnih V et al., Nature 2015;518:529-533",
+   "link": "https://doi.org/10.1038/nature14236"
+  },
+  {
+   "id": "resnet",
+   "year": 2016,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Redes residuales (ResNet)",
+   "desc": "Redes muy profundas entrenables con conexiones residuales.",
+   "ref": "He K et al., CVPR 2016",
+   "link": "https://doi.org/10.1109/CVPR.2016.90"
+  },
+  {
+   "id": "yolo",
+   "year": 2016,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "YOLO: detección en tiempo real",
+   "desc": "Detecta jugadores y balón en video en una sola pasada.",
+   "ref": "Redmon J et al., CVPR 2016",
+   "link": "https://doi.org/10.1109/CVPR.2016.91"
+  },
+  {
+   "id": "xgboost",
+   "year": 2016,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "XGBoost",
+   "desc": "Árboles potenciados escalables, muy usados con datos tabulares de deportistas.",
+   "ref": "Chen T, Guestrin C, KDD 2016",
+   "link": "https://doi.org/10.1145/2939672.2939785"
+  },
+  {
+   "id": "shap",
+   "year": 2017,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Explicaciones SHAP",
+   "desc": "Atribuye la predicción de un modelo a cada variable.",
+   "ref": "Lundberg SM, Lee SI, NeurIPS 2017",
+   "link": ""
+  },
+  {
+   "id": "vit",
+   "year": 2020,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Transformador de visión (ViT)",
+   "desc": "Transformadores aplicados a imágenes.",
+   "ref": "Dosovitskiy A et al., arXiv 2020",
+   "link": "https://arxiv.org/abs/2010.11929"
+  },
+  {
+   "id": "ddpm",
+   "year": 2020,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Modelos de difusión",
+   "desc": "Generación por eliminación progresiva de ruido.",
+   "ref": "Ho J et al., NeurIPS 2020",
+   "link": ""
+  },
+  {
+   "id": "clip",
+   "year": 2021,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "CLIP: imagen y texto",
+   "desc": "Aprende de pares imagen-texto; base de los modelos multimodales.",
+   "ref": "Radford A et al., ICML 2021",
+   "link": ""
+  },
+  {
+   "id": "sam",
+   "year": 2023,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Segment Anything (SAM)",
+   "desc": "Segmenta cualquier objeto en imágenes y video.",
+   "ref": "Kirillov A et al., ICCV 2023",
+   "link": ""
+  },
+  {
+   "id": "tabpfn",
+   "year": 2025,
+   "approx": 0,
+   "area": "ia",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "TabPFN: modelo fundacional para tablas",
+   "desc": "Supera a métodos previos en tablas de hasta 10 000 filas; útil con muestras pequeñas de deportistas.",
+   "ref": "Hollmann N et al., Nature 2025;637:319-326",
+   "link": "https://doi.org/10.1038/s41586-024-08328-6"
+  },
+  {
+   "id": "bert",
+   "year": 2018,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "BERT",
+   "desc": "Preentrenamiento bidireccional del lenguaje.",
+   "ref": "Devlin J et al., NAACL 2019",
+   "link": ""
+  },
+  {
+   "id": "gpt2",
+   "year": 2019,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "GPT-2",
+   "desc": "Modelo de lenguaje que genera texto coherente.",
+   "ref": "OpenAI, 2019",
+   "link": ""
+  },
+  {
+   "id": "gpt3",
+   "year": 2020,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "GPT-3 y el aprendizaje con pocos ejemplos",
+   "desc": "Resuelve tareas con ejemplos dentro del texto.",
+   "ref": "Brown T et al., NeurIPS 2020",
+   "link": ""
+  },
+  {
+   "id": "rag",
+   "year": 2020,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "p",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Generación aumentada por recuperación (RAG)",
+   "desc": "Combina búsqueda de documentos con modelos de lenguaje.",
+   "ref": "Lewis P et al., NeurIPS 2020",
+   "link": ""
+  },
+  {
+   "id": "stablediff",
+   "year": 2022,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Stable Diffusion",
+   "desc": "Generación de imágenes con modelo abierto.",
+   "ref": "Stability AI, 2022",
+   "link": ""
+  },
+  {
+   "id": "gpt4",
+   "year": 2023,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "GPT-4 multimodal",
+   "desc": "Comprende texto e imágenes.",
+   "ref": "OpenAI, 2023",
+   "link": ""
+  },
+  {
+   "id": "claude1",
+   "year": 2023,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Claude",
+   "desc": "Asistente de Anthropic entrenado con principios constitucionales.",
+   "ref": "Anthropic, 2023",
+   "link": ""
+  },
+  {
+   "id": "llama",
+   "year": 2023,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Llama (pesos abiertos)",
+   "desc": "Modelos de lenguaje con pesos abiertos.",
+   "ref": "Meta, 2023",
+   "link": ""
+  },
+  {
+   "id": "gemini",
+   "year": 2023,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Gemini",
+   "desc": "Modelos multimodales de Google.",
+   "ref": "Google DeepMind, 2023",
+   "link": ""
+  },
+  {
+   "id": "reasoning",
+   "year": 2024,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Modelos de razonamiento",
+   "desc": "Piensan paso a paso antes de responder.",
+   "ref": "OpenAI o1, 2024",
+   "link": ""
+  },
+  {
+   "id": "mcp",
+   "year": 2024,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Model Context Protocol (MCP)",
+   "desc": "Protocolo abierto para conectar asistentes de IA con datos y herramientas.",
+   "ref": "Anthropic, 2024",
+   "link": "https://modelcontextprotocol.io"
+  },
+  {
+   "id": "deepseekr1",
+   "year": 2025,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "DeepSeek-R1",
+   "desc": "Modelo de razonamiento con pesos abiertos.",
+   "ref": "DeepSeek, 2025",
+   "link": ""
+  },
+  {
+   "id": "agents25",
+   "year": 2025,
+   "approx": 1,
+   "area": "ia",
+   "strand": 2,
+   "type": "h",
+   "peso": 2,
+   "ev": "C",
+   "ai": 1,
+   "name": "Agentes de IA",
+   "desc": "Asistentes que usan herramientas y ejecutan tareas de varios pasos.",
+   "ref": "Tendencia 2025, aproximada",
+   "link": ""
+  },
+  {
+   "id": "asilomar",
+   "year": 2017,
+   "approx": 0,
+   "area": "ia",
+   "strand": 3,
+   "type": "n",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Principios de Asilomar",
+   "desc": "23 principios para una IA beneficiosa.",
+   "ref": "Future of Life Institute, 2017",
+   "link": ""
+  },
+  {
+   "id": "oecdai",
+   "year": 2019,
+   "approx": 0,
+   "area": "ia",
+   "strand": 3,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Principios de la OCDE sobre IA",
+   "desc": "Primer estándar intergubernamental de IA confiable.",
+   "ref": "OCDE, 2019",
+   "link": ""
+  },
+  {
+   "id": "whoai",
+   "year": 2021,
+   "approx": 0,
+   "area": "ia",
+   "strand": 3,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Guía de la OMS sobre ética de la IA en salud",
+   "desc": "Seis principios para la IA en salud.",
+   "ref": "OMS, 2021",
+   "link": ""
+  },
+  {
+   "id": "unescoai",
+   "year": 2021,
+   "approx": 0,
+   "area": "ia",
+   "strand": 3,
+   "type": "n",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "Recomendación de la UNESCO sobre ética de la IA",
+   "desc": "Primer marco ético global adoptado por sus Estados miembros.",
+   "ref": "UNESCO, 2021",
+   "link": ""
+  },
+  {
+   "id": "peru31814",
+   "year": 2023,
+   "approx": 0,
+   "area": "ia",
+   "strand": 3,
+   "type": "n",
+   "peso": 3,
+   "ev": "A",
+   "ai": 1,
+   "name": "Ley peruana 31814 de promoción de la IA",
+   "desc": "Promueve el uso de la IA en la transformación digital, con respeto de los derechos humanos.",
+   "ref": "Ley N.° 31814, Perú, 2023",
+   "link": "https://busquedas.elperuano.pe/dispositivo/NL/2192926-1"
+  },
+  {
+   "id": "euaiact",
+   "year": 2024,
+   "approx": 0,
+   "area": "ia",
+   "strand": 3,
+   "type": "n",
+   "peso": 3,
+   "ev": "A",
+   "ai": 1,
+   "name": "Ley de IA de la Unión Europea",
+   "desc": "Reglamento (UE) 2024/1689 por niveles de riesgo; en vigor desde el 1 de agosto de 2024 y aplicable en su mayor parte desde agosto de 2026.",
+   "ref": "Reglamento (UE) 2024/1689",
+   "link": "https://digital-strategy.ec.europa.eu/en/news/european-artificial-intelligence-act-comes-force"
+  },
+  {
+   "id": "peru_reg",
+   "year": 2025,
+   "approx": 0,
+   "area": "ia",
+   "strand": 3,
+   "type": "n",
+   "peso": 3,
+   "ev": "A",
+   "ai": 1,
+   "name": "Reglamento peruano de IA (D. S. 115-2025-PCM)",
+   "desc": "Reglamento de la Ley 31814, publicado el 9 de septiembre de 2025.",
+   "ref": "Decreto Supremo N.° 115-2025-PCM",
+   "link": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-pcm"
   }
  ],
  "pulpos": [
@@ -2781,6 +7633,161 @@
    "desc": "Software libre para medir ángulos, tiempos y trayectorias en video, en la cancha y en el laboratorio.",
    "ref": "Kinovea, software libre; fecha aproximada",
    "link": "https://www.kinovea.org"
+  },
+  {
+   "id": "esgrima1936",
+   "year": 1936,
+   "approx": 0,
+   "links": [
+    "volta",
+    "faraday",
+    "stockholm1912"
+   ],
+   "name": "Marcador eléctrico de esgrima",
+   "short": "Esgrima eléctrica",
+   "ev": "A",
+   "ai": 0,
+   "desc": "Circuito eléctrico en la espada y el marcador: la espada de 1936 registra el toque sin juez humano (florete en 1956, sable en 1988-1992).",
+   "ref": "Olympedia, esgrima en Berlín 1936",
+   "link": "https://www.olympedia.org/editions/11/sports/FEN"
+  },
+  {
+   "id": "telemetriaecg",
+   "year": 1957,
+   "approx": 1,
+   "links": [
+    "einthoven",
+    "telemetria",
+    "transistor"
+   ],
+   "name": "Telemetría del ECG durante el ejercicio",
+   "short": "Telemetría ECG",
+   "ev": "C",
+   "ai": 0,
+   "desc": "ECG, radio y electrónica de transistores permiten ver el corazón del deportista en movimiento.",
+   "ref": "Literatura de fisiología, fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "isocinetico",
+   "year": 1980,
+   "approx": 1,
+   "links": [
+    "hislop",
+    "micro",
+    "galga"
+   ],
+   "name": "Dinamometría isocinética computarizada",
+   "short": "Isocinético",
+   "ev": "C",
+   "ai": 0,
+   "desc": "El concepto isocinético, las galgas y el microprocesador dan curvas de torque en evaluación y rehabilitación.",
+   "ref": "Fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "wisdm",
+   "year": 2011,
+   "approx": 0,
+   "links": [
+    "adxl",
+    "iphone",
+    "svm"
+   ],
+   "name": "Reconocimiento de actividad con el celular",
+   "short": "Actividad con el celular",
+   "ev": "A",
+   "ai": 1,
+   "desc": "El acelerómetro del teléfono y un clasificador reconocen caminar, correr o subir escaleras.",
+   "ref": "Kwapisz JR, Weiss GM, Moore SA, SIGKDD Explor 2011;12:74-82",
+   "link": "https://doi.org/10.1145/1964897.1964918"
+  },
+  {
+   "id": "glt2014",
+   "year": 2014,
+   "approx": 0,
+   "links": [
+    "hawkeye",
+    "highspeed",
+    "glt2012"
+   ],
+   "name": "Línea de gol en el Mundial 2014 (GoalControl)",
+   "short": "Línea de gol",
+   "ev": "A",
+   "ai": 0,
+   "desc": "Catorce cámaras de alta velocidad, siete por arco, detectan si el balón cruzó la línea y avisan al reloj del árbitro en un segundo.",
+   "ref": "FIFA, Mundial 2014",
+   "link": "https://inside.fifa.com/innovation/world-cup-2022/goal-line-technology"
+  },
+  {
+   "id": "nextgen",
+   "year": 2014,
+   "approx": 0,
+   "links": [
+    "rfid",
+    "champion",
+    "sportvu",
+    "aws"
+   ],
+   "name": "NFL Next Gen Stats",
+   "short": "Next Gen Stats",
+   "ev": "A",
+   "ai": 0,
+   "desc": "Etiquetas RFID en las hombreras y receptores en el estadio dan posición, velocidad y aceleración de cada jugador.",
+   "ref": "Zebra Technologies y NFL, 31 de julio de 2014",
+   "link": "https://investors.zebra.com/news-and-events/news/news-details/2014/Media-Alert-National-Football-League-and-Zebra-Technologies-to-Provide-Next-Gen-Stats-for-the-2014-Season/default.aspx"
+  },
+  {
+   "id": "statcast",
+   "year": 2015,
+   "approx": 0,
+   "links": [
+    "trackman",
+    "pitchfx",
+    "james",
+    "aws"
+   ],
+   "name": "Statcast (MLB)",
+   "short": "Statcast",
+   "ev": "A",
+   "ai": 0,
+   "desc": "Radar Doppler y video de alta definición en los 30 estadios desde 2015; cámaras Hawk-Eye desde 2020.",
+   "ref": "MLB, glosario Statcast",
+   "link": "https://www.mlb.com/glossary/statcast"
+  },
+  {
+   "id": "vbtapp",
+   "year": 2016,
+   "approx": 1,
+   "links": [
+    "tendo",
+    "iphone",
+    "badillo2010"
+   ],
+   "name": "Entrenamiento por velocidad conectado",
+   "short": "VBT conectado",
+   "ev": "C",
+   "ai": 0,
+   "desc": "Encoders y apps convierten la velocidad de la barra en dosis de carga en tiempo real.",
+   "ref": "Fecha aproximada",
+   "link": ""
+  },
+  {
+   "id": "cgmsport",
+   "year": 2020,
+   "approx": 1,
+   "links": [
+    "cgm",
+    "ble",
+    "iphone"
+   ],
+   "name": "Glucosa continua en deportistas",
+   "short": "Glucosa continua",
+   "ev": "C",
+   "ai": 0,
+   "desc": "Sensores de glucosa conectados al celular llegan al entrenamiento y la nutrición deportiva.",
+   "ref": "Supersapiens y otros, fecha aproximada",
+   "link": ""
   }
  ],
  "edges": [
@@ -2800,6 +7807,13 @@
   },
   {
    "src": "vulcan",
+   "dst": "golfdimples",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
+   "src": "golfdimples",
    "dst": "pertiga",
    "kind": "Evolución",
    "note": "Mismo linaje: Implementos",
@@ -2807,17 +7821,101 @@
   },
   {
    "src": "pertiga",
-   "dst": "klap",
+   "dst": "telstar",
    "kind": "Evolución",
    "note": "Mismo linaje: Implementos",
    "ev": "C"
   },
   {
+   "src": "telstar",
+   "dst": "nocsae",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
+   "src": "nocsae",
+   "dst": "raquetahead",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
+   "src": "raquetahead",
+   "dst": "metalwood",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
+   "src": "metalwood",
+   "dst": "jabalina86",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
+   "src": "jabalina86",
+   "dst": "aerobars",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
+   "src": "aerobars",
+   "dst": "lotus108",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
+   "src": "lotus108",
+   "dst": "parabolic",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "C"
+  },
+  {
+   "src": "parabolic",
+   "dst": "ucilugano",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "C"
+  },
+  {
+   "src": "ucilugano",
+   "dst": "klap",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
    "src": "klap",
+   "dst": "mips",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "C"
+  },
+  {
+   "src": "mips",
+   "dst": "jabulani",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "C"
+  },
+  {
+   "src": "jabulani",
+   "dst": "smartball",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Implementos",
+   "ev": "B"
+  },
+  {
+   "src": "smartball",
    "dst": "alrihla",
    "kind": "Evolución",
    "note": "Mismo linaje: Implementos",
-   "ev": "A"
+   "ev": "B"
   },
   {
    "src": "alrihla",
@@ -2828,6 +7926,13 @@
   },
   {
    "src": "sandalia",
+   "dst": "plimsoll",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "C"
+  },
+  {
+   "src": "plimsoll",
    "dst": "spikes",
    "kind": "Evolución",
    "note": "Mismo linaje: Calzado",
@@ -2842,6 +7947,13 @@
   },
   {
    "src": "keds",
+   "dst": "converse",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "converse",
    "dst": "dassler",
    "kind": "Evolución",
    "note": "Mismo linaje: Calzado",
@@ -2849,10 +7961,24 @@
   },
   {
    "src": "dassler",
+   "dst": "adidas49",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "adidas49",
+   "dst": "onitsuka",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "onitsuka",
    "dst": "studs",
    "kind": "Evolución",
    "note": "Mismo linaje: Calzado",
-   "ev": "A"
+   "ev": "B"
   },
   {
    "src": "studs",
@@ -2863,6 +7989,20 @@
   },
   {
    "src": "waffle",
+   "dst": "eva",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "C"
+  },
+  {
+   "src": "eva",
+   "dst": "rudyair",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "C"
+  },
+  {
+   "src": "rudyair",
    "dst": "air",
    "kind": "Evolución",
    "note": "Mismo linaje: Calzado",
@@ -2870,6 +8010,55 @@
   },
   {
    "src": "air",
+   "dst": "gel",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "gel",
+   "dst": "pump",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "pump",
+   "dst": "nikefree",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "nikefree",
+   "dst": "hoka",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "hoka",
+   "dst": "lieberman2010",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "lieberman2010",
+   "dst": "boost",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "boost",
+   "dst": "nigg2015",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "nigg2015",
    "dst": "vaporfly",
    "kind": "Evolución",
    "note": "Mismo linaje: Calzado",
@@ -2877,10 +8066,45 @@
   },
   {
    "src": "vaporfly",
+   "dst": "futurecraft",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "futurecraft",
+   "dst": "hoogkamer2018",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "hoogkamer2018",
+   "dst": "kipchoge159",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "B"
+  },
+  {
+   "src": "kipchoge159",
    "dst": "wa2020",
    "kind": "Evolución",
    "note": "Mismo linaje: Calzado",
    "ev": "A"
+  },
+  {
+   "src": "wa2020",
+   "dst": "smartinsole",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "C"
+  },
+  {
+   "src": "smartinsole",
+   "dst": "wa2024",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Calzado",
+   "ev": "C"
   },
   {
    "src": "astroturf",
@@ -2891,10 +8115,52 @@
   },
   {
    "src": "tartan",
-   "dst": "lzr",
+   "dst": "mondotrack",
    "kind": "Evolución",
    "note": "Mismo linaje: Superficies, indumentaria y reglas",
    "ev": "B"
+  },
+  {
+   "src": "mondotrack",
+   "dst": "hockeyturf",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Superficies, indumentaria y reglas",
+   "ev": "B"
+  },
+  {
+   "src": "hockeyturf",
+   "dst": "turf3g",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Superficies, indumentaria y reglas",
+   "ev": "C"
+  },
+  {
+   "src": "turf3g",
+   "dst": "fastskin",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Superficies, indumentaria y reglas",
+   "ev": "C"
+  },
+  {
+   "src": "fastskin",
+   "dst": "fifaturf",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Superficies, indumentaria y reglas",
+   "ev": "B"
+  },
+  {
+   "src": "fifaturf",
+   "dst": "compression",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Superficies, indumentaria y reglas",
+   "ev": "C"
+  },
+  {
+   "src": "compression",
+   "dst": "lzr",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Superficies, indumentaria y reglas",
+   "ev": "C"
   },
   {
    "src": "lzr",
@@ -2902,6 +8168,20 @@
    "kind": "Evolución",
    "note": "Mismo linaje: Superficies, indumentaria y reglas",
    "ev": "A"
+  },
+  {
+   "src": "fina2010",
+   "dst": "smarttextile",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Superficies, indumentaria y reglas",
+   "ev": "C"
+  },
+  {
+   "src": "daguerre",
+   "dst": "muybridge",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
   },
   {
    "src": "muybridge",
@@ -2912,13 +8192,97 @@
   },
   {
    "src": "marey",
+   "dst": "lumiere",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
+   "src": "lumiere",
+   "dst": "edgerton",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
+   "src": "edgerton",
+   "dst": "tv1936",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
+   "src": "tv1936",
+   "dst": "ampex",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
+   "src": "ampex",
    "dst": "replay",
    "kind": "Evolución",
    "note": "Mismo linaje: Foto y video",
    "ev": "B"
   },
   {
+   "src": "replay",
+   "dst": "steadicam",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
+   "src": "steadicam",
+   "dst": "highspeed",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "C"
+  },
+  {
+   "src": "highspeed",
+   "dst": "dartfish",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "C"
+  },
+  {
+   "src": "dartfish",
+   "dst": "gopro",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "C"
+  },
+  {
+   "src": "gopro",
+   "dst": "drone",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
+   "src": "drone",
+   "dst": "slowmophone",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
    "src": "braune",
+   "dst": "bernstein",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "bernstein",
+   "dst": "dlt",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "dlt",
    "dst": "selspot",
    "kind": "Evolución",
    "note": "Mismo linaje: Captura óptica 3D y modelado",
@@ -2933,13 +8297,90 @@
   },
   {
    "src": "vicon",
-   "dst": "opensim",
+   "dst": "motionanalysis",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "motionanalysis",
+   "dst": "grood",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "grood",
+   "dst": "c3d",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "c3d",
+   "dst": "qualisys",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "qualisys",
+   "dst": "delp1990",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "delp1990",
+   "dst": "davis1991",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "davis1991",
+   "dst": "cappozzo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "cappozzo",
+   "dst": "isb2002",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "isb2002",
+   "dst": "isb2005",
    "kind": "Evolución",
    "note": "Mismo linaje: Captura óptica 3D y modelado",
    "ev": "A"
   },
   {
+   "src": "isb2005",
+   "dst": "anybody",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "anybody",
+   "dst": "opensim",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
    "src": "kinect",
+   "dst": "smpl",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "B"
+  },
+  {
+   "src": "smpl",
    "dst": "openpose",
    "kind": "Evolución",
    "note": "Mismo linaje: Visión artificial sin marcadores",
@@ -2947,17 +8388,52 @@
   },
   {
    "src": "openpose",
+   "dst": "kinatrax",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "C"
+  },
+  {
+   "src": "kinatrax",
    "dst": "dlc",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "C"
+  },
+  {
+   "src": "dlc",
+   "dst": "blazepose",
    "kind": "Evolución",
    "note": "Mismo linaje: Visión artificial sin marcadores",
    "ev": "B"
   },
   {
-   "src": "dlc",
+   "src": "blazepose",
    "dst": "theia",
    "kind": "Evolución",
    "note": "Mismo linaje: Visión artificial sin marcadores",
    "ev": "B"
+  },
+  {
+   "src": "theia",
+   "dst": "needham2021",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "B"
+  },
+  {
+   "src": "needham2021",
+   "dst": "pose2sim",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "B"
+  },
+  {
+   "src": "pose2sim",
+   "dst": "sportsvlm",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "C"
   },
   {
    "src": "arquimedes",
@@ -2975,6 +8451,20 @@
   },
   {
    "src": "villarreal",
+   "dst": "hill1938",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "B"
+  },
+  {
+   "src": "hill1938",
+   "dst": "jamar",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "B"
+  },
+  {
+   "src": "jamar",
    "dst": "hislop",
    "kind": "Evolución",
    "note": "Mismo linaje: Mecánica, dinamometría y potencia",
@@ -2982,13 +8472,69 @@
   },
   {
    "src": "hislop",
-   "dst": "srm",
+   "dst": "wingate",
    "kind": "Evolución",
    "note": "Mismo linaje: Mecánica, dinamometría y potencia",
    "ev": "B"
   },
   {
+   "src": "wingate",
+   "dst": "winter1979",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "B"
+  },
+  {
+   "src": "winter1979",
+   "dst": "concept2",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "B"
+  },
+  {
+   "src": "concept2",
+   "dst": "biodex",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "C"
+  },
+  {
+   "src": "biodex",
+   "dst": "srm",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "C"
+  },
+  {
    "src": "srm",
+   "dst": "tendo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "C"
+  },
+  {
+   "src": "tendo",
+   "dst": "powertap",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "C"
+  },
+  {
+   "src": "powertap",
+   "dst": "gymaware",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "C"
+  },
+  {
+   "src": "gymaware",
+   "dst": "samozino",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "C"
+  },
+  {
+   "src": "samozino",
    "dst": "vbt",
    "kind": "Evolución",
    "note": "Mismo linaje: Mecánica, dinamometría y potencia",
@@ -2996,10 +8542,31 @@
   },
   {
    "src": "vbt",
+   "dst": "badillo2010",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "B"
+  },
+  {
+   "src": "badillo2010",
+   "dst": "vector",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "B"
+  },
+  {
+   "src": "vector",
    "dst": "nordbord",
    "kind": "Evolución",
    "note": "Mismo linaje: Mecánica, dinamometría y potencia",
    "ev": "B"
+  },
+  {
+   "src": "nordbord",
+   "dst": "kinvent",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "C"
   },
   {
    "src": "amar",
@@ -3024,31 +8591,136 @@
   },
   {
    "src": "amti",
+   "dst": "bertec",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas de fuerza",
+   "ev": "B"
+  },
+  {
+   "src": "bertec",
+   "dst": "imtp",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas de fuerza",
+   "ev": "B"
+  },
+  {
+   "src": "imtp",
+   "dst": "kram1998",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas de fuerza",
+   "ev": "B"
+  },
+  {
+   "src": "kram1998",
    "dst": "wii",
    "kind": "Evolución",
    "note": "Mismo linaje: Plataformas de fuerza",
-   "ev": "A"
+   "ev": "B"
   },
   {
    "src": "wii",
+   "dst": "forcedecks",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "forcedecks",
+   "dst": "hawkin",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "hawkin",
    "dst": "lowcostfp",
    "kind": "Evolución",
    "note": "Mismo linaje: Plataformas de fuerza",
-   "ev": "A"
+   "ev": "C"
+  },
+  {
+   "src": "sargent",
+   "dst": "komibosco",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Salto",
+   "ev": "B"
+  },
+  {
+   "src": "komibosco",
+   "dst": "bosco",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Salto",
+   "ev": "B"
+  },
+  {
+   "src": "bosco",
+   "dst": "linthorne",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Salto",
+   "ev": "B"
+  },
+  {
+   "src": "linthorne",
+   "dst": "optojump",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Salto",
+   "ev": "C"
+  },
+  {
+   "src": "optojump",
+   "dst": "rsi",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Salto",
+   "ev": "C"
   },
   {
    "src": "pedobaro",
-   "dst": "nicol",
+   "dst": "harrismat",
    "kind": "Evolución",
    "note": "Mismo linaje: Presión plantar y baropodometría",
    "ev": "B"
   },
   {
+   "src": "harrismat",
+   "dst": "chippaux",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Presión plantar y baropodometría",
+   "ev": "C"
+  },
+  {
+   "src": "chippaux",
+   "dst": "nicol",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Presión plantar y baropodometría",
+   "ev": "C"
+  },
+  {
    "src": "nicol",
+   "dst": "emed",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Presión plantar y baropodometría",
+   "ev": "C"
+  },
+  {
+   "src": "emed",
+   "dst": "cavanagh87",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Presión plantar y baropodometría",
+   "ev": "C"
+  },
+  {
+   "src": "cavanagh87",
+   "dst": "forriol",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Presión plantar y baropodometría",
+   "ev": "B"
+  },
+  {
+   "src": "forriol",
    "dst": "fscan",
    "kind": "Evolución",
    "note": "Mismo linaje: Presión plantar y baropodometría",
-   "ev": "A"
+   "ev": "B"
   },
   {
    "src": "fscan",
@@ -3059,10 +8731,17 @@
   },
   {
    "src": "opengo",
+   "dst": "loadsol",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Presión plantar y baropodometría",
+   "ev": "C"
+  },
+  {
+   "src": "loadsol",
    "dst": "velostat",
    "kind": "Evolución",
    "note": "Mismo linaje: Presión plantar y baropodometría",
-   "ev": "A"
+   "ev": "C"
   },
   {
    "src": "velostat",
@@ -3087,13 +8766,27 @@
   },
   {
    "src": "galeno",
-   "dst": "douglas",
+   "dst": "lavoisier",
    "kind": "Evolución",
    "note": "Mismo linaje: Gases y metabolismo",
    "ev": "C"
   },
   {
+   "src": "lavoisier",
+   "dst": "douglas",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
    "src": "douglas",
+   "dst": "haldane",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "haldane",
    "dst": "krogh",
    "kind": "Evolución",
    "note": "Mismo linaje: Gases y metabolismo",
@@ -3108,6 +8801,48 @@
   },
   {
    "src": "hill",
+   "dst": "harvardfatigue",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "harvardfatigue",
+   "dst": "wasserman64",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "wasserman64",
+   "dst": "mader",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "mader",
+   "dst": "bia",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "C"
+  },
+  {
+   "src": "bia",
+   "dst": "vslope",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "C"
+  },
+  {
+   "src": "vslope",
+   "dst": "dxa",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "dxa",
    "dst": "gases",
    "kind": "Evolución",
    "note": "Mismo linaje: Gases y metabolismo",
@@ -3115,13 +8850,76 @@
   },
   {
    "src": "gases",
-   "dst": "stelo",
+   "dst": "bodpod",
    "kind": "Evolución",
    "note": "Mismo linaje: Gases y metabolismo",
    "ev": "C"
   },
   {
+   "src": "bodpod",
+   "dst": "lactatepro",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "C"
+  },
+  {
+   "src": "lactatepro",
+   "dst": "k4",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "C"
+  },
+  {
+   "src": "k4",
+   "dst": "cgm",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "C"
+  },
+  {
+   "src": "cgm",
+   "dst": "coretemp",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "C"
+  },
+  {
+   "src": "coretemp",
+   "dst": "gx2021",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "C"
+  },
+  {
+   "src": "gx2021",
+   "dst": "stelo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "A"
+  },
+  {
+   "src": "laennec",
+   "dst": "rivarocci",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Corazón",
+   "ev": "B"
+  },
+  {
+   "src": "rivarocci",
+   "dst": "einthoven",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Corazón",
+   "ev": "B"
+  },
+  {
    "src": "einthoven",
+   "dst": "karvonen",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Corazón",
+   "ev": "B"
+  },
+  {
+   "src": "karvonen",
    "dst": "holter",
    "kind": "Evolución",
    "note": "Mismo linaje: Corazón",
@@ -3136,10 +8934,31 @@
   },
   {
    "src": "polar",
+   "dst": "conconi",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Corazón",
+   "ev": "B"
+  },
+  {
+   "src": "conconi",
+   "dst": "ecgpatch",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Corazón",
+   "ev": "C"
+  },
+  {
+   "src": "ecgpatch",
+   "dst": "kubios",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Corazón",
+   "ev": "C"
+  },
+  {
+   "src": "kubios",
    "dst": "polarppg",
    "kind": "Evolución",
    "note": "Mismo linaje: Corazón",
-   "ev": "A"
+   "ev": "B"
   },
   {
    "src": "polarppg",
@@ -3150,6 +8969,13 @@
   },
   {
    "src": "ecgwatch",
+   "dst": "appleheart",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Corazón",
+   "ev": "B"
+  },
+  {
+   "src": "appleheart",
    "dst": "apphtn",
    "kind": "Evolución",
    "note": "Mismo linaje: Corazón",
@@ -3170,7 +8996,42 @@
    "ev": "B"
   },
   {
+   "src": "jobsis",
+   "dst": "borgcr10",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "B"
+  },
+  {
+   "src": "borgcr10",
+   "dst": "hbmass",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "B"
+  },
+  {
+   "src": "hbmass",
+   "dst": "abp",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "B"
+  },
+  {
+   "src": "abp",
+   "dst": "nirs",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "C"
+  },
+  {
    "src": "leonardo",
+   "dst": "perrelet",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "C"
+  },
+  {
+   "src": "perrelet",
    "dst": "manpokei",
    "kind": "Evolución",
    "note": "Mismo linaje: Conteo de actividad",
@@ -3178,17 +9039,122 @@
   },
   {
    "src": "manpokei",
+   "dst": "caltrac",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "C"
+  },
+  {
+   "src": "caltrac",
+   "dst": "csa7164",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "C"
+  },
+  {
+   "src": "csa7164",
    "dst": "freedson",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "C"
+  },
+  {
+   "src": "freedson",
+   "dst": "troiano",
    "kind": "Evolución",
    "note": "Mismo linaje: Conteo de actividad",
    "ev": "B"
   },
   {
+   "src": "troiano",
+   "dst": "gt3x",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "C"
+  },
+  {
+   "src": "gt3x",
+   "dst": "ggir",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "C"
+  },
+  {
+   "src": "ggir",
+   "dst": "ukbiobank",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "B"
+  },
+  {
+   "src": "ukbiobank",
+   "dst": "who2020",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "B"
+  },
+  {
+   "src": "who2020",
+   "dst": "paluch2022",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conteo de actividad",
+   "ev": "B"
+  },
+  {
+   "src": "foucault",
+   "dst": "adxl",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "B"
+  },
+  {
    "src": "adxl",
+   "dst": "memsgyro",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "C"
+  },
+  {
+   "src": "memsgyro",
+   "dst": "aminian2002",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "C"
+  },
+  {
+   "src": "aminian2002",
    "dst": "xsens",
    "kind": "Evolución",
    "note": "Mismo linaje: MEMS e IMU",
-   "ev": "A"
+   "ev": "B"
+  },
+  {
+   "src": "xsens",
+   "dst": "opal",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "C"
+  },
+  {
+   "src": "opal",
+   "dst": "awinda",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "C"
+  },
+  {
+   "src": "awinda",
+   "dst": "movesense",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "C"
+  },
+  {
+   "src": "movesense",
+   "dst": "bluetrident",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "C"
   },
   {
    "src": "nikeipod",
@@ -3206,6 +9172,69 @@
   },
   {
    "src": "fitbit",
+   "dst": "jawbone",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "B"
+  },
+  {
+   "src": "jawbone",
+   "dst": "healthkit",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "B"
+  },
+  {
+   "src": "healthkit",
+   "dst": "zwift",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "B"
+  },
+  {
+   "src": "zwift",
+   "dst": "peloton",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "B"
+  },
+  {
+   "src": "peloton",
+   "dst": "oura",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "B"
+  },
+  {
+   "src": "oura",
+   "dst": "whoopstrap",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "B"
+  },
+  {
+   "src": "whoopstrap",
+   "dst": "pokemongo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "B"
+  },
+  {
+   "src": "pokemongo",
+   "dst": "polarh10",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "C"
+  },
+  {
+   "src": "polarh10",
+   "dst": "googlefitbit",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "C"
+  },
+  {
+   "src": "googlefitbit",
    "dst": "whoopcoach",
    "kind": "Evolución",
    "note": "Mismo linaje: Consumo masivo",
@@ -3213,13 +9242,48 @@
   },
   {
    "src": "whoopcoach",
+   "dst": "smartring",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "C"
+  },
+  {
+   "src": "smartring",
    "dst": "garminai",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Consumo masivo",
+   "ev": "C"
+  },
+  {
+   "src": "garminai",
+   "dst": "airpods3",
    "kind": "Evolución",
    "note": "Mismo linaje: Consumo masivo",
    "ev": "B"
   },
   {
    "src": "rieussec",
+   "dst": "stockholm1912",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Cronometraje",
+   "ev": "B"
+  },
+  {
+   "src": "stockholm1912",
+   "dst": "heuer1916",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Cronometraje",
+   "ev": "B"
+  },
+  {
+   "src": "heuer1916",
+   "dst": "kirby1932",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Cronometraje",
+   "ev": "B"
+  },
+  {
+   "src": "kirby1932",
    "dst": "photofinish",
    "kind": "Evolución",
    "note": "Mismo linaje: Cronometraje",
@@ -3227,20 +9291,83 @@
   },
   {
    "src": "photofinish",
-   "dst": "champion",
+   "dst": "touchpad",
    "kind": "Evolución",
    "note": "Mismo linaje: Cronometraje",
    "ev": "B"
   },
   {
+   "src": "touchpad",
+   "dst": "iaaf1977",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Cronometraje",
+   "ev": "B"
+  },
+  {
+   "src": "iaaf1977",
+   "dst": "falsestart",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Cronometraje",
+   "ev": "C"
+  },
+  {
+   "src": "falsestart",
+   "dst": "champion",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Cronometraje",
+   "ev": "C"
+  },
+  {
+   "src": "radargun",
+   "dst": "cyclops",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "C"
+  },
+  {
+   "src": "cyclops",
+   "dst": "nflreplay",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "B"
+  },
+  {
+   "src": "nflreplay",
+   "dst": "prozone",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "B"
+  },
+  {
    "src": "prozone",
+   "dst": "amisco",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "C"
+  },
+  {
+   "src": "amisco",
    "dst": "hawkeye",
    "kind": "Evolución",
    "note": "Mismo linaje: Tracking óptico y arbitraje",
-   "ev": "A"
+   "ev": "C"
   },
   {
    "src": "hawkeye",
+   "dst": "tmo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "C"
+  },
+  {
+   "src": "tmo",
+   "dst": "trackman",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "C"
+  },
+  {
+   "src": "trackman",
    "dst": "hawkchallenge",
    "kind": "Evolución",
    "note": "Mismo linaje: Tracking óptico y arbitraje",
@@ -3248,10 +9375,31 @@
   },
   {
    "src": "hawkchallenge",
-   "dst": "sportvu",
+   "dst": "pitchfx",
    "kind": "Evolución",
    "note": "Mismo linaje: Tracking óptico y arbitraje",
    "ev": "B"
+  },
+  {
+   "src": "pitchfx",
+   "dst": "drs",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "B"
+  },
+  {
+   "src": "drs",
+   "dst": "glt2012",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "B"
+  },
+  {
+   "src": "glt2012",
+   "dst": "sportvu",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "A"
   },
   {
    "src": "sportvu",
@@ -3276,6 +9424,13 @@
   },
   {
    "src": "jss",
+   "dst": "hawkeyemlb",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "A"
+  },
+  {
+   "src": "hawkeyemlb",
    "dst": "omega2024",
    "kind": "Evolución",
    "note": "Mismo linaje: Tracking óptico y arbitraje",
@@ -3310,14 +9465,105 @@
    "ev": "A"
   },
   {
+   "src": "transit",
+   "dst": "navstar",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "B"
+  },
+  {
+   "src": "navstar",
+   "dst": "gpsfoc",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "B"
+  },
+  {
+   "src": "gpsfoc",
+   "dst": "gps",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "B"
+  },
+  {
+   "src": "gps",
+   "dst": "glonass",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "B"
+  },
+  {
+   "src": "glonass",
+   "dst": "lps",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "C"
+  },
+  {
+   "src": "lps",
+   "dst": "epts2015",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "C"
+  },
+  {
+   "src": "epts2015",
+   "dst": "galileo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "B"
+  },
+  {
+   "src": "galileo",
+   "dst": "scott2016",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "B"
+  },
+  {
+   "src": "scott2016",
+   "dst": "eptsqp",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Satélite y GPS",
+   "ev": "B"
+  },
+  {
    "src": "olimpia",
-   "dst": "james",
+   "dst": "chadwick",
    "kind": "Evolución",
    "note": "Mismo linaje: Estadística de juego",
    "ev": "C"
   },
   {
+   "src": "chadwick",
+   "dst": "reep",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "B"
+  },
+  {
+   "src": "reep",
+   "dst": "sabr",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "B"
+  },
+  {
+   "src": "sabr",
+   "dst": "james",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "B"
+  },
+  {
    "src": "james",
+   "dst": "elo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "B"
+  },
+  {
+   "src": "elo",
    "dst": "opta",
    "kind": "Evolución",
    "note": "Mismo linaje: Estadística de juego",
@@ -3332,10 +9578,45 @@
   },
   {
    "src": "moneyball",
+   "dst": "wyscout",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "C"
+  },
+  {
+   "src": "wyscout",
+   "dst": "xg",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "C"
+  },
+  {
+   "src": "xg",
+   "dst": "pitchcontrol",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "C"
+  },
+  {
+   "src": "pitchcontrol",
+   "dst": "bigdatabowl",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "C"
+  },
+  {
+   "src": "bigdatabowl",
+   "dst": "statsbomb360",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística de juego",
+   "ev": "C"
+  },
+  {
+   "src": "statsbomb360",
    "dst": "tacticai",
    "kind": "Evolución",
    "note": "Mismo linaje: Estadística de juego",
-   "ev": "B"
+   "ev": "C"
   },
   {
    "src": "tacticai",
@@ -3346,38 +9627,143 @@
   },
   {
    "src": "banister",
+   "dst": "trimp",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Modelos de carga y lesión",
+   "ev": "C"
+  },
+  {
+   "src": "trimp",
    "dst": "foster",
    "kind": "Evolución",
    "note": "Mismo linaje: Modelos de carga y lesión",
-   "ev": "B"
+   "ev": "C"
   },
   {
    "src": "foster",
-   "dst": "gabbett",
+   "dst": "tss",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Modelos de carga y lesión",
+   "ev": "C"
+  },
+  {
+   "src": "tss",
+   "dst": "fuller2006",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Modelos de carga y lesión",
+   "ev": "C"
+  },
+  {
+   "src": "fuller2006",
+   "dst": "meeuwisse",
    "kind": "Evolución",
    "note": "Mismo linaje: Modelos de carga y lesión",
    "ev": "B"
   },
   {
+   "src": "meeuwisse",
+   "dst": "hulin2014",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Modelos de carga y lesión",
+   "ev": "B"
+  },
+  {
+   "src": "hulin2014",
+   "dst": "gabbett",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Modelos de carga y lesión",
+   "ev": "A"
+  },
+  {
    "src": "gabbett",
+   "dst": "bahr2016",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Modelos de carga y lesión",
+   "ev": "B"
+  },
+  {
+   "src": "bahr2016",
+   "dst": "ioc2016",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Modelos de carga y lesión",
+   "ev": "B"
+  },
+  {
+   "src": "ioc2016",
    "dst": "rossi",
    "kind": "Evolución",
    "note": "Mismo linaje: Modelos de carga y lesión",
-   "ev": "A"
+   "ev": "B"
   },
   {
    "src": "rossi",
+   "dst": "ioc2020",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Modelos de carga y lesión",
+   "ev": "B"
+  },
+  {
+   "src": "ioc2020",
    "dst": "leckey",
    "kind": "Evolución",
    "note": "Mismo linaje: Modelos de carga y lesión",
-   "ev": "A"
+   "ev": "B"
+  },
+  {
+   "src": "visicalc",
+   "dst": "excel",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas y video",
+   "ev": "B"
+  },
+  {
+   "src": "excel",
+   "dst": "sportscode",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas y video",
+   "ev": "C"
+  },
+  {
+   "src": "sportscode",
+   "dst": "hudl",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas y video",
+   "ev": "C"
+  },
+  {
+   "src": "hudl",
+   "dst": "smartabase",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas y video",
+   "ev": "C"
+  },
+  {
+   "src": "smartabase",
+   "dst": "shiny",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas y video",
+   "ev": "C"
+  },
+  {
+   "src": "shiny",
+   "dst": "pixellot",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas y video",
+   "ev": "C"
   },
   {
    "src": "pixellot",
+   "dst": "jupyter",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas y video",
+   "ev": "B"
+  },
+  {
+   "src": "jupyter",
    "dst": "veo",
    "kind": "Evolución",
    "note": "Mismo linaje: Plataformas y video",
-   "ev": "A"
+   "ev": "B"
   },
   {
    "src": "veo",
@@ -3385,6 +9771,20 @@
    "kind": "Evolución",
    "note": "Mismo linaje: Plataformas y video",
    "ev": "A"
+  },
+  {
+   "src": "mccullochpitts",
+   "dst": "cybernetics",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "cybernetics",
+   "dst": "turing",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
   },
   {
    "src": "turing",
@@ -3395,6 +9795,27 @@
   },
   {
    "src": "dartmouth",
+   "dst": "samuel",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "samuel",
+   "dst": "eliza",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "eliza",
+   "dst": "minsky69",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "minsky69",
    "dst": "lighthill",
    "kind": "Evolución",
    "note": "Mismo linaje: Fundamentos",
@@ -3409,6 +9830,20 @@
   },
   {
    "src": "expertos",
+   "dst": "fifthgen",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "fifthgen",
+   "dst": "hopfield82",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "hopfield82",
    "dst": "lisp87",
    "kind": "Evolución",
    "note": "Mismo linaje: Fundamentos",
@@ -3423,13 +9858,55 @@
   },
   {
    "src": "deepblue",
+   "dst": "watson",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "watson",
+   "dst": "alphago",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "alphago",
+   "dst": "alphafold",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "alphafold",
    "dst": "nobel24",
    "kind": "Evolución",
    "note": "Mismo linaje: Fundamentos",
    "ev": "B"
   },
   {
+   "src": "nobel24",
+   "dst": "nobelchem24",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Fundamentos",
+   "ev": "B"
+  },
+  {
+   "src": "knn",
+   "dst": "perceptron",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
    "src": "perceptron",
+   "dst": "cart",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "cart",
    "dst": "backprop",
    "kind": "Evolución",
    "note": "Mismo linaje: Aprendizaje automático y profundo",
@@ -3437,6 +9914,13 @@
   },
   {
    "src": "backprop",
+   "dst": "cnn89",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "cnn89",
    "dst": "svm",
    "kind": "Evolución",
    "note": "Mismo linaje: Aprendizaje automático y profundo",
@@ -3451,6 +9935,20 @@
   },
   {
    "src": "lstm",
+   "dst": "adaboost",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "adaboost",
+   "dst": "lenet",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "lenet",
    "dst": "rf",
    "kind": "Evolución",
    "note": "Mismo linaje: Aprendizaje automático y profundo",
@@ -3479,13 +9977,118 @@
   },
   {
    "src": "alexnet",
+   "dst": "gan",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "gan",
+   "dst": "dqn",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "dqn",
+   "dst": "resnet",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "yolo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "xgboost",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "xgboost",
+   "dst": "shap",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "shap",
+   "dst": "vit",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "vit",
+   "dst": "ddpm",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "ddpm",
+   "dst": "clip",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "clip",
    "dst": "biblio",
    "kind": "Evolución",
    "note": "Mismo linaje: Aprendizaje automático y profundo",
    "ev": "B"
   },
   {
+   "src": "biblio",
+   "dst": "sam",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
+   "src": "sam",
+   "dst": "tabpfn",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Aprendizaje automático y profundo",
+   "ev": "B"
+  },
+  {
    "src": "transformer",
+   "dst": "bert",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "bert",
+   "dst": "gpt2",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "gpt2",
+   "dst": "gpt3",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "gpt3",
+   "dst": "rag",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "rag",
    "dst": "chatgpt",
    "kind": "Evolución",
    "note": "Mismo linaje: IA generativa y gobernanza",
@@ -3493,6 +10096,41 @@
   },
   {
    "src": "chatgpt",
+   "dst": "stablediff",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "stablediff",
+   "dst": "gpt4",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "gpt4",
+   "dst": "claude1",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "claude1",
+   "dst": "llama",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "llama",
+   "dst": "gemini",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "gemini",
    "dst": "ioc_ai",
    "kind": "Evolución",
    "note": "Mismo linaje: IA generativa y gobernanza",
@@ -3500,13 +10138,69 @@
   },
   {
    "src": "ioc_ai",
+   "dst": "reasoning",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "reasoning",
+   "dst": "mcp",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "mcp",
+   "dst": "deepseekr1",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "deepseekr1",
+   "dst": "agents25",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "C"
+  },
+  {
+   "src": "agents25",
    "dst": "ioc_trust",
    "kind": "Evolución",
    "note": "Mismo linaje: IA generativa y gobernanza",
-   "ev": "A"
+   "ev": "C"
+  },
+  {
+   "src": "euclides",
+   "dst": "descartes",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Análisis matemático",
+   "ev": "B"
+  },
+  {
+   "src": "descartes",
+   "dst": "calculo",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Análisis matemático",
+   "ev": "B"
   },
   {
    "src": "calculo",
+   "dst": "euler1776",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Análisis matemático",
+   "ev": "B"
+  },
+  {
+   "src": "euler1776",
+   "dst": "lagrange",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Análisis matemático",
+   "ev": "B"
+  },
+  {
+   "src": "lagrange",
    "dst": "gauss",
    "kind": "Evolución",
    "note": "Mismo linaje: Análisis matemático",
@@ -3520,7 +10214,21 @@
    "ev": "B"
   },
   {
+   "src": "fourier",
+   "dst": "hamilton",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Análisis matemático",
+   "ev": "B"
+  },
+  {
    "src": "nyquist",
+   "dst": "gabor",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Muestreo, información y espectro",
+   "ev": "B"
+  },
+  {
+   "src": "gabor",
    "dst": "shannon",
    "kind": "Evolución",
    "note": "Mismo linaje: Muestreo, información y espectro",
@@ -3535,13 +10243,41 @@
   },
   {
    "src": "fft",
+   "dst": "welch",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Muestreo, información y espectro",
+   "ev": "B"
+  },
+  {
+   "src": "welch",
    "dst": "wavelet",
    "kind": "Evolución",
    "note": "Mismo linaje: Muestreo, información y espectro",
    "ev": "B"
   },
   {
+   "src": "wavelet",
+   "dst": "dfa",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Muestreo, información y espectro",
+   "ev": "B"
+  },
+  {
+   "src": "dfa",
+   "dst": "sampen",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Muestreo, información y espectro",
+   "ev": "B"
+  },
+  {
    "src": "butterworth",
+   "dst": "wiener",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "wiener",
    "dst": "kalman",
    "kind": "Evolución",
    "note": "Mismo linaje: Filtrado y fusión de sensores",
@@ -3563,6 +10299,13 @@
   },
   {
    "src": "winter74",
+   "dst": "dtw",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "dtw",
    "dst": "woltring",
    "kind": "Evolución",
    "note": "Mismo linaje: Filtrado y fusión de sensores",
@@ -3570,13 +10313,48 @@
   },
   {
    "src": "woltring",
+   "dst": "particle",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "particle",
+   "dst": "mahony",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Filtrado y fusión de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "mahony",
    "dst": "madgwick",
    "kind": "Evolución",
    "note": "Mismo linaje: Filtrado y fusión de sensores",
    "ev": "B"
   },
   {
+   "src": "volta",
+   "dst": "faraday",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "faraday",
+   "dst": "wheatstone",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
    "src": "wheatstone",
+   "dst": "hall",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "hall",
    "dst": "curie",
    "kind": "Evolución",
    "note": "Mismo linaje: Componentes y sensores",
@@ -3605,6 +10383,13 @@
   },
   {
    "src": "transistor",
+   "dst": "piezores",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "piezores",
    "dst": "chip",
    "kind": "Evolución",
    "note": "Mismo linaje: Componentes y sensores",
@@ -3612,6 +10397,20 @@
   },
   {
    "src": "chip",
+   "dst": "laser",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "laser",
+   "dst": "led",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "led",
    "dst": "ccd",
    "kind": "Evolución",
    "note": "Mismo linaje: Componentes y sensores",
@@ -3619,13 +10418,97 @@
   },
   {
    "src": "ccd",
+   "dst": "fsr",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "C"
+  },
+  {
+   "src": "fsr",
+   "dst": "arm",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "C"
+  },
+  {
+   "src": "arm",
    "dst": "cmos",
    "kind": "Evolución",
    "note": "Mismo linaje: Componentes y sensores",
    "ev": "B"
   },
   {
+   "src": "cmos",
+   "dst": "arduino",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "arduino",
+   "dst": "tof",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "C"
+  },
+  {
+   "src": "tof",
+   "dst": "raspberrypi",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "C"
+  },
+  {
+   "src": "raspberrypi",
+   "dst": "jetson",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "C"
+  },
+  {
+   "src": "jetson",
+   "dst": "esp32",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "C"
+  },
+  {
+   "src": "esp32",
+   "dst": "tpu",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Componentes y sensores",
+   "ev": "B"
+  },
+  {
+   "src": "babbage",
+   "dst": "hollerith",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "hollerith",
+   "dst": "turing36",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "turing36",
+   "dst": "eniac",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
    "src": "eniac",
+   "dst": "vonneumann",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "vonneumann",
    "dst": "fortran",
    "kind": "Evolución",
    "note": "Mismo linaje: Computadoras y software",
@@ -3633,6 +10516,20 @@
   },
   {
    "src": "fortran",
+   "dst": "spss",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "spss",
+   "dst": "unix",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "unix",
    "dst": "micro",
    "kind": "Evolución",
    "note": "Mismo linaje: Computadoras y software",
@@ -3640,6 +10537,20 @@
   },
   {
    "src": "micro",
+   "dst": "clang",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "clang",
+   "dst": "apple2",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "apple2",
    "dst": "pc",
    "kind": "Evolución",
    "note": "Mismo linaje: Computadoras y software",
@@ -3668,6 +10579,13 @@
   },
   {
    "src": "python",
+   "dst": "linux",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "linux",
    "dst": "rlang",
    "kind": "Evolución",
    "note": "Mismo linaje: Computadoras y software",
@@ -3675,6 +10593,13 @@
   },
   {
    "src": "rlang",
+   "dst": "aws",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "aws",
    "dst": "cuda",
    "kind": "Evolución",
    "note": "Mismo linaje: Computadoras y software",
@@ -3688,6 +10613,55 @@
    "ev": "B"
   },
   {
+   "src": "github",
+   "dst": "android",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "android",
+   "dst": "tensorflow",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "tensorflow",
+   "dst": "pytorch",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Computadoras y software",
+   "ev": "B"
+  },
+  {
+   "src": "marconi",
+   "dst": "telemetria",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "C"
+  },
+  {
+   "src": "telemetria",
+   "dst": "arpanet",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "C"
+  },
+  {
+   "src": "arpanet",
+   "dst": "rfid",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
+  },
+  {
+   "src": "rfid",
+   "dst": "www",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
+  },
+  {
    "src": "www",
    "dst": "liion",
    "kind": "Evolución",
@@ -3696,6 +10670,20 @@
   },
   {
    "src": "liion",
+   "dst": "usb",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
+  },
+  {
+   "src": "usb",
+   "dst": "wifi",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
+  },
+  {
+   "src": "wifi",
    "dst": "bluetooth",
    "kind": "Evolución",
    "note": "Mismo linaje: Conectividad y energía",
@@ -3703,10 +10691,262 @@
   },
   {
    "src": "bluetooth",
+   "dst": "iot",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
+  },
+  {
+   "src": "iot",
+   "dst": "ant",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "C"
+  },
+  {
+   "src": "ant",
+   "dst": "lte",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "C"
+  },
+  {
+   "src": "lte",
    "dst": "ble",
    "kind": "Evolución",
    "note": "Mismo linaje: Conectividad y energía",
    "ev": "B"
+  },
+  {
+   "src": "ble",
+   "dst": "g5",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Conectividad y energía",
+   "ev": "B"
+  },
+  {
+   "src": "galvani",
+   "dst": "duboisreymond",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "B"
+  },
+  {
+   "src": "duboisreymond",
+   "dst": "adrianbronk",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "B"
+  },
+  {
+   "src": "adrianbronk",
+   "dst": "basmajian",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "B"
+  },
+  {
+   "src": "basmajian",
+   "dst": "kawakami93",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "B"
+  },
+  {
+   "src": "kawakami93",
+   "dst": "deluca97",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "B"
+  },
+  {
+   "src": "deluca97",
+   "dst": "tmg",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "C"
+  },
+  {
+   "src": "tmg",
+   "dst": "seniam",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "C"
+  },
+  {
+   "src": "seniam",
+   "dst": "wirelessemg",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "C"
+  },
+  {
+   "src": "wirelessemg",
+   "dst": "myoton",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "C"
+  },
+  {
+   "src": "myoton",
+   "dst": "hdemg",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Músculo y electromiografía",
+   "ev": "C"
+  },
+  {
+   "src": "helsinki",
+   "dst": "wada",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas, ética y ciencia abierta",
+   "ev": "B"
+  },
+  {
+   "src": "wada",
+   "dst": "ley29733",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas, ética y ciencia abierta",
+   "ev": "B"
+  },
+  {
+   "src": "ley29733",
+   "dst": "osf",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas, ética y ciencia abierta",
+   "ev": "B"
+  },
+  {
+   "src": "osf",
+   "dst": "fair2016",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas, ética y ciencia abierta",
+   "ev": "B"
+  },
+  {
+   "src": "fair2016",
+   "dst": "gdpr",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas, ética y ciencia abierta",
+   "ev": "B"
+  },
+  {
+   "src": "bayes",
+   "dst": "pearson1895",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "pearson1895",
+   "dst": "gosset",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "gosset",
+   "dst": "fisher1925",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "fisher1925",
+   "dst": "shroutfleiss",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "shroutfleiss",
+   "dst": "efron",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "efron",
+   "dst": "lairdware",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "lairdware",
+   "dst": "blandaltman",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "blandaltman",
+   "dst": "cohen1988",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "cohen1988",
+   "dst": "hopkins2000",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "hopkins2000",
+   "dst": "spm2010",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "spm2010",
+   "dst": "kooli2016",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Estadística y medición",
+   "ev": "B"
+  },
+  {
+   "src": "asilomar",
+   "dst": "oecdai",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas y regulación de la IA",
+   "ev": "B"
+  },
+  {
+   "src": "oecdai",
+   "dst": "whoai",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas y regulación de la IA",
+   "ev": "B"
+  },
+  {
+   "src": "whoai",
+   "dst": "unescoai",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas y regulación de la IA",
+   "ev": "B"
+  },
+  {
+   "src": "unescoai",
+   "dst": "peru31814",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas y regulación de la IA",
+   "ev": "B"
+  },
+  {
+   "src": "peru31814",
+   "dst": "euaiact",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas y regulación de la IA",
+   "ev": "A"
+  },
+  {
+   "src": "euaiact",
+   "dst": "peru_reg",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Normas y regulación de la IA",
+   "ev": "A"
   },
   {
    "src": "gps",
@@ -4000,6 +11240,209 @@
    "dst": "kinovea",
    "kind": "Convergencia",
    "note": "Integra en Kinovea",
+   "ev": "C"
+  },
+  {
+   "src": "volta",
+   "dst": "esgrima1936",
+   "kind": "Convergencia",
+   "note": "Integra en Esgrima eléctrica",
+   "ev": "B"
+  },
+  {
+   "src": "faraday",
+   "dst": "esgrima1936",
+   "kind": "Convergencia",
+   "note": "Integra en Esgrima eléctrica",
+   "ev": "B"
+  },
+  {
+   "src": "stockholm1912",
+   "dst": "esgrima1936",
+   "kind": "Convergencia",
+   "note": "Integra en Esgrima eléctrica",
+   "ev": "B"
+  },
+  {
+   "src": "einthoven",
+   "dst": "telemetriaecg",
+   "kind": "Convergencia",
+   "note": "Integra en Telemetría ECG",
+   "ev": "C"
+  },
+  {
+   "src": "telemetria",
+   "dst": "telemetriaecg",
+   "kind": "Convergencia",
+   "note": "Integra en Telemetría ECG",
+   "ev": "C"
+  },
+  {
+   "src": "transistor",
+   "dst": "telemetriaecg",
+   "kind": "Convergencia",
+   "note": "Integra en Telemetría ECG",
+   "ev": "C"
+  },
+  {
+   "src": "hislop",
+   "dst": "isocinetico",
+   "kind": "Convergencia",
+   "note": "Integra en Isocinético",
+   "ev": "C"
+  },
+  {
+   "src": "micro",
+   "dst": "isocinetico",
+   "kind": "Convergencia",
+   "note": "Integra en Isocinético",
+   "ev": "C"
+  },
+  {
+   "src": "galga",
+   "dst": "isocinetico",
+   "kind": "Convergencia",
+   "note": "Integra en Isocinético",
+   "ev": "C"
+  },
+  {
+   "src": "adxl",
+   "dst": "wisdm",
+   "kind": "Convergencia",
+   "note": "Integra en Actividad con el celular",
+   "ev": "A"
+  },
+  {
+   "src": "iphone",
+   "dst": "wisdm",
+   "kind": "Convergencia",
+   "note": "Integra en Actividad con el celular",
+   "ev": "B"
+  },
+  {
+   "src": "svm",
+   "dst": "wisdm",
+   "kind": "Convergencia",
+   "note": "Integra en Actividad con el celular",
+   "ev": "B"
+  },
+  {
+   "src": "hawkeye",
+   "dst": "glt2014",
+   "kind": "Convergencia",
+   "note": "Integra en Línea de gol",
+   "ev": "A"
+  },
+  {
+   "src": "highspeed",
+   "dst": "glt2014",
+   "kind": "Convergencia",
+   "note": "Integra en Línea de gol",
+   "ev": "C"
+  },
+  {
+   "src": "glt2012",
+   "dst": "glt2014",
+   "kind": "Convergencia",
+   "note": "Integra en Línea de gol",
+   "ev": "A"
+  },
+  {
+   "src": "rfid",
+   "dst": "nextgen",
+   "kind": "Convergencia",
+   "note": "Integra en Next Gen Stats",
+   "ev": "B"
+  },
+  {
+   "src": "champion",
+   "dst": "nextgen",
+   "kind": "Convergencia",
+   "note": "Integra en Next Gen Stats",
+   "ev": "B"
+  },
+  {
+   "src": "sportvu",
+   "dst": "nextgen",
+   "kind": "Convergencia",
+   "note": "Integra en Next Gen Stats",
+   "ev": "A"
+  },
+  {
+   "src": "aws",
+   "dst": "nextgen",
+   "kind": "Convergencia",
+   "note": "Integra en Next Gen Stats",
+   "ev": "B"
+  },
+  {
+   "src": "trackman",
+   "dst": "statcast",
+   "kind": "Convergencia",
+   "note": "Integra en Statcast",
+   "ev": "B"
+  },
+  {
+   "src": "pitchfx",
+   "dst": "statcast",
+   "kind": "Convergencia",
+   "note": "Integra en Statcast",
+   "ev": "A"
+  },
+  {
+   "src": "james",
+   "dst": "statcast",
+   "kind": "Convergencia",
+   "note": "Integra en Statcast",
+   "ev": "B"
+  },
+  {
+   "src": "aws",
+   "dst": "statcast",
+   "kind": "Convergencia",
+   "note": "Integra en Statcast",
+   "ev": "B"
+  },
+  {
+   "src": "tendo",
+   "dst": "vbtapp",
+   "kind": "Convergencia",
+   "note": "Integra en VBT conectado",
+   "ev": "C"
+  },
+  {
+   "src": "iphone",
+   "dst": "vbtapp",
+   "kind": "Convergencia",
+   "note": "Integra en VBT conectado",
+   "ev": "C"
+  },
+  {
+   "src": "badillo2010",
+   "dst": "vbtapp",
+   "kind": "Convergencia",
+   "note": "Integra en VBT conectado",
+   "ev": "C"
+  },
+  {
+   "src": "cgm",
+   "dst": "cgmsport",
+   "kind": "Convergencia",
+   "note": "Integra en Glucosa continua",
+   "ev": "C"
+  },
+  {
+   "src": "ble",
+   "dst": "cgmsport",
+   "kind": "Convergencia",
+   "note": "Integra en Glucosa continua",
+   "ev": "C"
+  },
+  {
+   "src": "iphone",
+   "dst": "cgmsport",
+   "kind": "Convergencia",
+   "note": "Integra en Glucosa continua",
    "ev": "C"
   },
   {
@@ -4428,6 +11871,356 @@
    "kind": "Transferencia",
    "note": "Registro de eventos del partido en computadora",
    "ev": "B"
+  },
+  {
+   "src": "galvani",
+   "dst": "volta",
+   "kind": "Transferencia",
+   "note": "El debate sobre la electricidad animal lleva a la pila",
+   "ev": "B"
+  },
+  {
+   "src": "fsr",
+   "dst": "velostat",
+   "kind": "Transferencia",
+   "note": "Sensores piezorresistivos de película",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "adxl",
+   "kind": "Transferencia",
+   "note": "Silicio piezorresistivo en sensores MEMS",
+   "ev": "B"
+  },
+  {
+   "src": "hamilton",
+   "dst": "madgwick",
+   "kind": "Transferencia",
+   "note": "Cuaterniones para representar la orientación",
+   "ev": "B"
+  },
+  {
+   "src": "euler1776",
+   "dst": "grood",
+   "kind": "Transferencia",
+   "note": "Secuencias de rotación para ángulos articulares",
+   "ev": "B"
+  },
+  {
+   "src": "dlt",
+   "dst": "vicon",
+   "kind": "Transferencia",
+   "note": "Calibración de cámaras para reconstruir en 3D",
+   "ev": "B"
+  },
+  {
+   "src": "dlt",
+   "dst": "pose2sim",
+   "kind": "Transferencia",
+   "note": "Triangulación desde varias cámaras",
+   "ev": "B"
+  },
+  {
+   "src": "blandaltman",
+   "dst": "theia",
+   "kind": "Transferencia",
+   "note": "Validación de la captura sin marcadores",
+   "ev": "B"
+  },
+  {
+   "src": "shroutfleiss",
+   "dst": "myjump",
+   "kind": "Transferencia",
+   "note": "Confiabilidad de apps de salto",
+   "ev": "B"
+  },
+  {
+   "src": "hopkins2000",
+   "dst": "forcedecks",
+   "kind": "Transferencia",
+   "note": "Error típico y cambio útil en pruebas de salto",
+   "ev": "C"
+  },
+  {
+   "src": "spm2010",
+   "dst": "opensim",
+   "kind": "Transferencia",
+   "note": "Análisis estadístico de curvas completas",
+   "ev": "A"
+  },
+  {
+   "src": "welch",
+   "dst": "seniam",
+   "kind": "Transferencia",
+   "note": "Espectro de la EMG para estudiar la fatiga",
+   "ev": "B"
+  },
+  {
+   "src": "sampen",
+   "dst": "kubios",
+   "kind": "Transferencia",
+   "note": "Complejidad de la variabilidad cardíaca",
+   "ev": "B"
+  },
+  {
+   "src": "arduino",
+   "dst": "velostat",
+   "kind": "Transferencia",
+   "note": "Instrumentación abierta de bajo costo",
+   "ev": "B"
+  },
+  {
+   "src": "esp32",
+   "dst": "pmaps",
+   "kind": "Transferencia",
+   "note": "Microcontrolador con Bluetooth",
+   "ev": "B"
+  },
+  {
+   "src": "esp32",
+   "dst": "forceinsole",
+   "kind": "Transferencia",
+   "note": "Plantillas instrumentadas inalámbricas",
+   "ev": "B"
+  },
+  {
+   "src": "raspberrypi",
+   "dst": "lowcostfp",
+   "kind": "Transferencia",
+   "note": "Adquisición de bajo costo",
+   "ev": "B"
+  },
+  {
+   "src": "tof",
+   "dst": "kinect",
+   "kind": "Transferencia",
+   "note": "Cámara de profundidad",
+   "ev": "C"
+  },
+  {
+   "src": "ccd",
+   "dst": "motionanalysis",
+   "kind": "Transferencia",
+   "note": "Cámaras de video digitales",
+   "ev": "B"
+  },
+  {
+   "src": "led",
+   "dst": "optojump",
+   "kind": "Transferencia",
+   "note": "Barreras de LED infrarrojo",
+   "ev": "C"
+  },
+  {
+   "src": "led",
+   "dst": "aoyagi",
+   "kind": "Transferencia",
+   "note": "Luz roja e infrarroja para la oximetría",
+   "ev": "B"
+  },
+  {
+   "src": "galga",
+   "dst": "srm",
+   "kind": "Transferencia",
+   "note": "Galgas en el eje del pedalier",
+   "ev": "B"
+  },
+  {
+   "src": "rfid",
+   "dst": "champion",
+   "kind": "Transferencia",
+   "note": "Chip de radiofrecuencia en el calzado",
+   "ev": "B"
+  },
+  {
+   "src": "marconi",
+   "dst": "telemetria",
+   "kind": "Transferencia",
+   "note": "Transmisión por radio",
+   "ev": "C"
+  },
+  {
+   "src": "ant",
+   "dst": "vector",
+   "kind": "Transferencia",
+   "note": "Pedales conectados al ciclocomputador",
+   "ev": "C"
+  },
+  {
+   "src": "ble",
+   "dst": "oura",
+   "kind": "Transferencia",
+   "note": "Sincronización con el celular",
+   "ev": "B"
+  },
+  {
+   "src": "ble",
+   "dst": "airpods3",
+   "kind": "Transferencia",
+   "note": "Datos de pulso al teléfono",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "gopro",
+   "kind": "Transferencia",
+   "note": "Batería recargable",
+   "ev": "B"
+  },
+  {
+   "src": "android",
+   "dst": "myjump",
+   "kind": "Transferencia",
+   "note": "Apps de evaluación en el celular",
+   "ev": "B"
+  },
+  {
+   "src": "tensorflow",
+   "dst": "blazepose",
+   "kind": "Transferencia",
+   "note": "Modelos de pose en el celular",
+   "ev": "B"
+  },
+  {
+   "src": "pytorch",
+   "dst": "pose2sim",
+   "kind": "Transferencia",
+   "note": "Modelos de pose abiertos",
+   "ev": "B"
+  },
+  {
+   "src": "jupyter",
+   "dst": "opencap",
+   "kind": "Transferencia",
+   "note": "Análisis reproducible",
+   "ev": "B"
+  },
+  {
+   "src": "rlang",
+   "dst": "ggir",
+   "kind": "Transferencia",
+   "note": "Paquete abierto de acelerometría en R",
+   "ev": "B"
+  },
+  {
+   "src": "excel",
+   "dst": "foster",
+   "kind": "Transferencia",
+   "note": "Registro de carga en hojas de cálculo",
+   "ev": "B"
+  },
+  {
+   "src": "ley29733",
+   "dst": "peru31814",
+   "kind": "Transferencia",
+   "note": "Protección de datos personales en la IA",
+   "ev": "B"
+  },
+  {
+   "src": "whoai",
+   "dst": "ioc_ai",
+   "kind": "Transferencia",
+   "note": "Principios éticos aplicados al deporte",
+   "ev": "B"
+  },
+  {
+   "src": "hoogkamer2018",
+   "dst": "wa2020",
+   "kind": "Regulación",
+   "note": "La evidencia de ahorro energético motiva la norma",
+   "ev": "B"
+  },
+  {
+   "src": "fastskin",
+   "dst": "fina2010",
+   "kind": "Regulación",
+   "note": "Prohibición de los trajes de cuerpo completo",
+   "ev": "B"
+  },
+  {
+   "src": "lotus108",
+   "dst": "ucilugano",
+   "kind": "Regulación",
+   "note": "La UCI limita la forma de las bicicletas",
+   "ev": "B"
+  },
+  {
+   "src": "aerobars",
+   "dst": "ucilugano",
+   "kind": "Regulación",
+   "note": "Posiciones aerodinámicas reguladas",
+   "ev": "B"
+  },
+  {
+   "src": "catapult",
+   "dst": "epts2015",
+   "kind": "Regulación",
+   "note": "Los equipos piden usar GPS en partidos",
+   "ev": "A"
+  },
+  {
+   "src": "hawkeye",
+   "dst": "glt2012",
+   "kind": "Regulación",
+   "note": "Tecnología probada antes de su aprobación",
+   "ev": "A"
+  },
+  {
+   "src": "cnn89",
+   "dst": "openpose",
+   "kind": "Impulso IA",
+   "note": "Redes convolucionales para la pose",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "dlc",
+   "kind": "Impulso IA",
+   "note": "DeepLabCut usa redes ResNet preentrenadas",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "saot",
+   "kind": "Impulso IA",
+   "note": "Detección de jugadores y balón",
+   "ev": "B"
+  },
+  {
+   "src": "smpl",
+   "dst": "avatars",
+   "kind": "Impulso IA",
+   "note": "Cuerpos 3D paramétricos",
+   "ev": "B"
+  },
+  {
+   "src": "cart",
+   "dst": "rossi",
+   "kind": "Impulso IA",
+   "note": "Árboles de decisión para el riesgo de lesión",
+   "ev": "B"
+  },
+  {
+   "src": "gpt4",
+   "dst": "whoopcoach",
+   "kind": "Impulso IA",
+   "note": "Coach conversacional con modelos de lenguaje",
+   "ev": "B"
+  },
+  {
+   "src": "vit",
+   "dst": "sportsvlm",
+   "kind": "Impulso IA",
+   "note": "Visión con transformadores",
+   "ev": "C"
+  },
+  {
+   "src": "clip",
+   "dst": "sportsvlm",
+   "kind": "Impulso IA",
+   "note": "Modelos que unen imagen y lenguaje",
+   "ev": "C"
   }
  ],
  "frontier": [
