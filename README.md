@@ -6,6 +6,8 @@ Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el a
 
 ![Vista general del océano](capturas/vista-general.png)
 
+![Tour del delfín en la parada de Leonardo da Vinci](capturas/tour-delfin.png)
+
 ## Cómo se lee
 
 | Elemento | Significado |
@@ -17,22 +19,26 @@ Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el a
 | Pulpo de la frontera (cima) | Faro de cristal que camina por la superficie y siembra las tecnologías de 2024-2026 |
 | Pulpo autómata (sobre la cima) | Analiza en permanencia (solo se enciende o apaga), siempre incluye IA y registra nodos superiores con código AUT |
 | Pulpo con consigna (lo más alto) | Recibe una misión, ata 8 nodos e inventa una aplicación con código PUL |
+| Calamar del mocap | Nada por la ruta de la captura de movimiento: Hombre de Vitruvio, Muybridge, Marey, Braune y Fischer, Bernstein, los potenciómetros de Harrison (1959) y Karpovich, DLT, Selspot, Vicon, Qualisys, el exoesqueleto mecánico, los trajes inerciales y la captura sin marcadores hasta OpenCap |
+| Delfín guía | Tour para visitantes: lleva paso a paso por el océano y explica cada elemento |
 | Perla o cristal | Nodo superior: invención registrada (perla = consigna; cristal violeta = autómata), en niveles por encima de la cima |
 | Forma del nodo | ● paper · ◆ patente · ■ producto · ▲ hito histórico · ⬢ norma o política |
 | Aspecto del nodo | Sólido = evidencia A · translúcido = evidencia B · alambre = evidencia C |
+
+**Tour del delfín:** al abrir el océano por primera vez, un delfín guía recorre 17 paradas: la profundidad como tiempo, los orígenes, Leonardo da Vinci, Borelli, Federico Villarreal, las medusas, cómo leer un nodo, el calamar del mocap, los pulpos, el núcleo, las estaciones de la IA y el registro. Se puede repetir con el botón **Tour del delfín**.
 
 Controles: arrastrar para girar; ▲ ▼ o las flechas del teclado para subir y bajar; rueda o pellizco para acercar; ▶ para recorrer la historia; **Cima** para ver los pulpos de arriba; **Autómata** para encender o apagar el pulpo autómata; **Registro** para ver y exportar las invenciones; **Lo más nuevo** para ir a la frontera; **Impacto IA** para ver la penetración de la IA por área. Las etiquetas que chocarían entre sí o con los paneles se ocultan automáticamente.
 
 ## Base de datos
 
-Versión 6: **486 tecnologías, 22 pulpos de innovación y 633 conexiones** en 10 áreas: siete del deporte (equipamiento y calzado; imagen y cinemática; cinética y fuerza, con presión plantar y baropodometría; fisiología, con un linaje nuevo de músculo y electromiografía; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica, con un linaje de normas, ética y ciencia abierta) y tres del núcleo técnico (señales y matemática, con estadística y medición; electrónica y cómputo; inteligencia artificial, con normas y regulación). La versión 6 casi triplica la base de la versión 5 (163 tecnologías): las normas pasan de 9 a 48 y las patentes de 6 a 12.
+Versión 6.1: **494 tecnologías, 22 pulpos de innovación y 650 conexiones** en 10 áreas: siete del deporte (equipamiento y calzado; imagen y cinemática; cinética y fuerza, con presión plantar y baropodometría; fisiología, con un linaje nuevo de músculo y electromiografía; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica, con un linaje de normas, ética y ciencia abierta) y tres del núcleo técnico (señales y matemática, con estadística y medición; electrónica y cómputo; inteligencia artificial, con normas y regulación). La versión 6 casi triplica la base de la versión 5 (163 tecnologías): las normas pasan de 9 a 48 y las patentes de 6 a 12.
 
 Las primaveras e inviernos de la IA van de 1956-1973, 1974-1980, 1980-1987 y 1987-1993 a 1993-2011 y 2012-hoy (fechas aproximadas). Los pulpos de innovación aparecen desde 1882 (estación fisiológica de Marey) hasta 2020, con la esgrima eléctrica de 1936, la telemetría del ECG, el isocinético, el laboratorio 3D, la VFC, Kinovea, Next Gen Stats, Statcast y la línea de gol del Mundial 2014.
 
 | Nivel de evidencia | Criterio | Nodos |
 |---|---|---|
-| A · verificada | Fuente primaria o institucional consultada (DOI, nota oficial de empresa, federación u organismo) | 78 |
-| B · referenciable | Hito establecido con referencia citada, no re-verificado en línea | 332 |
+| A · verificada | Fuente primaria o institucional consultada (DOI, nota oficial de empresa, federación u organismo) | 83 |
+| B · referenciable | Hito establecido con referencia citada, no re-verificado en línea | 335 |
 | C · aproximada | Fecha o atribución estimada; requiere verificación | 76 |
 
 Tipos de conexión: evolución (mismo linaje), convergencia (pulpo), impulso de la IA, transferencia entre áreas y regulación.
@@ -93,7 +99,7 @@ Las referencias de cada tecnología están en `src/data.py` y en el Excel.
 
 ## Cómo citar
 
-Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 6.0.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
+Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 6.1.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
 
 Ver también `CITATION.cff`.
 

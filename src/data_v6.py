@@ -423,3 +423,29 @@ E = [
  ('vit', 'sportsvlm', 'Impulso IA', 'Visión con transformadores'),
  ('clip', 'sportsvlm', 'Impulso IA', 'Modelos que unen imagen y lenguaje'),
 ]
+
+# ---------------- v7: Leonardo, potenciómetros y exoesqueletos de captura, SkillSpector y la ruta del calamar
+N7 = [
+ ('vitruvio', 1490, 1, 'im', 1, 'h', 2, 'B', 0, 'Hombre de Vitruvio (Leonardo da Vinci)', 'Proporciones del cuerpo humano dibujadas con geometría: antecedente de la antropometría y del modelado corporal.', 'Leonardo da Vinci, c. 1490, Gallerie dell\'Accademia, Venecia', ''),
+ ('leonardo1510', 1510, 0, 'ci', 1, 'h', 3, 'A', 0, 'Manuscrito anatómico A (Leonardo da Vinci)', 'En 1510-1511 Leonardo describe huesos y músculos con detalle mecánico: palancas, poleas y rotaciones del brazo. Precursor poco reconocido de la biomecánica.', 'Clayton M, Philo R. Leonardo da Vinci: The Mechanics of Man. Royal Collection Trust; Springer Biol Theory 2022', 'https://link.springer.com/article/10.1007/s13752-022-00421-1'),
+ ('animac', 1959, 0, 'im', 1, 'pr', 2, 'A', 0, 'Traje con potenciómetros (ANIMAC, Harrison)', 'Lee Harrison viste a un actor con potenciómetros y anima figuras en tiempo real en una pantalla: primer equipo de captura de movimiento.', 'Historia de la captura de movimiento; Ohio State, Computer Graphics and Computer Animation', 'https://ohiostate.pressbooks.pub/graphicshistory/?p=80'),
+ ('elgon', 1962, 0, 'im', 1, 'pt', 3, 'A', 0, 'Electrogoniómetro de potenciómetro (Karpovich)', 'Dos brazos fijados a los segmentos y un potenciómetro en la articulación registran el ángulo de forma continua.', 'Karpovich PV et al., patente US 3,020,639 (1962)', 'https://uspto.report/patent/grant/4306571'),
+ ('gollnick1964', 1964, 0, 'im', 1, 'p', 2, 'A', 0, 'Electrogoniometría de la locomoción y gestos deportivos', 'Primeros registros continuos de ángulos articulares al caminar, correr y en gestos atléticos.', 'Gollnick PD, Karpovich PV, Res Q 1964;35:357-369', ''),
+ ('gypsy', 2000, 1, 'im', 1, 'pr', 2, 'B', 0, 'Exoesqueleto mecánico de captura (Gypsy)', 'Traje con un par de potenciómetros en cada articulación; portátil, sin cámaras, usado en animación e investigación.', 'Animazoo, fecha aproximada', 'https://www.soundonsound.com/reviews/sonalog-gypsy-midi'),
+ ('gypsygyro', 2004, 0, 'wb', 1, 'pr', 2, 'A', 0, 'Gypsy Gyro: primer traje de captura inercial', 'Reemplaza potenciómetros por giroscopios: el primer sistema de captura de movimiento inercial.', 'Animazoo, 2004', 'https://digitalproduction.com/2007/08/07/siggraph-2007-animazoo-praesentiert-neues-igs-190.md'),
+ ('skillspector', 2010, 1, 'im', 0, 'pr', 2, 'B', 0, 'SkillSpector', 'Programa gratuito de análisis de video en 2D y 3D, con superposición de videos y gráficos del centro de gravedad.', 'Video4coach, fecha aproximada', 'https://www.softpedia.com/get/Multimedia/Video/Other-VIDEO-Tools/SkillSpector.shtml'),
+]
+E7 = [
+ ('vitruvio', 'leonardo1510', 'Transferencia', 'Del dibujo de proporciones al estudio mecánico del cuerpo'),
+ ('leonardo1510', 'borelli', 'Transferencia', 'El cuerpo como máquina de palancas'),
+ ('villarreal', 'elftman', 'Transferencia', 'Trabajo y energía del movimiento humano'),
+ ('animac', 'elgon', 'Transferencia', 'Potenciómetros para leer ángulos'),
+ ('elgon', 'gypsy', 'Transferencia', 'De un electrogoniómetro a un traje completo'),
+ ('gypsy', 'gypsygyro', 'Transferencia', 'De potenciómetros a giroscopios'),
+ ('gypsygyro', 'xsens', 'Transferencia', 'Captura inercial de cuerpo completo'),
+ ('dlt', 'skillspector', 'Transferencia', 'Calibración para análisis 3D con video'),
+ ('skillspector', 'kinovea', 'Transferencia', 'Análisis de video libre para entrenadores'),
+]
+# La ruta del calamar: linaje de la captura de movimiento, de lo antiguo a lo actual
+MOCAP = ['vitruvio', 'muybridge', 'marey', 'braune', 'bernstein', 'animac', 'elgon', 'gollnick1964', 'dlt', 'selspot', 'vicon',
+         'motionanalysis', 'qualisys', 'gypsy', 'gypsygyro', 'xsens', 'kinect', 'skillspector', 'openpose', 'dlc', 'theia', 'pose2sim', 'opencap']

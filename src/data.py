@@ -139,8 +139,8 @@ N = [
   'Base mecánica para entender huesos y músculos como palancas.', 'Siglo III a. C.; fecha aproximada', ''),
  ('borelli', 1680, 0, 'ci', 1, 'p', 2, 'B', 0, 'De motu animalium (Borelli)',
   'Tratado que analiza músculos y articulaciones como máquinas.', 'Borelli GA, 1680-1681', ''),
- ('villarreal', 1919, 0, 'ci', 1, 'p', 2, 'B', 0, 'Trabajo mecánico del hombre (Villarreal)',
-  'Estudio cuantitativo pionero del trabajo mecánico humano, publicado en Lima.',
+ ('villarreal', 1919, 0, 'ci', 1, 'p', 3, 'B', 0, 'Trabajo mecánico del hombre (Federico Villarreal)',
+  'El matemático peruano Federico Villarreal aplica la mecánica al cuerpo humano y calcula su trabajo: pionero peruano del estudio cuantitativo del movimiento.',
   'Villarreal F. Trabajo mecánico del hombre. Lima, 1919', ''),
  ('amar', 1924, 0, 'ci', 0, 'h', 1, 'B', 0, 'Plataforma neumática de Amar',
   'Jules Amar usa plataformas de fuerza neumáticas con heridos de la Primera Guerra Mundial.',
@@ -241,7 +241,7 @@ N = [
   'Electrocardiograma de una derivación en un reloj de consumo.', 'Apple, 2018', ''),
 
  # ---------------- Wearables e inerciales
- ('leonardo', 1500, 1, 'wb', 0, 'h', 1, 'C', 0, 'Bocetos de podómetro (Leonardo)',
+ ('leonardo', 1500, 1, 'wb', 0, 'h', 2, 'C', 0, 'Bocetos de podómetro (Leonardo da Vinci)',
   'Mecanismo que cuenta pasos con el balanceo de la pierna.', 'Fecha aproximada', ''),
  ('manpokei', 1965, 0, 'wb', 0, 'pr', 2, 'B', 0, 'Podómetro Manpo-kei',
   'Medidor de «10 000 pasos» que populariza contar la actividad diaria.', 'Japón, 1965', ''),
@@ -678,9 +678,10 @@ for _a in AREAS:
     _a['strands'] = _a['strands'] + _v6.NEW_STRANDS.get(_a['id'], [])
     if _a['id'] in _v6.CORE:
         _a['core'] = True
-N += _v6.N
+N += _v6.N + _v6.N7
 P += _v6.P
-EXTRA += _v6.E
+EXTRA += _v6.E + _v6.E7
+MOCAP = _v6.MOCAP
 
 
 def build():
@@ -718,7 +719,7 @@ def build():
     frontier = ['trionda', 'avatars', 'aipro', 'abs2026', 'refcam', 'apphtn', 'stelo', 'ioc_trust']
     for f in frontier:
         assert f in ids, f
-    return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier, seasons=SEASONS)
+    return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier, seasons=SEASONS, mocap=MOCAP)
 
 
 if __name__ == '__main__':

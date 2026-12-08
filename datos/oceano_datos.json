@@ -620,11 +620,11 @@
    "area": "ci",
    "strand": 1,
    "type": "p",
-   "peso": 2,
+   "peso": 3,
    "ev": "B",
    "ai": 0,
-   "name": "Trabajo mecánico del hombre (Villarreal)",
-   "desc": "Estudio cuantitativo pionero del trabajo mecánico humano, publicado en Lima.",
+   "name": "Trabajo mecánico del hombre (Federico Villarreal)",
+   "desc": "El matemático peruano Federico Villarreal aplica la mecánica al cuerpo humano y calcula su trabajo: pionero peruano del estudio cuantitativo del movimiento.",
    "ref": "Villarreal F. Trabajo mecánico del hombre. Lima, 1919",
    "link": ""
   },
@@ -1145,10 +1145,10 @@
    "area": "wb",
    "strand": 0,
    "type": "h",
-   "peso": 1,
+   "peso": 2,
    "ev": "C",
    "ai": 0,
-   "name": "Bocetos de podómetro (Leonardo)",
+   "name": "Bocetos de podómetro (Leonardo da Vinci)",
    "desc": "Mecanismo que cuenta pasos con el balanceo de la pierna.",
    "ref": "Fecha aproximada",
    "link": ""
@@ -7407,6 +7407,126 @@
    "desc": "Reglamento de la Ley 31814, publicado el 9 de septiembre de 2025.",
    "ref": "Decreto Supremo N.° 115-2025-PCM",
    "link": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-pcm"
+  },
+  {
+   "id": "vitruvio",
+   "year": 1490,
+   "approx": 1,
+   "area": "im",
+   "strand": 1,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Hombre de Vitruvio (Leonardo da Vinci)",
+   "desc": "Proporciones del cuerpo humano dibujadas con geometría: antecedente de la antropometría y del modelado corporal.",
+   "ref": "Leonardo da Vinci, c. 1490, Gallerie dell'Accademia, Venecia",
+   "link": ""
+  },
+  {
+   "id": "leonardo1510",
+   "year": 1510,
+   "approx": 0,
+   "area": "ci",
+   "strand": 1,
+   "type": "h",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Manuscrito anatómico A (Leonardo da Vinci)",
+   "desc": "En 1510-1511 Leonardo describe huesos y músculos con detalle mecánico: palancas, poleas y rotaciones del brazo. Precursor poco reconocido de la biomecánica.",
+   "ref": "Clayton M, Philo R. Leonardo da Vinci: The Mechanics of Man. Royal Collection Trust; Springer Biol Theory 2022",
+   "link": "https://link.springer.com/article/10.1007/s13752-022-00421-1"
+  },
+  {
+   "id": "animac",
+   "year": 1959,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Traje con potenciómetros (ANIMAC, Harrison)",
+   "desc": "Lee Harrison viste a un actor con potenciómetros y anima figuras en tiempo real en una pantalla: primer equipo de captura de movimiento.",
+   "ref": "Historia de la captura de movimiento; Ohio State, Computer Graphics and Computer Animation",
+   "link": "https://ohiostate.pressbooks.pub/graphicshistory/?p=80"
+  },
+  {
+   "id": "elgon",
+   "year": 1962,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "pt",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Electrogoniómetro de potenciómetro (Karpovich)",
+   "desc": "Dos brazos fijados a los segmentos y un potenciómetro en la articulación registran el ángulo de forma continua.",
+   "ref": "Karpovich PV et al., patente US 3,020,639 (1962)",
+   "link": "https://uspto.report/patent/grant/4306571"
+  },
+  {
+   "id": "gollnick1964",
+   "year": 1964,
+   "approx": 0,
+   "area": "im",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Electrogoniometría de la locomoción y gestos deportivos",
+   "desc": "Primeros registros continuos de ángulos articulares al caminar, correr y en gestos atléticos.",
+   "ref": "Gollnick PD, Karpovich PV, Res Q 1964;35:357-369",
+   "link": ""
+  },
+  {
+   "id": "gypsy",
+   "year": 2000,
+   "approx": 1,
+   "area": "im",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Exoesqueleto mecánico de captura (Gypsy)",
+   "desc": "Traje con un par de potenciómetros en cada articulación; portátil, sin cámaras, usado en animación e investigación.",
+   "ref": "Animazoo, fecha aproximada",
+   "link": "https://www.soundonsound.com/reviews/sonalog-gypsy-midi"
+  },
+  {
+   "id": "gypsygyro",
+   "year": 2004,
+   "approx": 0,
+   "area": "wb",
+   "strand": 1,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Gypsy Gyro: primer traje de captura inercial",
+   "desc": "Reemplaza potenciómetros por giroscopios: el primer sistema de captura de movimiento inercial.",
+   "ref": "Animazoo, 2004",
+   "link": "https://digitalproduction.com/2007/08/07/siggraph-2007-animazoo-praesentiert-neues-igs-190.md"
+  },
+  {
+   "id": "skillspector",
+   "year": 2010,
+   "approx": 1,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "SkillSpector",
+   "desc": "Programa gratuito de análisis de video en 2D y 3D, con superposición de videos y gráficos del centro de gravedad.",
+   "ref": "Video4coach, fecha aproximada",
+   "link": "https://www.softpedia.com/get/Multimedia/Video/Other-VIDEO-Tools/SkillSpector.shtml"
   }
  ],
  "pulpos": [
@@ -8255,6 +8375,13 @@
   },
   {
    "src": "gopro",
+   "dst": "skillspector",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
+   "src": "skillspector",
    "dst": "drone",
    "kind": "Evolución",
    "note": "Mismo linaje: Foto y video",
@@ -8268,6 +8395,13 @@
    "ev": "B"
   },
   {
+   "src": "vitruvio",
+   "dst": "braune",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
    "src": "braune",
    "dst": "bernstein",
    "kind": "Evolución",
@@ -8276,6 +8410,27 @@
   },
   {
    "src": "bernstein",
+   "dst": "animac",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "animac",
+   "dst": "elgon",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "A"
+  },
+  {
+   "src": "elgon",
+   "dst": "gollnick1964",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "A"
+  },
+  {
+   "src": "gollnick1964",
    "dst": "dlt",
    "kind": "Evolución",
    "note": "Mismo linaje: Captura óptica 3D y modelado",
@@ -8346,6 +8501,13 @@
   },
   {
    "src": "cappozzo",
+   "dst": "gypsy",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Captura óptica 3D y modelado",
+   "ev": "B"
+  },
+  {
+   "src": "gypsy",
    "dst": "isb2002",
    "kind": "Evolución",
    "note": "Mismo linaje: Captura óptica 3D y modelado",
@@ -8437,10 +8599,17 @@
   },
   {
    "src": "arquimedes",
-   "dst": "borelli",
+   "dst": "leonardo1510",
    "kind": "Evolución",
    "note": "Mismo linaje: Mecánica, dinamometría y potencia",
    "ev": "C"
+  },
+  {
+   "src": "leonardo1510",
+   "dst": "borelli",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Mecánica, dinamometría y potencia",
+   "ev": "B"
   },
   {
    "src": "borelli",
@@ -9123,10 +9292,17 @@
   },
   {
    "src": "aminian2002",
-   "dst": "xsens",
+   "dst": "gypsygyro",
    "kind": "Evolución",
    "note": "Mismo linaje: MEMS e IMU",
    "ev": "B"
+  },
+  {
+   "src": "gypsygyro",
+   "dst": "xsens",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "A"
   },
   {
    "src": "xsens",
@@ -12221,6 +12397,69 @@
    "kind": "Impulso IA",
    "note": "Modelos que unen imagen y lenguaje",
    "ev": "C"
+  },
+  {
+   "src": "vitruvio",
+   "dst": "leonardo1510",
+   "kind": "Transferencia",
+   "note": "Del dibujo de proporciones al estudio mecánico del cuerpo",
+   "ev": "B"
+  },
+  {
+   "src": "leonardo1510",
+   "dst": "borelli",
+   "kind": "Transferencia",
+   "note": "El cuerpo como máquina de palancas",
+   "ev": "B"
+  },
+  {
+   "src": "villarreal",
+   "dst": "elftman",
+   "kind": "Transferencia",
+   "note": "Trabajo y energía del movimiento humano",
+   "ev": "B"
+  },
+  {
+   "src": "animac",
+   "dst": "elgon",
+   "kind": "Transferencia",
+   "note": "Potenciómetros para leer ángulos",
+   "ev": "A"
+  },
+  {
+   "src": "elgon",
+   "dst": "gypsy",
+   "kind": "Transferencia",
+   "note": "De un electrogoniómetro a un traje completo",
+   "ev": "B"
+  },
+  {
+   "src": "gypsy",
+   "dst": "gypsygyro",
+   "kind": "Transferencia",
+   "note": "De potenciómetros a giroscopios",
+   "ev": "B"
+  },
+  {
+   "src": "gypsygyro",
+   "dst": "xsens",
+   "kind": "Transferencia",
+   "note": "Captura inercial de cuerpo completo",
+   "ev": "A"
+  },
+  {
+   "src": "dlt",
+   "dst": "skillspector",
+   "kind": "Transferencia",
+   "note": "Calibración para análisis 3D con video",
+   "ev": "B"
+  },
+  {
+   "src": "skillspector",
+   "dst": "kinovea",
+   "kind": "Transferencia",
+   "note": "Análisis de video libre para entrenadores",
+   "ev": "C"
   }
  ],
  "frontier": [
@@ -12276,5 +12515,30 @@
    "name": "Gran primavera actual",
    "desc": "El aprendizaje profundo (AlexNet, 2012) y la IA generativa (2022) llegan al deporte."
   }
+ ],
+ "mocap": [
+  "vitruvio",
+  "muybridge",
+  "marey",
+  "braune",
+  "bernstein",
+  "animac",
+  "elgon",
+  "gollnick1964",
+  "dlt",
+  "selspot",
+  "vicon",
+  "motionanalysis",
+  "qualisys",
+  "gypsy",
+  "gypsygyro",
+  "xsens",
+  "kinect",
+  "skillspector",
+  "openpose",
+  "dlc",
+  "theia",
+  "pose2sim",
+  "opencap"
  ]
 }

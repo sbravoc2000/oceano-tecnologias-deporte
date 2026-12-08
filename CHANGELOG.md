@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 6.1.0 · 2026-12-08
+
+- Tour del delfín: un delfín guía recorre 17 paradas y explica el sistema; se abre solo en la primera visita.
+- Calamar del mocap: recorre la ruta de la captura de movimiento (23 paradas, del Hombre de Vitruvio a OpenCap).
+- Nuevos nodos: Hombre de Vitruvio y Manuscrito anatómico A de Leonardo da Vinci (1510-1511); traje con potenciómetros ANIMAC de Harrison (1959); electrogoniómetro de potenciómetro de Karpovich (patente de 1962) y su uso en gestos deportivos (Gollnick y Karpovich, 1964); exoesqueleto mecánico Gypsy y Gypsy Gyro (2004); SkillSpector.
+- Federico Villarreal y su «Trabajo mecánico del hombre» (Lima, 1919) con mayor peso y una parada propia en el tour.
+
 ## 6.0.0 · 2026-12-08
 
 - Base casi triplicada: de 163 a 486 tecnologías, de 13 a 22 pulpos de innovación y de 235 a 633 conexiones; normas de 9 a 48 y patentes de 6 a 12. 78 nodos con evidencia A, incluidas referencias verificadas en esta versión (World Athletics 2024, IFAB y FIFA EPTS, línea de gol, SENIAM, ISB, SPM, Hulin, Pose2Sim, TabPFN, Ley de IA de la UE, Ley 31814 y su reglamento).
