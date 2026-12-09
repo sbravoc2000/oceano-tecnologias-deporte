@@ -8,8 +8,8 @@ authors:
     given-names: "Sergio David"
     orcid: "https://orcid.org/0000-0001-6357-0308"
     affiliation: "Laboratorio de Ciencias del Movimiento, Universidad Peruana de Ciencias Aplicadas"
-version: "6.1.0"
-date-released: 2026-12-08
+version: "6.2.0"
+date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/sbravoc2000/oceano-tecnologias-deporte"
 url: "https://sbravoc2000.github.io/oceano-tecnologias-deporte/"

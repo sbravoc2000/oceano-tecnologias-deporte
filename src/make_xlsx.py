@@ -66,6 +66,7 @@ lines = [
     ('Nodos · cada tecnología (los pulpos aparecen con área «Convergencia (pulpo)»).', False),
     ('Conexiones · lista de aristas origen → destino.', False),
     ('IA por área · conteos con fórmulas que se recalculan si editas o agregas nodos.', False),
+    ('Evidencia en el deporte · las escamas de la serpiente marina: posicionamientos, consensos y metaanálisis sobre lo que avanza en el deporte, con las tecnologías que lo aplican o lo miden.', False),
     ('', False),
     ('Cómo ampliar la base', True),
     ('Agrega filas en Nodos con un ID único; para conectarlas, agrega filas en Conexiones usando esos ID. Mantén la columna Evidencia en A, B o C.', False),
@@ -150,6 +151,15 @@ ws.cell(row=note, column=1, value='Nota: los conteos dependen de los hitos curad
 ws.cell(row=note, column=1).alignment = Alignment(wrap_text=True, vertical='top')
 ws.merge_cells(start_row=note, start_column=1, end_row=note, end_column=7)
 ws.row_dimensions[note].height = 48
+
+# ---------- Evidencia en el deporte
+ws = wb.create_sheet('Evidencia en el deporte')
+vrows = [[e['id'], e['tema'], e['year'], e['tipo'], e['name'], e['ev'], e['avance'],
+          '; '.join(names.get(t, t) for t in e['techs']), e['ref'], e['link'] or None]
+         for e in sorted(d['evid'], key=lambda e: (e['tema'], e['year']))]
+table(ws, ['ID', 'Tema', 'Año', 'Tipo de evidencia', 'Documento', 'Evidencia', 'Avance para el deporte',
+           'Tecnologías que lo aplican o lo miden', 'Referencia', 'Enlace'],
+      vrows, [16, 22, 8, 18, 44, 10, 60, 48, 52, 44], link_col=10)
 
 wb.save('datos/Oceano_tecnologias_deporte_base.xlsx')
 print('ok', last_n)

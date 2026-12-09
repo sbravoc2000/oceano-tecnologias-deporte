@@ -682,6 +682,7 @@ N += _v6.N + _v6.N7
 P += _v6.P
 EXTRA += _v6.E + _v6.E7
 MOCAP = _v6.MOCAP
+EVID = _v6.EVID
 
 
 def build():
@@ -719,7 +720,7 @@ def build():
     frontier = ['trionda', 'avatars', 'aipro', 'abs2026', 'refcam', 'apphtn', 'stelo', 'ioc_trust']
     for f in frontier:
         assert f in ids, f
-    return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier, seasons=SEASONS, mocap=MOCAP)
+    return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier, seasons=SEASONS, mocap=MOCAP, evid=[dict(id=e[0], year=e[1], tema=e[2], tipo=e[3], ev=e[4], short=e[5], name=e[6], avance=e[7], ref=e[8], link=e[9], techs=e[10]) for e in EVID])
 
 
 if __name__ == '__main__':

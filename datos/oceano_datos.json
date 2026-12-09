@@ -12540,5 +12540,639 @@
   "theia",
   "pose2sim",
   "opencap"
+ ],
+ "evid": [
+  {
+   "id": "acsm1978",
+   "year": 1978,
+   "tema": "Resistencia",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "ACSM 1978",
+   "name": "ACSM: cantidad y calidad del ejercicio (1978)",
+   "avance": "Primer posicionamiento del ACSM: fija frecuencia, intensidad y duración del ejercicio aeróbico para la condición física de adultos sanos.",
+   "ref": "American College of Sports Medicine. Med Sci Sports 1978;10:vii-x",
+   "link": "",
+   "techs": [
+    "karvonen"
+   ]
+  },
+  {
+   "id": "acsm1998",
+   "year": 1998,
+   "tema": "Fuerza",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "ACSM 1998",
+   "name": "ACSM: cantidad y calidad del ejercicio, actualización (1998)",
+   "avance": "Incorpora el entrenamiento de fuerza y la flexibilidad a las recomendaciones generales.",
+   "ref": "Pollock ML et al. Med Sci Sports Exerc 1998;30:975-991",
+   "link": "https://doi.org/10.1097/00005768-199806000-00032",
+   "techs": [
+    "karvonen",
+    "borgcr10",
+    "jamar"
+   ]
+  },
+  {
+   "id": "acsm2002",
+   "year": 2002,
+   "tema": "Fuerza",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "ACSM 2002",
+   "name": "ACSM: modelos de progresión en el entrenamiento de fuerza (2002)",
+   "avance": "Primer marco de progresión para principiantes, intermedios y avanzados.",
+   "ref": "Kraemer WJ et al. Med Sci Sports Exerc 2002;34:364-380",
+   "link": "https://doi.org/10.1097/00005768-200202000-00027",
+   "techs": [
+    "biodex",
+    "jamar"
+   ]
+  },
+  {
+   "id": "acsm2009",
+   "year": 2009,
+   "tema": "Fuerza",
+   "tipo": "Posicionamiento",
+   "ev": "A",
+   "short": "ACSM 2009",
+   "name": "ACSM: modelos de progresión en el entrenamiento de fuerza (2009)",
+   "avance": "Recomendaciones de carga, volumen, frecuencia, descansos y periodización según el objetivo y el nivel; reemplaza al de 2002.",
+   "ref": "Ratamess NA et al. Med Sci Sports Exerc 2009;41:687-708",
+   "link": "https://doi.org/10.1249/MSS.0b013e3181915670",
+   "techs": [
+    "tendo",
+    "biodex",
+    "jamar",
+    "imtp"
+   ]
+  },
+  {
+   "id": "acsm2011",
+   "year": 2011,
+   "tema": "Resistencia",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "ACSM 2011",
+   "name": "ACSM: cantidad y calidad del ejercicio (2011)",
+   "avance": "Prescripción integrada de ejercicio cardiorrespiratorio, de fuerza, flexibilidad y neuromotor para adultos.",
+   "ref": "Garber CE et al. Med Sci Sports Exerc 2011;43:1334-1359",
+   "link": "https://doi.org/10.1249/MSS.0b013e318213fefb",
+   "techs": [
+    "karvonen",
+    "borgcr10",
+    "csa7164"
+   ]
+  },
+  {
+   "id": "lloyd2014",
+   "year": 2014,
+   "tema": "Fuerza",
+   "tipo": "Consenso",
+   "ev": "B",
+   "short": "Fuerza en jóvenes",
+   "name": "Consenso internacional sobre entrenamiento de fuerza en jóvenes",
+   "avance": "La fuerza bien supervisada es segura y beneficiosa para niños y adolescentes.",
+   "ref": "Lloyd RS et al. Br J Sports Med 2014;48:498-505",
+   "link": "https://doi.org/10.1136/bjsports-2013-092952",
+   "techs": [
+    "jamar",
+    "myjump"
+   ]
+  },
+  {
+   "id": "suchomel2016",
+   "year": 2016,
+   "tema": "Fuerza",
+   "tipo": "Revisión",
+   "ev": "B",
+   "short": "Importancia de la fuerza",
+   "name": "La importancia de la fuerza muscular en el rendimiento deportivo",
+   "avance": "Más fuerza se asocia con mejor salto, sprint, cambios de dirección y menos lesiones.",
+   "ref": "Suchomel TJ et al. Sports Med 2016;46:1419-1449",
+   "link": "https://doi.org/10.1007/s40279-016-0486-0",
+   "techs": [
+    "amti",
+    "imtp",
+    "forcedecks"
+   ]
+  },
+  {
+   "id": "schoenfeld2016",
+   "year": 2016,
+   "tema": "Fuerza",
+   "tipo": "Metaanálisis",
+   "ev": "B",
+   "short": "Frecuencia e hipertrofia",
+   "name": "Frecuencia de entrenamiento e hipertrofia",
+   "avance": "Entrenar cada músculo al menos dos veces por semana favorece la hipertrofia.",
+   "ref": "Schoenfeld BJ et al. Sports Med 2016;46:1689-1697",
+   "link": "https://doi.org/10.1007/s40279-016-0543-8",
+   "techs": [
+    "kawakami93"
+   ]
+  },
+  {
+   "id": "schoenfeld2017",
+   "year": 2017,
+   "tema": "Fuerza",
+   "tipo": "Metaanálisis",
+   "ev": "B",
+   "short": "Dosis-respuesta del volumen",
+   "name": "Relación dosis-respuesta entre volumen e hipertrofia",
+   "avance": "Más series semanales por músculo se asocian con más hipertrofia.",
+   "ref": "Schoenfeld BJ et al. J Sports Sci 2017;35:1073-1082",
+   "link": "https://doi.org/10.1080/02640414.2016.1210197",
+   "techs": [
+    "kawakami93",
+    "dxa"
+   ]
+  },
+  {
+   "id": "williams2017",
+   "year": 2017,
+   "tema": "Fuerza",
+   "tipo": "Metaanálisis",
+   "ev": "B",
+   "short": "Periodización",
+   "name": "Entrenamiento periodizado frente a no periodizado",
+   "avance": "La periodización produce mayores ganancias de fuerza máxima.",
+   "ref": "Williams TD et al. Sports Med 2017;47:2083-2100",
+   "link": "https://doi.org/10.1007/s40279-017-0734-y",
+   "techs": [
+    "banister",
+    "tendo"
+   ]
+  },
+  {
+   "id": "fragala2019",
+   "year": 2019,
+   "tema": "Fuerza",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "NSCA adultos mayores",
+   "name": "NSCA: entrenamiento de fuerza en adultos mayores",
+   "avance": "La fuerza y la potencia combaten la sarcopenia, las caídas y la fragilidad.",
+   "ref": "Fragala MS et al. J Strength Cond Res 2019;33:2019-2052",
+   "link": "https://doi.org/10.1519/JSC.0000000000003230",
+   "techs": [
+    "jamar",
+    "tendo"
+   ]
+  },
+  {
+   "id": "patterson2019",
+   "year": 2019,
+   "tema": "Fuerza",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "Restricción del flujo",
+   "name": "Posicionamiento sobre entrenamiento con restricción del flujo sanguíneo",
+   "avance": "Cargas bajas con restricción del flujo logran ganancias de fuerza e hipertrofia, útil en rehabilitación.",
+   "ref": "Patterson SD et al. Front Physiol 2019;10:533",
+   "link": "https://doi.org/10.3389/fphys.2019.00533",
+   "techs": [
+    "rivarocci",
+    "nirs"
+   ]
+  },
+  {
+   "id": "sanchezmedina2011",
+   "year": 2011,
+   "tema": "Velocidad (VBT)",
+   "tipo": "Ensayo",
+   "ev": "A",
+   "short": "Pérdida de velocidad",
+   "name": "La pérdida de velocidad indica la fatiga neuromuscular",
+   "avance": "La pérdida de velocidad en la serie se correlaciona con lactato, amonio y salto: permite dosificar la fatiga en tiempo real.",
+   "ref": "Sánchez-Medina L, González-Badillo JJ. Med Sci Sports Exerc 2011;43:1725-1734",
+   "link": "https://doi.org/10.1249/MSS.0b013e318213f880",
+   "techs": [
+    "tendo",
+    "gymaware",
+    "badillo2010"
+   ]
+  },
+  {
+   "id": "pareja2017",
+   "year": 2017,
+   "tema": "Velocidad (VBT)",
+   "tipo": "Ensayo",
+   "ev": "A",
+   "short": "Pérdida de 20 % frente a 40 %",
+   "name": "Efecto de la pérdida de velocidad en la serie sobre las adaptaciones",
+   "avance": "Perder 20 % de velocidad logra ganancias similares de fuerza con menos fatiga que perder 40 %.",
+   "ref": "Pareja-Blanco F et al. Scand J Med Sci Sports 2017;27:724-735",
+   "link": "",
+   "techs": [
+    "tendo",
+    "gymaware",
+    "myjump"
+   ]
+  },
+  {
+   "id": "weakley2021",
+   "year": 2021,
+   "tema": "Velocidad (VBT)",
+   "tipo": "Revisión",
+   "ev": "A",
+   "short": "VBT: de la teoría a la práctica",
+   "name": "Entrenamiento basado en la velocidad: de la teoría a la aplicación",
+   "avance": "Marco aplicado para prescribir intensidad y volumen con la velocidad, dar retroalimentación y elegir tecnología.",
+   "ref": "Weakley J et al. Strength Cond J 2021;43:31-49",
+   "link": "https://doi.org/10.1519/SSC.0000000000000560",
+   "techs": [
+    "tendo",
+    "gymaware",
+    "vbtapp",
+    "slowmophone"
+   ]
+  },
+  {
+   "id": "markovic2007",
+   "year": 2007,
+   "tema": "Potencia y salto",
+   "tipo": "Metaanálisis",
+   "ev": "B",
+   "short": "Pliometría y salto",
+   "name": "La pliometría mejora el salto vertical",
+   "avance": "El entrenamiento pliométrico mejora la altura de salto, sobre todo en el salto con contramovimiento.",
+   "ref": "Markovic G. Br J Sports Med 2007;41:349-355",
+   "link": "https://doi.org/10.1136/bjsm.2007.035113",
+   "techs": [
+    "bosco",
+    "optojump",
+    "myjump"
+   ]
+  },
+  {
+   "id": "seitz2014",
+   "year": 2014,
+   "tema": "Potencia y salto",
+   "tipo": "Metaanálisis",
+   "ev": "B",
+   "short": "Fuerza que se transfiere al sprint",
+   "name": "La mejora de la fuerza se transfiere al sprint",
+   "avance": "Ganar fuerza en la sentadilla se asocia con mejor rendimiento en sprint.",
+   "ref": "Seitz LB et al. Sports Med 2014;44:1693-1702",
+   "link": "https://doi.org/10.1007/s40279-014-0227-1",
+   "techs": [
+    "amti",
+    "radargun"
+   ]
+  },
+  {
+   "id": "morin2016",
+   "year": 2016,
+   "tema": "Potencia y salto",
+   "tipo": "Revisión",
+   "ev": "A",
+   "short": "Perfil fuerza-velocidad",
+   "name": "Interpretar perfiles fuerza-velocidad-potencia",
+   "avance": "Guía práctica para individualizar el entrenamiento según el desequilibrio fuerza-velocidad en salto y sprint.",
+   "ref": "Morin JB, Samozino P. Int J Sports Physiol Perform 2016;11:267-272",
+   "link": "https://doi.org/10.1123/ijspp.2015-0638",
+   "techs": [
+    "samozino",
+    "myjump",
+    "radargun"
+   ]
+  },
+  {
+   "id": "jimenezreyes2017",
+   "year": 2017,
+   "tema": "Potencia y salto",
+   "tipo": "Ensayo",
+   "ev": "A",
+   "short": "Entrenamiento individualizado F-v",
+   "name": "Entrenamiento individualizado según el perfil fuerza-velocidad",
+   "avance": "Corregir el desequilibrio fuerza-velocidad mejora el salto más que un programa tradicional.",
+   "ref": "Jiménez-Reyes P et al. Front Physiol 2017;7:677",
+   "link": "https://doi.org/10.3389/fphys.2016.00677",
+   "techs": [
+    "samozino",
+    "myjump",
+    "forcedecks"
+   ]
+  },
+  {
+   "id": "samozino2016",
+   "year": 2016,
+   "tema": "Sprint",
+   "tipo": "Ensayo",
+   "ev": "B",
+   "short": "Perfil F-v del sprint",
+   "name": "Método simple para el perfil fuerza-velocidad del sprint",
+   "avance": "Fuerza horizontal, velocidad máxima y potencia desde los tiempos de un solo sprint.",
+   "ref": "Samozino P et al. Scand J Med Sci Sports 2016;26:648-658",
+   "link": "https://doi.org/10.1111/sms.12490",
+   "techs": [
+    "radargun",
+    "slowmophone"
+   ]
+  },
+  {
+   "id": "haugen2019",
+   "year": 2019,
+   "tema": "Sprint",
+   "tipo": "Revisión",
+   "ev": "A",
+   "short": "Sprint de élite",
+   "name": "Entrenamiento y desarrollo del sprint de élite",
+   "avance": "Integra ciencia y práctica: progresión, especificidad e individualización; el sprint de élite mejora también por pistas y calzado.",
+   "ref": "Haugen T et al. Sports Med Open 2019;5:44",
+   "link": "https://doi.org/10.1186/s40798-019-0221-0",
+   "techs": [
+    "falsestart",
+    "optojump",
+    "mondotrack"
+   ]
+  },
+  {
+   "id": "bosquet2007",
+   "year": 2007,
+   "tema": "Resistencia",
+   "tipo": "Metaanálisis",
+   "ev": "B",
+   "short": "Puesta a punto",
+   "name": "Efectos de la puesta a punto (tapering)",
+   "avance": "Reducir el volumen entre 41 % y 60 % durante unas dos semanas, manteniendo la intensidad, mejora el rendimiento.",
+   "ref": "Bosquet L et al. Med Sci Sports Exerc 2007;39:1358-1365",
+   "link": "https://doi.org/10.1249/mss.0b013e31806010e0",
+   "techs": [
+    "banister"
+   ]
+  },
+  {
+   "id": "seiler2010",
+   "year": 2010,
+   "tema": "Resistencia",
+   "tipo": "Revisión",
+   "ev": "B",
+   "short": "Distribución de la intensidad",
+   "name": "Distribución de la intensidad y la duración en la resistencia",
+   "avance": "Los atletas de resistencia de élite hacen cerca del 80 % del entrenamiento a baja intensidad.",
+   "ref": "Seiler S. Int J Sports Physiol Perform 2010;5:276-291",
+   "link": "https://doi.org/10.1123/ijspp.5.3.276",
+   "techs": [
+    "polar",
+    "lactatepro",
+    "forerunner"
+   ]
+  },
+  {
+   "id": "buchheit2013",
+   "year": 2013,
+   "tema": "Resistencia",
+   "tipo": "Revisión",
+   "ev": "B",
+   "short": "HIIT",
+   "name": "Entrenamiento interválico de alta intensidad",
+   "avance": "Cómo programar el HIIT según las respuestas cardiopulmonares, metabólicas y neuromusculares.",
+   "ref": "Buchheit M, Laursen PB. Sports Med 2013;43:313-338",
+   "link": "https://doi.org/10.1007/s40279-013-0029-x",
+   "techs": [
+    "polar",
+    "k4",
+    "gps"
+   ]
+  },
+  {
+   "id": "racinais2015",
+   "year": 2015,
+   "tema": "Resistencia",
+   "tipo": "Consenso",
+   "ev": "B",
+   "short": "Aclimatación al calor",
+   "name": "Consenso sobre ejercicio y competencia en el calor",
+   "avance": "La aclimatación al calor de 1 a 2 semanas mejora el rendimiento y reduce el riesgo.",
+   "ref": "Racinais S et al. Br J Sports Med 2015;49:1164-1173",
+   "link": "https://doi.org/10.1136/bjsports-2015-094915",
+   "techs": [
+    "coretemp",
+    "gx2021"
+   ]
+  },
+  {
+   "id": "soligard2008",
+   "year": 2008,
+   "tema": "Prevención y retorno",
+   "tipo": "Ensayo",
+   "ev": "B",
+   "short": "FIFA 11+",
+   "name": "Programa de calentamiento FIFA 11+",
+   "avance": "Un calentamiento estructurado reduce las lesiones en futbolistas jóvenes.",
+   "ref": "Soligard T et al. BMJ 2008;337:a2469",
+   "link": "https://doi.org/10.1136/bmj.a2469",
+   "techs": [
+    "fuller2006"
+   ]
+  },
+  {
+   "id": "ardern2016",
+   "year": 2016,
+   "tema": "Prevención y retorno",
+   "tipo": "Consenso",
+   "ev": "B",
+   "short": "Retorno al deporte",
+   "name": "Consenso de Berna sobre el retorno al deporte",
+   "avance": "El retorno es un proceso continuo con criterios objetivos de fuerza, salto y función.",
+   "ref": "Ardern CL et al. Br J Sports Med 2016;50:853-864",
+   "link": "https://doi.org/10.1136/bjsports-2016-096278",
+   "techs": [
+    "biodex",
+    "myjump",
+    "forcedecks"
+   ]
+  },
+  {
+   "id": "webster2018",
+   "year": 2018,
+   "tema": "Prevención y retorno",
+   "tipo": "Metaanálisis",
+   "ev": "B",
+   "short": "Prevención del LCA",
+   "name": "Programas de prevención de lesiones del LCA",
+   "avance": "Los programas neuromusculares reducen las lesiones del ligamento cruzado anterior.",
+   "ref": "Webster KE, Hewett TE. J Orthop Res 2018;36:2696-2708",
+   "link": "https://doi.org/10.1002/jor.24043",
+   "techs": [
+    "vicon",
+    "amti"
+   ]
+  },
+  {
+   "id": "vandyk2019",
+   "year": 2019,
+   "tema": "Prevención y retorno",
+   "tipo": "Metaanálisis",
+   "ev": "A",
+   "short": "Nórdico de isquiotibiales",
+   "name": "El ejercicio nórdico reduce las lesiones de isquiotibiales",
+   "avance": "Incluir el nórdico en los programas de prevención reduce hasta 51 % las lesiones de isquiotibiales.",
+   "ref": "van Dyk N et al. Br J Sports Med 2019;53:1362-1370",
+   "link": "https://doi.org/10.1136/bjsports-2018-100045",
+   "techs": [
+    "nordbord"
+   ]
+  },
+  {
+   "id": "patricios2023",
+   "year": 2023,
+   "tema": "Prevención y retorno",
+   "tipo": "Consenso",
+   "ev": "B",
+   "short": "Conmoción en el deporte",
+   "name": "Consenso de Ámsterdam sobre conmoción en el deporte",
+   "avance": "Evaluación, reposo relativo y retorno gradual tras una conmoción.",
+   "ref": "Patricios JS et al. Br J Sports Med 2023;57:695-711",
+   "link": "https://doi.org/10.1136/bjsports-2023-106898",
+   "techs": [
+    "bluetrident"
+   ]
+  },
+  {
+   "id": "sawka2007",
+   "year": 2007,
+   "tema": "Nutrición y salud",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "ACSM hidratación",
+   "name": "ACSM: ejercicio y reposición de líquidos",
+   "avance": "Hidratación individualizada según la tasa de sudoración.",
+   "ref": "Sawka MN et al. Med Sci Sports Exerc 2007;39:377-390",
+   "link": "https://doi.org/10.1249/mss.0b013e31802ca597",
+   "techs": [
+    "gx2021"
+   ]
+  },
+  {
+   "id": "thomas2016",
+   "year": 2016,
+   "tema": "Nutrición y salud",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "ACSM nutrición",
+   "name": "ACSM, AND y DC: nutrición y rendimiento deportivo",
+   "avance": "Energía, carbohidratos y proteínas ajustados a la carga de entrenamiento.",
+   "ref": "Thomas DT et al. Med Sci Sports Exerc 2016;48:543-568",
+   "link": "https://doi.org/10.1249/MSS.0000000000000852",
+   "techs": [
+    "cgm",
+    "dxa"
+   ]
+  },
+  {
+   "id": "maughan2018",
+   "year": 2018,
+   "tema": "Nutrición y salud",
+   "tipo": "Consenso",
+   "ev": "B",
+   "short": "Suplementos (COI)",
+   "name": "Consenso del COI sobre suplementos en deportistas de élite",
+   "avance": "Pocos suplementos tienen buena evidencia (cafeína, creatina, nitratos, beta-alanina, bicarbonato).",
+   "ref": "Maughan RJ et al. Br J Sports Med 2018;52:439-455",
+   "link": "https://doi.org/10.1136/bjsports-2018-099027",
+   "techs": [
+    "lactatepro"
+   ]
+  },
+  {
+   "id": "guest2021",
+   "year": 2021,
+   "tema": "Nutrición y salud",
+   "tipo": "Posicionamiento",
+   "ev": "B",
+   "short": "Cafeína (ISSN)",
+   "name": "ISSN: cafeína y rendimiento deportivo",
+   "avance": "De 3 a 6 mg/kg de cafeína mejoran el rendimiento en muchas pruebas.",
+   "ref": "Guest NS et al. J Int Soc Sports Nutr 2021;18:1",
+   "link": "https://doi.org/10.1186/s12970-020-00383-4",
+   "techs": [
+    "lactatepro"
+   ]
+  },
+  {
+   "id": "mountjoy2023",
+   "year": 2023,
+   "tema": "Nutrición y salud",
+   "tipo": "Consenso",
+   "ev": "B",
+   "short": "REDs (COI)",
+   "name": "Consenso del COI sobre deficiencia energética relativa (REDs)",
+   "avance": "La baja disponibilidad de energía afecta la salud y el rendimiento; propone herramientas de cribado.",
+   "ref": "Mountjoy M et al. Br J Sports Med 2023;57:1073-1097",
+   "link": "https://doi.org/10.1136/bjsports-2023-106994",
+   "techs": [
+    "dxa",
+    "cgm"
+   ]
+  },
+  {
+   "id": "bourdon2017",
+   "year": 2017,
+   "tema": "Monitoreo y recuperación",
+   "tipo": "Consenso",
+   "ev": "B",
+   "short": "Monitoreo de la carga",
+   "name": "Consenso sobre el monitoreo de la carga de entrenamiento",
+   "avance": "Combinar carga externa e interna para ajustar el entrenamiento de cada deportista.",
+   "ref": "Bourdon PC et al. Int J Sports Physiol Perform 2017;12(Suppl 2):S2161-S2170",
+   "link": "https://doi.org/10.1123/IJSPP.2017-0208",
+   "techs": [
+    "catapult",
+    "foster",
+    "polar"
+   ]
+  },
+  {
+   "id": "dupuy2018",
+   "year": 2018,
+   "tema": "Monitoreo y recuperación",
+   "tipo": "Metaanálisis",
+   "ev": "B",
+   "short": "Técnicas de recuperación",
+   "name": "Técnicas de recuperación tras el ejercicio",
+   "avance": "El masaje, la compresión y la inmersión en frío reducen el dolor muscular y la fatiga percibida.",
+   "ref": "Dupuy O et al. Front Physiol 2018;9:403",
+   "link": "https://doi.org/10.3389/fphys.2018.00403",
+   "techs": [
+    "compression"
+   ]
+  },
+  {
+   "id": "walsh2021",
+   "year": 2021,
+   "tema": "Monitoreo y recuperación",
+   "tipo": "Consenso",
+   "ev": "B",
+   "short": "Sueño y deportista",
+   "name": "Consenso de expertos sobre sueño y deportista",
+   "avance": "El sueño suficiente es parte del entrenamiento; recomienda cribado y educación.",
+   "ref": "Walsh NP et al. Br J Sports Med 2021;55:356-368",
+   "link": "https://doi.org/10.1136/bjsports-2020-102025",
+   "techs": [
+    "oura",
+    "whoopstrap"
+   ]
+  },
+  {
+   "id": "claudino2019",
+   "year": 2019,
+   "tema": "IA aplicada",
+   "tipo": "Revisión sistemática",
+   "ev": "B",
+   "short": "IA en lesión y rendimiento",
+   "name": "Inteligencia artificial en lesiones y rendimiento deportivo",
+   "avance": "Revisa cómo las redes neuronales y otros modelos se usan para predecir lesiones y rendimiento; la evidencia aún es inicial.",
+   "ref": "Claudino JG et al. Sports Med Open 2019;5:28",
+   "link": "https://doi.org/10.1186/s40798-019-0202-3",
+   "techs": [
+    "rossi",
+    "xgboost",
+    "catapult"
+   ]
+  }
  ]
 }

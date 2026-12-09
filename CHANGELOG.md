@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 6.2.0 · 2026-12-09
+
+- Serpiente de la evidencia: una serpiente marina rodea el océano y lleva en sus escamas 39 documentos de evidencia aplicada al deporte (1978-2023): posicionamientos del ACSM (cantidad y calidad del ejercicio 1978, 1998 y 2011; progresión de la fuerza 2009; adultos mayores, hidratación, nutrición), la NSCA y el COI, y revisiones de fuerza, entrenamiento por velocidad (VBT y pérdida de velocidad), perfil fuerza-velocidad, sprint, resistencia, prevención y retorno, nutrición y monitoreo.
+- Cada escama se une con hilos a las tecnologías que aplican o miden ese avance (encoders, plataformas, cronometría, GPS, pulsómetros, etc.); el hilo se ilumina al seleccionarla.
+- Ficha de evidencia con «Avance para el deporte», tecnologías y referencia con DOI; panel de la serpiente agrupado por tema.
+- La ficha de cada tecnología agrega la sección «Evidencia de impacto en el deporte».
+- Tour del delfín: nueva parada «La serpiente de la evidencia» (18 paradas).
+- Excel: nueva hoja «Evidencia en el deporte».
+- Evidencia de la serpiente: 8 documentos con nivel A (verificados en esta búsqueda) y 31 con nivel B.
+
 ## 6.1.0 · 2026-12-08
 
 - Tour del delfín: un delfín guía recorre 17 paradas y explica el sistema; se abre solo en la primera visita.
