@@ -64,3 +64,19 @@ Límites: SwiftShader dibuja con la CPU, así que el tiempo por cuadro medido (m
 ## Recomendación
 
 Para la ponencia, hacer primero 1, 2, 3 y 5: aseguran que la página cargue, que se vea bien en el teléfono de los asistentes y que la exposición siga un guion. Para el valor científico y local, seguir con 7 y 6, que convierten a Villarreal en el puente entre la historia y el trabajo del LCM.
+
+## Estado tras la versión 6.4.0
+
+| Opción | Estado |
+|---|---|
+| 1. Funcionar sin internet | Hecho |
+| 2. Enlaces directos y QR | Hecho |
+| 3. Panel plegable en celular | Hecho |
+| 4. Indicador de rendimiento y calidad adaptativa | Hecho (falta medir en equipos reales) |
+| 5. Escenas de la ponencia | Hecho (cinco escenas; la quinta es la frontera, porque aún no hay hitos verificados del LCM) |
+| 6. Ruta peruana y latinoamericana | Pendiente: requiere búsqueda documentada |
+| 7. Calculadora de Villarreal | Hecho |
+| 8. Enlaces de fuente por lotes | Pendiente |
+| 9. Tipado de la serpiente | Pendiente: requiere revisión del autor |
+| 10. Versión en inglés | Pendiente |
+| 11. Estudio educativo | Pendiente |

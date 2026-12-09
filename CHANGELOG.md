@@ -1,5 +1,16 @@
 # Historial de versiones
 
+## 6.4.0 · 2026-12-09
+
+Opciones aplicadas de la auditoría propia (`docs/auditoria-propia-v6.3.md`).
+
+- Funciona sin internet: Three.js r128, las fuentes Sora e IBM Plex Sans y el generador de QR van en `vendor/` (con CDN de respaldo para Three.js). Basta copiar la carpeta a una memoria USB y abrir `index.html`.
+- Enlaces directos a una vista: `#nodo=villarreal`, `#ev=vandyk2019`, `#serpiente`, `#mocap`, `#cima`, `#catalogo`, `#calc` y `#escena=1` a `#escena=5`. Las fichas, la serpiente, el calamar, la calculadora y las escenas tienen el botón «Enlace y QR».
+- Modo ponencia con cinco escenas (profundidad y tiempo, Villarreal, ruta del mocap, serpiente, frontera) que avanzan con las flechas o con Re Pág / Av Pág de un control remoto.
+- Calculadora de Villarreal: a partir de la masa y la altura del salto (o el tiempo de vuelo) calcula la velocidad de despegue, el esfuerzo suplementario K, la fuerza media, la duración y la potencia del impulso con el modelo de 1919.
+- Celulares: el panel inferior se pliega tras un botón «Menú» (de 337 a 109 px de alto) y los controles miden 40 px o más.
+- Calidad adaptativa: si el equipo dibuja menos de 22 cuadros por segundo, baja la resolución y muestra menos etiquetas; `?fps` muestra el contador y `?calidad=baja` fuerza el modo liviano.
+
 ## 6.3.0 · 2026-12-09
 
 Mejoras a partir de la auditoría independiente de la versión 6.2 (ver `docs/auditoria-v6.2-respuesta.md`).
