@@ -1,5 +1,22 @@
 # Historial de versiones
 
+## 6.3.0 · 2026-12-09
+
+Mejoras a partir de la auditoría independiente de la versión 6.2 (ver `docs/auditoria-v6.2-respuesta.md`).
+
+- Catálogo textual de todo el océano (tecnologías por área, pulpos, evidencia y ruta del mocap), con filtro, fichas y conexiones, accesible con teclado y lector de pantalla.
+- Sin WebGL, la página ya no queda vacía: abre el catálogo y explica el motivo.
+- Niveles A/B/C renombrados como verificación de la fuente («Fuente verificada (A)»…), con nota de que no indican certeza científica.
+- Serpiente: «Evidencia relacionada» en lugar de «impacto»; cada vínculo indica si la tecnología es posterior al documento y una advertencia aclara que la relación no prueba la validez del dispositivo.
+- Referencias corregidas: enlace de la patente US 3,020,639; DOI de Pareja-Blanco 2017 y de Gollnick y Karpovich 1964; autoría corporativa del ACSM en 1998 y 2009; Trionda fechado en su presentación (2 de octubre de 2025); fecha simbólica de la sandalia aclarada.
+- Pulpo autómata apagado por defecto; sus fichas y las del pulpo con consigna se presentan como hipótesis de diseño con advertencia.
+- Registro: identificador único interno, aviso si el navegador no pudo guardar y descarga .md sin depender de Claude.
+- Búsqueda con lista de resultados (también por descripción y fuente) y mensaje cuando no hay coincidencias; «Vista general» restablece también el año, los filtros y el modo IA.
+- Teclado: Escape cierra paneles, + y − acercan, ▲ ▼ funcionan con Enter, los atajos no interfieren con campos de texto, el control del año anuncia el año y el foco vuelve al cerrar una ficha.
+- Botón «Pausar animación» (activado por defecto si el sistema pide reducir el movimiento) y «Modo ponencia» con textos y botones grandes.
+- Tour del delfín esencial de 8 paradas, con opción de pasar a la versión completa; no se abre solo en modo ponencia.
+- En celulares, las leyendas muestran su barra de desplazamiento.
+
 ## 6.2.0 · 2026-12-09
 
 - Serpiente de la evidencia: una serpiente marina rodea el océano y lleva en sus escamas 39 documentos de evidencia aplicada al deporte (1978-2023): posicionamientos del ACSM (cantidad y calidad del ejercicio 1978, 1998 y 2011; progresión de la fuerza 2009; adultos mayores, hidratación, nutrición), la NSCA y el COI, y revisiones de fuerza, entrenamiento por velocidad (VBT y pérdida de velocidad), perfil fuerza-velocidad, sprint, resistencia, prevención y retorno, nutrición y monitoreo.

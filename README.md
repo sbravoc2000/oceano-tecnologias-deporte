@@ -24,15 +24,15 @@ Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el a
 | Delfín guía | Tour para visitantes: lleva paso a paso por el océano y explica cada elemento |
 | Perla o cristal | Nodo superior: invención registrada (perla = consigna; cristal violeta = autómata), en niveles por encima de la cima |
 | Forma del nodo | ● paper · ◆ patente · ■ producto · ▲ hito histórico · ⬢ norma o política |
-| Aspecto del nodo | Sólido = evidencia A · translúcido = evidencia B · alambre = evidencia C |
+| Aspecto del nodo | Sólido = fuente verificada (A) · translúcido = referenciable (B) · alambre = aproximada (C) |
 
-**Tour del delfín:** al abrir el océano por primera vez, un delfín guía recorre 18 paradas: la profundidad como tiempo, los orígenes, Leonardo da Vinci, Borelli, Federico Villarreal, las medusas, cómo leer un nodo, el calamar del mocap, la serpiente de la evidencia, los pulpos, el núcleo, las estaciones de la IA y el registro. Se puede repetir con el botón **Tour del delfín**.
+**Tour del delfín:** al abrir el océano por primera vez, un delfín guía recorre una versión esencial de 8 paradas (o la completa de 18): la profundidad como tiempo, los orígenes, Leonardo da Vinci, Borelli, Federico Villarreal, las medusas, cómo leer un nodo, el calamar del mocap, la serpiente de la evidencia, los pulpos, el núcleo, las estaciones de la IA y el registro. Se puede repetir con el botón **Tour del delfín**.
 
-Controles: arrastrar para girar; ▲ ▼ o las flechas del teclado para subir y bajar; rueda o pellizco para acercar; ▶ para recorrer la historia; **Cima** para ver los pulpos de arriba; **Autómata** para encender o apagar el pulpo autómata; **Registro** para ver y exportar las invenciones; **Lo más nuevo** para ir a la frontera; **Impacto IA** para ver la penetración de la IA por área. Tocar una escama de la serpiente abre su ficha (avance para el deporte, tecnologías y referencia); tocar su cabeza muestra toda la evidencia por tema. La ficha de cada tecnología incluye ahora la sección **Evidencia de impacto en el deporte**. Las etiquetas que chocarían entre sí o con los paneles se ocultan automáticamente.
+Controles: arrastrar para girar; ▲ ▼ o las flechas del teclado para subir y bajar; rueda o pellizco para acercar; ▶ para recorrer la historia; **Cima** para ver los pulpos de arriba; **Autómata** para encender o apagar el pulpo autómata (viene apagado; sus fichas son hipótesis de diseño, no invenciones evaluadas); **Registro** para ver y exportar las invenciones; **Lo más nuevo** para ir a la frontera; **Impacto IA** para ver la penetración de la IA por área. Tocar una escama de la serpiente abre su ficha (avance para el deporte, tecnologías y referencia); tocar su cabeza muestra toda la evidencia por tema. La ficha de cada tecnología incluye la sección **Evidencia relacionada en el deporte**: indica si la tecnología es posterior al documento y advierte que la relación es temática, no una prueba de validez del dispositivo. **Catálogo** abre una versión textual de todo el océano (tecnologías por área, pulpos, evidencia y ruta del mocap) que funciona con teclado y lector de pantalla y también sin 3D: si el navegador no puede iniciar WebGL, la página abre directamente el catálogo. **Pausar animación** detiene todo el movimiento (se activa sola si el sistema pide reducir el movimiento). **Modo ponencia** agranda los textos y botones y oculta las leyendas para proyectar. Escape cierra los paneles; + y − acercan o alejan. Las etiquetas que chocarían entre sí o con los paneles se ocultan automáticamente.
 
 ## Base de datos
 
-Versión 6.2: **494 tecnologías, 22 pulpos de innovación y 650 conexiones** en 10 áreas: siete del deporte (equipamiento y calzado; imagen y cinemática; cinética y fuerza, con presión plantar y baropodometría; fisiología, con un linaje nuevo de músculo y electromiografía; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica, con un linaje de normas, ética y ciencia abierta) y tres del núcleo técnico (señales y matemática, con estadística y medición; electrónica y cómputo; inteligencia artificial, con normas y regulación). La versión 6 casi triplica la base de la versión 5 (163 tecnologías): las normas pasan de 9 a 48 y las patentes de 6 a 12.
+Versión 6.3: **494 tecnologías, 22 pulpos de innovación y 650 conexiones** en 10 áreas: siete del deporte (equipamiento y calzado; imagen y cinemática; cinética y fuerza, con presión plantar y baropodometría; fisiología, con un linaje nuevo de músculo y electromiografía; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica, con un linaje de normas, ética y ciencia abierta) y tres del núcleo técnico (señales y matemática, con estadística y medición; electrónica y cómputo; inteligencia artificial, con normas y regulación). La versión 6 casi triplica la base de la versión 5 (163 tecnologías): las normas pasan de 9 a 48 y las patentes de 6 a 12.
 
 Las primaveras e inviernos de la IA van de 1956-1973, 1974-1980, 1980-1987 y 1987-1993 a 1993-2011 y 2012-hoy (fechas aproximadas). Los pulpos de innovación aparecen desde 1882 (estación fisiológica de Marey) hasta 2020, con la esgrima eléctrica de 1936, la telemetría del ECG, el isocinético, el laboratorio 3D, la VFC, Kinovea, Next Gen Stats, Statcast y la línea de gol del Mundial 2014.
 
@@ -41,6 +41,8 @@ Las primaveras e inviernos de la IA van de 1956-1973, 1974-1980, 1980-1987 y 198
 | A · verificada | Fuente primaria o institucional consultada (DOI, nota oficial de empresa, federación u organismo) | 83 |
 | B · referenciable | Hito establecido con referencia citada, no re-verificado en línea | 335 |
 | C · aproximada | Fecha o atribución estimada; requiere verificación | 76 |
+
+Estos niveles miden cuán verificada está la **fuente** de cada nodo, no la certeza científica ni la validez del instrumento. La serpiente de la evidencia une documentos y tecnologías por tema; esa unión no demuestra que el dispositivo sea válido ni que se haya usado en el estudio. El atlas es una base curada (no exhaustiva) y no sirve para elegir un instrumento ni para decisiones clínicas.
 
 Tipos de conexión: evolución (mismo linaje), convergencia (pulpo), impulso de la IA, transferencia entre áreas y regulación.
 
@@ -100,7 +102,7 @@ Las referencias de cada tecnología están en `src/data.py` y en el Excel.
 
 ## Cómo citar
 
-Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 6.2.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
+Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 6.3.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
 
 Ver también `CITATION.cff`.
 

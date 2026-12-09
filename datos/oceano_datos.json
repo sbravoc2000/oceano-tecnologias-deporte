@@ -159,7 +159,7 @@
    "ev": "C",
    "ai": 0,
    "name": "Sandalia griega (época de Maratón)",
-   "desc": "Calzado de cuero atado al pie; punto de partida simbólico del calzado deportivo.",
+   "desc": "Calzado de cuero atado al pie. La fecha es simbólica (Maratón, 490 a. C.): no es la fecha de invención de la sandalia, sino un punto de partida ilustrativo del calzado deportivo.",
    "ref": "Batalla de Maratón, 490 a. C. (fecha simbólica)",
    "link": ""
   },
@@ -405,7 +405,7 @@
   },
   {
    "id": "trionda",
-   "year": 2026,
+   "year": 2025,
    "approx": 0,
    "area": "eq",
    "strand": 1,
@@ -414,7 +414,7 @@
    "ev": "A",
    "ai": 0,
    "name": "Balón conectado Trionda (Mundial 2026)",
-   "desc": "Sensor de movimiento de 500 Hz en un panel lateral que envía cada toque al VAR en tiempo real.",
+   "desc": "Sensor de movimiento de 500 Hz en un panel lateral que envía cada toque al VAR en tiempo real. Presentado por la FIFA el 2 de octubre de 2025 para el Mundial 2026.",
    "ref": "FIFA, lanzamiento del balón oficial (octubre de 2025)",
    "link": "https://inside.fifa.com/organisation/media-releases/fifa-celebrates-launch-official-match-ball-world-cup-26-trionda"
   },
@@ -7466,7 +7466,7 @@
    "name": "Electrogoniómetro de potenciómetro (Karpovich)",
    "desc": "Dos brazos fijados a los segmentos y un potenciómetro en la articulación registran el ángulo de forma continua.",
    "ref": "Karpovich PV et al., patente US 3,020,639 (1962)",
-   "link": "https://uspto.report/patent/grant/4306571"
+   "link": "https://patents.google.com/patent/US3020639A/en"
   },
   {
    "id": "gollnick1964",
@@ -7481,7 +7481,7 @@
    "name": "Electrogoniometría de la locomoción y gestos deportivos",
    "desc": "Primeros registros continuos de ángulos articulares al caminar, correr y en gestos atléticos.",
    "ref": "Gollnick PD, Karpovich PV, Res Q 1964;35:357-369",
-   "link": ""
+   "link": "https://doi.org/10.1080/10671188.1964.10613325"
   },
   {
    "id": "gypsy",
@@ -12566,7 +12566,7 @@
    "short": "ACSM 1998",
    "name": "ACSM: cantidad y calidad del ejercicio, actualización (1998)",
    "avance": "Incorpora el entrenamiento de fuerza y la flexibilidad a las recomendaciones generales.",
-   "ref": "Pollock ML et al. Med Sci Sports Exerc 1998;30:975-991",
+   "ref": "American College of Sports Medicine. Med Sci Sports Exerc 1998;30(6):975-991",
    "link": "https://doi.org/10.1097/00005768-199806000-00032",
    "techs": [
     "karvonen",
@@ -12599,7 +12599,7 @@
    "short": "ACSM 2009",
    "name": "ACSM: modelos de progresión en el entrenamiento de fuerza (2009)",
    "avance": "Recomendaciones de carga, volumen, frecuencia, descansos y periodización según el objetivo y el nivel; reemplaza al de 2002.",
-   "ref": "Ratamess NA et al. Med Sci Sports Exerc 2009;41:687-708",
+   "ref": "American College of Sports Medicine. Med Sci Sports Exerc 2009;41(3):687-708",
    "link": "https://doi.org/10.1249/MSS.0b013e3181915670",
    "techs": [
     "tendo",
@@ -12764,7 +12764,7 @@
    "name": "Efecto de la pérdida de velocidad en la serie sobre las adaptaciones",
    "avance": "Perder 20 % de velocidad logra ganancias similares de fuerza con menos fatiga que perder 40 %.",
    "ref": "Pareja-Blanco F et al. Scand J Med Sci Sports 2017;27:724-735",
-   "link": "",
+   "link": "https://doi.org/10.1111/sms.12678",
    "techs": [
     "tendo",
     "gymaware",
