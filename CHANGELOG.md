@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 6.5.0 · 2026-12-09
+
+- Ruta andina y peruana con un lobo marino (como el calamar del mocap): 14 nodos nuevos verificados en esta búsqueda (13 con fuente A) que van de Viault en Morococha (1889) y Vergara Lope en México (1890) a Villarreal (1919), la expedición de Barcroft, la expedición peruana a La Oroya (1927), «La enfermedad de los Andes» de Monge (1928), las mediciones de Hurtado (1928), la tesis de Cervelli sobre el esfuerzo en la altura (1931), el Instituto de Biología Andina, el Instituto de Investigaciones de la Altura (1961), el capítulo de Hurtado en el Handbook of Physiology (1964), México 1968, Frisancho y colaboradores (1973), Kiyamu y colaboradores (2015) y el Laboratorio de Ciencias del Movimiento de la UPC.
+- Nueva escena de ponencia (ahora seis), nueva parada del tour (esencial de 9 y completo de 19), pestaña «Ruta andina» en el catálogo y enlace directo `#andes`.
+
 ## 6.4.0 · 2026-12-09
 
 Opciones aplicadas de la auditoría propia (`docs/auditoria-propia-v6.3.md`).

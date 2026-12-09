@@ -74,7 +74,7 @@ Para la ponencia, hacer primero 1, 2, 3 y 5: aseguran que la página cargue, que
 | 3. Panel plegable en celular | Hecho |
 | 4. Indicador de rendimiento y calidad adaptativa | Hecho (falta medir en equipos reales) |
 | 5. Escenas de la ponencia | Hecho (cinco escenas; la quinta es la frontera, porque aún no hay hitos verificados del LCM) |
-| 6. Ruta peruana y latinoamericana | Pendiente: requiere búsqueda documentada |
+| 6. Ruta peruana y latinoamericana | Hecho en 6.5.0: ruta andina con lobo marino (falta el año de creación del LCM) |
 | 7. Calculadora de Villarreal | Hecho |
 | 8. Enlaces de fuente por lotes | Pendiente |
 | 9. Tipado de la serpiente | Pendiente: requiere revisión del autor |

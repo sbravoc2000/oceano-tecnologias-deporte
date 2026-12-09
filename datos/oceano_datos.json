@@ -7527,6 +7527,216 @@
    "desc": "Programa gratuito de análisis de video en 2D y 3D, con superposición de videos y gráficos del centro de gravedad.",
    "ref": "Video4coach, fecha aproximada",
    "link": "https://www.softpedia.com/get/Multimedia/Video/Other-VIDEO-Tools/SkillSpector.shtml"
+  },
+  {
+   "id": "viault1889",
+   "year": 1889,
+   "approx": 0,
+   "area": "fi",
+   "strand": 2,
+   "type": "h",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Viault en Morococha (4540 m)",
+   "desc": "El médico francés François Gilbert Viault subió a Morococha y permaneció mes y medio: registró el aumento de glóbulos rojos en la altura, primer hallazgo de laboratorio de la aclimatación, hecho en los Andes peruanos.",
+   "ref": "Pamo Reyna O. Daniel Vergara Lope y Thomas Holmes Ravenhill: dos figuras olvidadas de la fisiología de altura. Rev Med Hered 2005;16:208-217",
+   "link": "https://www.redalyc.org/pdf/3380/338029547008.pdf"
+  },
+  {
+   "id": "vergara1890",
+   "year": 1890,
+   "approx": 0,
+   "area": "fi",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Vergara Lope: fisiología de la altura en México",
+   "desc": "En 1890 el médico mexicano Daniel Vergara Lope refutó, con experimentos en el Instituto Médico Nacional, la teoría de la anoxihemia de Jourdanet: pionero latinoamericano de la fisiología del hombre en la altura.",
+   "ref": "Pamo Reyna O. Daniel Vergara Lope y Thomas Holmes Ravenhill: dos figuras olvidadas de la fisiología de altura. Rev Med Hered 2005;16:208-217",
+   "link": "https://www.redalyc.org/pdf/3380/338029547008.pdf"
+  },
+  {
+   "id": "barcroft1923",
+   "year": 1923,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Expedición de Barcroft a Cerro de Pasco",
+   "desc": "La expedición inglesa de Joseph Barcroft (1921-1922) estudió en Cerro de Pasco los efectos de la altura y concluyó que la vida a esa altitud disminuía las capacidades del hombre. Sus conclusiones sorprendieron en Lima y motivaron la respuesta peruana.",
+   "ref": "Barcroft J, et al. Observations upon the effect of high altitude on the physiological processes of the human body, carried out in the Peruvian Andes, chiefly at Cerro de Pasco. Phil Trans R Soc Lond B 1923;211:351",
+   "link": ""
+  },
+  {
+   "id": "oroya1927",
+   "year": 1927,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "h",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "Expedición peruana a La Oroya (Monge y Hurtado)",
+   "desc": "En abril de 1927 Carlos Monge, Alberto Hurtado y otros médicos y estudiantes de San Marcos midieron en La Oroya, Ticlio y Morococha los efectos de la altura: demostraron la gran capacidad física de los nativos adaptados y refutaron a Barcroft. Fue la primera expedición científica peruana a los Andes.",
+   "ref": "Guerra-García R. La investigación sobre biomedicina de altura. Acta Herediana 2019;62(1)",
+   "link": "https://revistas.upch.edu.pe/index.php/AH/article/download/3622/4018/10286"
+  },
+  {
+   "id": "monge1928",
+   "year": 1928,
+   "approx": 0,
+   "area": "fi",
+   "strand": 2,
+   "type": "p",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "La enfermedad de los Andes (Carlos Monge Medrano)",
+   "desc": "Monge describió en 1925 el primer caso de mal de montaña crónico (policitemia en un paciente de Cerro de Pasco) y en 1928 publicó con sus colaboradores «La enfermedad de los Andes». Nace la biología andina: el hombre de altura como organismo adaptado, no disminuido.",
+   "ref": "Monge Medrano C, et al. La enfermedad de los Andes. Lima; 1928. Véase Proaño A, Ruiz EF. Rev Peru Med Exp Salud Publica 2014;31(2):393-401",
+   "link": "https://www.redalyc.org/pdf/363/36331718034.pdf"
+  },
+  {
+   "id": "hurtado1928",
+   "year": 1928,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Tórax, capacidad vital y metabolismo en la altura (Hurtado)",
+   "desc": "Alberto Hurtado, recién llegado de Harvard, midió el volumen del tórax, la capacidad vital y el metabolismo basal de los nativos de altura: comienzo de décadas de fisiología andina bajo su dirección.",
+   "ref": "Hurtado A. Algunas observaciones sobre el volumen del tórax, la capacidad vital y el metabolismo básico en la altura. An Fac Med Lima 1928;11:266-295",
+   "link": ""
+  },
+  {
+   "id": "cervelli1931",
+   "year": 1931,
+   "approx": 0,
+   "area": "fi",
+   "strand": 0,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Respuesta cardiovascular al esfuerzo en la altura (Cervelli)",
+   "desc": "Tesis de Miguel Cervelli en la Facultad de Medicina de San Marcos sobre cómo responden el corazón y la circulación al ejercicio en las altiplanicies andinas: temprano estudio peruano de la fisiología del esfuerzo.",
+   "ref": "Cervelli M. La respuesta cardio-vascular al esfuerzo en las altiplanicies andinas [tesis de bachiller]. Lima: Facultad de Medicina; 1931",
+   "link": ""
+  },
+  {
+   "id": "iba1934",
+   "year": 1934,
+   "approx": 0,
+   "area": "fi",
+   "strand": 2,
+   "type": "h",
+   "peso": 2,
+   "ev": "B",
+   "ai": 0,
+   "name": "Instituto de Biología Andina (San Marcos)",
+   "desc": "Monge propuso en 1931 a la Universidad de San Marcos crear el Instituto Nacional de Biología Andina y lo dirigió desde 1934. Con su laboratorio de Morococha (4540 m) el Perú se volvió un centro internacional de investigación de la altura.",
+   "ref": "Cueto M. Andean biology in Peru: scientific styles on the periphery. Isis 1989",
+   "link": ""
+  },
+  {
+   "id": "iia1961",
+   "year": 1961,
+   "approx": 0,
+   "area": "fi",
+   "strand": 2,
+   "type": "h",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Instituto de Investigaciones de la Altura (UPCH)",
+   "desc": "Fundado por Alberto Hurtado y colaboradores junto con la Universidad Peruana Cayetano Heredia; empezó con ocho laboratorios de respiración, cardiología, hematología, endocrinología y otras áreas.",
+   "ref": "Gonzales Arimborgo C. El Instituto de Investigaciones de la Altura. Acta Herediana (UPCH)",
+   "link": "https://revistas.upch.edu.pe/index.php/AH/article/download/6668/6237/28875"
+  },
+  {
+   "id": "hurtado1964",
+   "year": 1964,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "El hombre residente en la altura (Hurtado, Handbook of Physiology)",
+   "desc": "Capítulo de Hurtado en el Handbook of Physiology de la American Physiological Society: la síntesis de referencia mundial sobre la adaptación del nativo andino.",
+   "ref": "Hurtado A. Animals in high altitudes: resident man. En: Dill DB, Adolph EF, Wilber CG, eds. Handbook of Physiology, sección 4. Washington: American Physiological Society; 1964",
+   "link": ""
+  },
+  {
+   "id": "mexico1968alt",
+   "year": 1968,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "h",
+   "peso": 3,
+   "ev": "A",
+   "ai": 0,
+   "name": "México 1968: la altitud como laboratorio",
+   "desc": "Los Juegos de México se disputaron a unos 2240 m. La sede motivó estudios previos, como el de la Asociación Olímpica Británica en la ciudad en 1965, y puso el entrenamiento en altura en el centro de las ciencias del deporte: hubo 26 récords olímpicos y mundiales de atletismo, pero solo uno en pruebas de pista de más de 800 m.",
+   "ref": "Comité Olímpico Internacional. A testing ground for sports science (olympics.com)",
+   "link": "https://olympics.com/ioc/news/a-testing-ground-for-sports-science"
+  },
+  {
+   "id": "frisancho1973",
+   "year": 1973,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Capacidad aeróbica y adaptación durante el desarrollo (Frisancho, Velásquez y otros)",
+   "desc": "Midieron la capacidad aeróbica de peruanos en la altura: quienes se aclimataron durante el crecimiento alcanzaron valores de nativos de altura; los aclimatados de adultos, no. Una pregunta clave para el talento deportivo andino.",
+   "ref": "Frisancho AR, Martinez C, Velasquez T, et al. Influence of developmental adaptation on aerobic capacity at high altitude. J Appl Physiol 1973;34(2):176-180",
+   "link": "https://doi.org/10.1152/jappl.1973.34.2.176"
+  },
+  {
+   "id": "kiyamu2015",
+   "year": 2015,
+   "approx": 0,
+   "area": "fi",
+   "strand": 1,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "VO2pico de quechuas peruanos y adaptación del desarrollo",
+   "desc": "Midieron el VO2pico de quechuas peruanos nacidos al nivel del mar o en la altura para poner a prueba la hipótesis de la adaptación del desarrollo: la fisiología andina con ergoespirometría moderna.",
+   "ref": "Kiyamu M, Rivera-Chira M, Brutsaert TD. Aerobic capacity of Peruvian Quechua: a test of the developmental adaptation hypothesis. Am J Phys Anthropol 2015;156(3)",
+   "link": "https://doi.org/10.1002/ajpa.22655"
+  },
+  {
+   "id": "lcmupc",
+   "year": 2026,
+   "approx": 0,
+   "area": "ci",
+   "strand": 0,
+   "type": "h",
+   "peso": 3,
+   "ev": "B",
+   "ai": 0,
+   "name": "Laboratorio de Ciencias del Movimiento (LCM, UPC)",
+   "desc": "Laboratorio de la UPC (campus Villa, Lima) con captura de movimiento Qualisys, plataformas de fuerza AMTI y sensores inerciales. Valora deportistas, forma a estudiantes de Terapia Física y Ciencias del Deporte, e investiga y desarrolla tecnología; su OpenLab abre el laboratorio a las preguntas de los estudiantes. Punto de llegada de la ruta: de la mecánica de Villarreal y la fisiología andina a la evaluación del movimiento hoy.",
+   "ref": "Información del coordinador del LCM, UPC (2026)",
+   "link": ""
   }
  ],
  "pulpos": [
@@ -8808,6 +9018,13 @@
    "ev": "C"
   },
   {
+   "src": "lowcostfp",
+   "dst": "lcmupc",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Plataformas de fuerza",
+   "ev": "B"
+  },
+  {
    "src": "sargent",
    "dst": "komibosco",
    "kind": "Evolución",
@@ -8970,6 +9187,13 @@
   },
   {
    "src": "hill",
+   "dst": "barcroft1923",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "barcroft1923",
    "dst": "harvardfatigue",
    "kind": "Evolución",
    "note": "Mismo linaje: Gases y metabolismo",
@@ -8977,6 +9201,20 @@
   },
   {
    "src": "harvardfatigue",
+   "dst": "oroya1927",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "oroya1927",
+   "dst": "hurtado1928",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "A"
+  },
+  {
+   "src": "hurtado1928",
    "dst": "wasserman64",
    "kind": "Evolución",
    "note": "Mismo linaje: Gases y metabolismo",
@@ -8984,6 +9222,27 @@
   },
   {
    "src": "wasserman64",
+   "dst": "hurtado1964",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "hurtado1964",
+   "dst": "mexico1968alt",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "A"
+  },
+  {
+   "src": "mexico1968alt",
+   "dst": "frisancho1973",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "A"
+  },
+  {
+   "src": "frisancho1973",
    "dst": "mader",
    "kind": "Evolución",
    "note": "Mismo linaje: Gases y metabolismo",
@@ -9047,6 +9306,13 @@
   },
   {
    "src": "cgm",
+   "dst": "kiyamu2015",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Gases y metabolismo",
+   "ev": "B"
+  },
+  {
+   "src": "kiyamu2015",
    "dst": "coretemp",
    "kind": "Evolución",
    "note": "Mismo linaje: Gases y metabolismo",
@@ -9082,6 +9348,13 @@
   },
   {
    "src": "einthoven",
+   "dst": "cervelli1931",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Corazón",
+   "ev": "B"
+  },
+  {
+   "src": "cervelli1931",
    "dst": "karvonen",
    "kind": "Evolución",
    "note": "Mismo linaje: Corazón",
@@ -9149,6 +9422,41 @@
    "kind": "Evolución",
    "note": "Mismo linaje: Corazón",
    "ev": "B"
+  },
+  {
+   "src": "viault1889",
+   "dst": "vergara1890",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "A"
+  },
+  {
+   "src": "vergara1890",
+   "dst": "monge1928",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "A"
+  },
+  {
+   "src": "monge1928",
+   "dst": "iba1934",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "B"
+  },
+  {
+   "src": "iba1934",
+   "dst": "iia1961",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "B"
+  },
+  {
+   "src": "iia1961",
+   "dst": "borg",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Oxigenación y percepción del esfuerzo",
+   "ev": "A"
   },
   {
    "src": "borg",
@@ -12460,6 +12768,111 @@
    "kind": "Transferencia",
    "note": "Análisis de video libre para entrenadores",
    "ev": "C"
+  },
+  {
+   "src": "viault1889",
+   "dst": "barcroft1923",
+   "kind": "Evolución",
+   "note": "Medir la sangre en la altura",
+   "ev": "A"
+  },
+  {
+   "src": "vergara1890",
+   "dst": "monge1928",
+   "kind": "Transferencia",
+   "note": "Fisiología latinoamericana de la altura",
+   "ev": "A"
+  },
+  {
+   "src": "barcroft1923",
+   "dst": "oroya1927",
+   "kind": "Transferencia",
+   "note": "La conclusión de Barcroft motiva la expedición peruana",
+   "ev": "A"
+  },
+  {
+   "src": "oroya1927",
+   "dst": "monge1928",
+   "kind": "Evolución",
+   "note": "De la expedición a la biología andina",
+   "ev": "A"
+  },
+  {
+   "src": "oroya1927",
+   "dst": "hurtado1928",
+   "kind": "Evolución",
+   "note": "Mediciones de la expedición",
+   "ev": "A"
+  },
+  {
+   "src": "hurtado1928",
+   "dst": "cervelli1931",
+   "kind": "Evolución",
+   "note": "De medir en reposo a medir en esfuerzo",
+   "ev": "A"
+  },
+  {
+   "src": "monge1928",
+   "dst": "iba1934",
+   "kind": "Evolución",
+   "note": "Una institución para la biología andina",
+   "ev": "B"
+  },
+  {
+   "src": "iba1934",
+   "dst": "iia1961",
+   "kind": "Evolución",
+   "note": "Investigación de la altura en dos universidades",
+   "ev": "B"
+  },
+  {
+   "src": "hurtado1928",
+   "dst": "hurtado1964",
+   "kind": "Evolución",
+   "note": "Tres décadas de fisiología andina",
+   "ev": "A"
+  },
+  {
+   "src": "hurtado1964",
+   "dst": "frisancho1973",
+   "kind": "Evolución",
+   "note": "Adaptación del nativo y capacidad aeróbica",
+   "ev": "A"
+  },
+  {
+   "src": "frisancho1973",
+   "dst": "kiyamu2015",
+   "kind": "Evolución",
+   "note": "La hipótesis de la adaptación del desarrollo",
+   "ev": "A"
+  },
+  {
+   "src": "mexico1968alt",
+   "dst": "tartan",
+   "kind": "Convergencia",
+   "note": "Misma sede: México 1968",
+   "ev": "B"
+  },
+  {
+   "src": "villarreal",
+   "dst": "lcmupc",
+   "kind": "Transferencia",
+   "note": "De la mecánica del cuerpo a la evaluación del movimiento",
+   "ev": "B"
+  },
+  {
+   "src": "qualisys",
+   "dst": "lcmupc",
+   "kind": "Convergencia",
+   "note": "Captura de movimiento del LCM",
+   "ev": "B"
+  },
+  {
+   "src": "amti",
+   "dst": "lcmupc",
+   "kind": "Convergencia",
+   "note": "Plataformas de fuerza del LCM",
+   "ev": "B"
   }
  ],
  "frontier": [
@@ -12540,6 +12953,23 @@
   "theia",
   "pose2sim",
   "opencap"
+ ],
+ "andes": [
+  "viault1889",
+  "vergara1890",
+  "villarreal",
+  "barcroft1923",
+  "oroya1927",
+  "monge1928",
+  "hurtado1928",
+  "cervelli1931",
+  "iba1934",
+  "iia1961",
+  "hurtado1964",
+  "mexico1968alt",
+  "frisancho1973",
+  "kiyamu2015",
+  "lcmupc"
  ],
  "evid": [
   {

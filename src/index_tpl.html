@@ -263,7 +263,7 @@ const CAT=(()=>{const el=$('#cat'),AR={},BY={},ADJ={};DATA.areas.forEach(a=>AR[a
   const evItem=e=>`<li><button data-cev="${esc(e.id)}"><span>${e.year} · ${esc(e.tema)} · ${esc(e.tipo)} · ${e.ev}</span>${esc(e.name)}</button></li>`;
   let tab='t',q='',open=false,back=null;
   const head=()=>`<button class="x" aria-label="Cerrar catálogo">×</button><div class="k">Catálogo textual · todo el océano sin 3D</div><h2>Catálogo</h2>
-   <div class="tabs" role="group" aria-label="Secciones">${[['t','Tecnologías'],['p','Pulpos'],['e','Evidencia'],['m','Ruta mocap']].map(([k,t])=>`<button data-tab="${k}" aria-pressed="${tab===k}">${t}</button>`).join('')}</div>
+   <div class="tabs" role="group" aria-label="Secciones">${[['t','Tecnologías'],['p','Pulpos'],['e','Evidencia'],['m','Ruta mocap'],['a','Ruta andina']].map(([k,t])=>`<button data-tab="${k}" aria-pressed="${tab===k}">${t}</button>`).join('')}</div>
    <label class="sr" for="cq">Filtrar</label><input class="cq" id="cq" type="search" placeholder="Filtrar por nombre, descripción o fuente" value="${esc(q)}" autocomplete="off">`;
   function list(){const Q=nrm(q.trim()),hit=x=>!Q||nrm(x.name+' '+(x.desc||'')+' '+(x.ref||'')+' '+(x.short||'')).includes(Q);let h='';
     if(tab==='t'){const L=NO.filter(hit);h=`<p class="note2" role="status">${L.length} tecnologías${Q?' coinciden':''} · ${VERIF_NOTE}</p>`;
@@ -271,7 +271,8 @@ const CAT=(()=>{const el=$('#cat'),AR={},BY={},ADJ={};DATA.areas.forEach(a=>AR[a
       else h+=DATA.areas.map(a=>{const M=L.filter(n=>n.area===a.id).sort((x,y)=>x.year-y.year);return `<details><summary>${esc(a.name)} (${M.length})</summary><ul>${M.map(item).join('')}</ul></details>`}).join('')}
     else if(tab==='p'){const L=PU.filter(hit).sort((a,b)=>a.year-b.year);h=`<p class="note2" role="status">${L.length} pulpos de innovación: tecnologías que integran varias áreas.</p><ul>${L.map(item).join('')}</ul>`}
     else if(tab==='e'){const L=EV.filter(e=>!Q||nrm(e.name+' '+e.short+' '+e.ref+' '+e.tema+' '+e.avance).includes(Q));h=`<p class="note2" role="status">${L.length} documentos de evidencia aplicada (serpiente). ${REL_NOTE}</p>`+[...new Set(L.map(e=>e.tema))].map(t=>`<h3>${esc(t)}</h3><ul>${L.filter(e=>e.tema===t).sort((a,b)=>a.year-b.year).map(evItem).join('')}</ul>`).join('')}
-    else{const L=(DATA.mocap||[]).map(id=>BY[id]).filter(Boolean).filter(hit);h=`<p class="note2" role="status">Ruta histórica de la captura de movimiento (calamar), ${L.length} paradas.</p><ul>${L.map(item).join('')}</ul>`}
+    else if(tab==='m'){const L=(DATA.mocap||[]).map(id=>BY[id]).filter(Boolean).filter(hit);h=`<p class="note2" role="status">Ruta histórica de la captura de movimiento (calamar), ${L.length} paradas.</p><ul>${L.map(item).join('')}</ul>`}
+    else{const L=(DATA.andes||[]).map(id=>BY[id]).filter(Boolean).filter(hit);h=`<p class="note2" role="status">Ruta andina y peruana (lobo marino), ${L.length} paradas: de Villarreal y la fisiología de la altura al LCM.</p><ul>${L.map(item).join('')}</ul>`}
     return h}
   function render(focusQ){el.innerHTML=head()+`<div id="clist">${list()}</div>`;el.hidden=false;const i=$('#cq');i.oninput=()=>{q=i.value;$('#clist').innerHTML=list()};if(focusQ)i.focus()}
   function showNode(id){const x=BY[id];if(!x)return;const con=(ADJ[id]||[]).map(([o,k,d,note])=>[KL[k][d],BY[o],note]).filter(c=>c[1]).sort((a,b)=>a[1].year-b[1].year),evs=EV.filter(e=>e.techs.includes(id));
@@ -467,6 +468,20 @@ const SQ=(()=>{const g=new THREE.Group(),C=new THREE.Color('#ff9ec4');
     const l=new THREE.Line(geo,new THREE.LineBasicMaterial({color:C,transparent:true,opacity:.85}));l.frustumCulled=false;g.add(l);return{l,k,n,len:k<8?4.5:9}});
   scene.add(g);
   return{g,arms,fin,route:mkLine(240,fade(C,240,.15,.85),.65),pos:V(0,0,0),u:0,stop:null,lb:null,shown:false}})();
+// lobo marino de la ruta andina y peruana
+const AND=(DATA.andes||[]).map(id=>byId[id]).filter(Boolean);
+const LM=(()=>{const g=new THREE.Group(),C=new THREE.Color('#e0a86a');
+  const mat=new THREE.MeshPhongMaterial({color:C,emissive:new THREE.Color('#3a2410'),shininess:70});
+  const body=new THREE.Mesh(new THREE.SphereGeometry(1,22,14),mat);body.scale.set(1.5,1.35,4.2);
+  const head=new THREE.Mesh(new THREE.SphereGeometry(1,18,12),mat);head.scale.set(1.05,1,1.25);head.position.set(0,.9,4.3);
+  const snout=new THREE.Mesh(new THREE.SphereGeometry(.55,12,10),mat);snout.position.set(0,.65,5.5);
+  const eg=new THREE.SphereGeometry(.26,10,8),em=new THREE.MeshBasicMaterial({color:0x140c06}),e1=new THREE.Mesh(eg,em),e2=new THREE.Mesh(eg,em);e1.position.set(.55,1.35,5);e2.position.set(-.55,1.35,5);
+  const fg=new THREE.SphereGeometry(1,12,8),mk=(x,y,z,sx,sz)=>{const m=new THREE.Mesh(fg,mat);m.scale.set(sx,.14,sz);const piv=new THREE.Group();piv.position.set(x,y,z);m.position.x=Math.sign(x)*sx*.8;piv.add(m);g.add(piv);return piv};
+  const fl=mk(1.2,-.5,1.4,1.7,.8),fr=mk(-1.2,-.5,1.4,1.7,.8),rl=mk(.6,-.2,-4.1,.7,1.6),rr=mk(-.6,-.2,-4.1,.7,1.6);
+  const wm=new THREE.LineBasicMaterial({color:0xfff3d6,transparent:true,opacity:.7}),wp=[];for(const sx of[1,-1])for(let k=0;k<3;k++)wp.push(V(sx*.35,.55-k*.12,5.7),V(sx*1.4,.75-k*.25,5.9));
+  g.add(body,head,snout,e1,e2,new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(wp),wm),glow(C,16,.45));
+  g.scale.setScalar(1.6);scene.add(g);
+  return{g,fl,fr,rl,rr,route:mkLine(240,fade(C,240,.15,.85),.6),pos:V(0,0,0),u:.35,stop:null,lb:null,shown:false}})();
 // delfín guía del tour
 const DOL=(()=>{const g=new THREE.Group(),C=new THREE.Color('#9cc9ea');
   const mat=new THREE.MeshPhongMaterial({color:C,emissive:new THREE.Color('#1d3d5a'),shininess:110});
@@ -519,7 +534,7 @@ AREAS.forEach(a=>a.lb=mkLb('lm'+(a.core?' core':''),a.name,a.color));
 P.forEach(p=>p.lb=mkLb('lp',p.short));
 FO.lb=mkLb('lm big','Pulpo de la frontera · 2024-2026','#ffe1a0');
 CO.lb=mkLb('lm big','Pulpo con consigna','#a8f4e8');
-SQ.lb=mkLb('lm big','Calamar del mocap','#ffb3d1');SER.lb=mkLb('lm big','Serpiente de la evidencia','#8dffd8');EVD.forEach(e=>e.lb=mkLb('lm',e.short,TEMAC[e.tema]));DOL.lb=mkLb('lm big','Delfín guía','#bfe3ff');
+SQ.lb=mkLb('lm big','Calamar del mocap','#ffb3d1');LM.lb=mkLb('lm big','Lobo marino de la ruta andina','#ffd2a0');SER.lb=mkLb('lm big','Serpiente de la evidencia','#8dffd8');EVD.forEach(e=>e.lb=mkLb('lm',e.short,TEMAC[e.tema]));DOL.lb=mkLb('lm big','Delfín guía','#bfe3ff');
 SEAS.forEach(z=>z.lb=mkLb('ls',(z.kind==='invierno'?'❄ ':z.kind==='primavera'?'✿ ':'≈ ')+z.name+' · '+z.a+'–'+(z.b>=2026?'hoy':z.b),SCOL[z.kind]));
 AO.lb=mkLb('lm big','Pulpo autómata','#e8d4ff');
 const TICKS=[2020,2010,2000,1980,1950,1900,1800,1500,1000,1,-1000,-3000,-10000].map(t=>({yr:t,y:yOf(t),el:mkLb('lt','— '+(t===1?'año 1':fmt(t,0)))}));
@@ -620,8 +635,13 @@ function showMocap(){sel=null;ring.visible=false;card.className='card wide';
   <p>El calamar nada por el linaje de la captura de movimiento: del dibujo de proporciones de Leonardo a la fotografía de Muybridge y Marey, los potenciómetros de Harrison y Karpovich, los marcadores ópticos, los trajes mecánicos e inerciales y la captura sin marcadores con IA. Toca una parada para ir a ella.</p>
   <ul>${MOC.map(n=>`<li><button data-id="${esc(n.id)}"><span>${yLbl(n.year)} · ${esc(areaName(n))}</span>${esc(n.name)}</button></li>`).join('')}</ul><div class="row">${shareBtn('mocap')}</div>`;
   card.hidden=false;card.scrollTop=0}
-const SCENES=[1,5,8,9,13];
-const TOUR={on:false,i:0,mode:'tour',seq:[0,1,5,6,7,8,9,17],follow:null,node:null,lb:mkLb('lm','','#ffe1a0')};
+function showAndes(){sel=null;ring.visible=false;card.className='card wide';
+  card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:#ffd2a0">Lobo marino · ruta andina y peruana</div><h2>Del trabajo mecánico del hombre a la altura</h2>
+  <p>El lobo marino de la costa peruana nada por una ruta propia: los primeros estudios de la altura en Morococha y México, la mecánica del cuerpo de Federico Villarreal, la respuesta de Monge y Hurtado a Barcroft, la biología andina, la capacidad aeróbica del nativo de altura, México 1968 y, al final, el Laboratorio de Ciencias del Movimiento de la UPC.</p>
+  <ul>${AND.map(n=>`<li><button data-id="${esc(n.id)}"><span>${yLbl(n.year)} · ${esc(areaName(n))}</span>${esc(n.name)}</button></li>`).join('')}</ul><div class="row">${shareBtn('andes')}</div>`;
+  card.hidden=false;card.scrollTop=0}
+const SCENES=[1,5,8,9,10,14];
+const TOUR={on:false,i:0,mode:'tour',seq:[0,1,5,6,7,8,9,10,18],follow:null,node:null,lb:mkLb('lm','','#ffe1a0')};
 const nodeStop=(id,dist)=>()=>{const n=byId[id];return n?{p:n.pos.clone(),dist:dist||95,node:n}:{p:V(0,-20,0),dist:base()}};
 const TSTEPS=[
  {t:'Bienvenida al océano',x:'Soy el delfín guía. Te llevaré, uno por uno, por los seres de este mundo marino. Usa «Siguiente» para avanzar; puedes salir cuando quieras.',go:()=>({p:V(0,-20,0),dist:base(),pol:1.15})},
@@ -634,6 +654,7 @@ const TSTEPS=[
  {t:'Cómo leer un nodo',x:'La forma dice el tipo: círculo paper, rombo patente, cubo producto, triángulo hito y hexágono norma. El aspecto dice cuán verificada está la fuente: sólido verificada (A), translúcido referenciable (B) y alambre aproximada (C); no es la certeza científica. Toca un nodo para ver su ficha y su fuente.',go:nodeStop('isb2002',80)},
  {t:'El calamar del mocap',x:'Este calamar nada por la ruta de la captura de movimiento: del Hombre de Vitruvio a Muybridge y Marey, los potenciómetros de Harrison y Karpovich, Selspot y Vicon, los trajes inerciales y la captura sin marcadores de OpenPose, Theia y OpenCap. Tócalo para ver todas sus paradas.',go:()=>({p:SQ.pos.clone(),dist:115,follow:SQ})},
  {t:'La serpiente de la evidencia',x:'Rodeando todo el océano nada una serpiente marina. Sus escamas son la evidencia de lo que hace avanzar al deporte: posicionamientos del ACSM, consensos del COI y metaanálisis de fuerza, velocidad, sprint, resistencia, prevención y nutrición. Cada escama se une a las tecnologías relacionadas, sin que eso pruebe su validez. Toca su cabeza para ver toda la evidencia.',go:()=>({p:SER.headPos.clone(),dist:150,follow:SER})},
+ {t:'El lobo marino de la ruta andina',x:'Este lobo marino de nuestra costa recorre la ruta peruana y andina: Viault en Morococha, Vergara Lope en México, Villarreal en Lima, la expedición de Monge y Hurtado a La Oroya, la biología andina, la capacidad aeróbica del nativo de altura y México 1968. Llega hasta el Laboratorio de Ciencias del Movimiento de la UPC.',go:()=>({p:LM.pos.clone(),dist:120,follow:LM})},
  {t:'Los pulpos dorados de innovación',x:'En la profundidad viven los pulpos de innovación: tecnologías que unieron varias áreas, como la estación fisiológica de Marey (1882) o el laboratorio de movimiento 3D (1990). Sus brazos llegan a las tecnologías que combinaron.',go:nodeStop('estacionmarey',95)},
  {t:'El núcleo en triple hélice',x:'En el centro se entrelazan tres hebras: inteligencia artificial, señales y matemática, y electrónica y cómputo. Son la base técnica de todo lo demás.',go:()=>({p:V(0,surfY-35,0),dist:115,pol:1.2})},
  {t:'Primaveras e inviernos de la IA',x:'Los anillos alrededor del núcleo marcan la historia de la IA: primaveras de optimismo y dos inviernos de recortes (1974-1980 y 1987-1993), hasta la gran primavera actual desde 2012.',go:()=>({p:V(0,yOf(1980),0),dist:95,pol:1.25})},
@@ -642,15 +663,15 @@ const TSTEPS=[
  {t:'El pulpo con consigna',x:'Lo más alto es el pulpo turquesa: le das una misión y busca, ata 8 nodos y escribe una ficha de invención (perla dorada, código PUL). Tócalo o usa el botón «Pulpo con consigna».',go:()=>({p:CO.pos.clone(),dist:120,follow:CO})},
  {t:'El registro',x:'Todo lo inventado queda en «Registro»: se guarda en la base de datos y en tu navegador, y se puede exportar. Cada ficha se puede profundizar con Claude.',go:()=>({p:V(0,surfY+30,0),dist:175,pol:1.1})},
  {t:'Listo para explorar',x:'Arrastra para girar, usa ▲ ▼ para subir y bajar, la rueda o el pellizco para acercar y ▶ para recorrer la historia. Vuelve a este recorrido con el botón «Tour del delfín».',go:()=>({p:V(0,cl(surfY-30,-185,-24),0),dist:base(),pol:1.18})}];
-const ESS=[0,1,5,6,7,8,9,17];
+const ESS=[0,1,5,6,7,8,9,10,18];
 function tourGo(i){TOUR.i=cl(i,0,TOUR.seq.length-1);setPlay(false);if(curS<1)setTime(1);const r=TSTEPS[TOUR.seq[TOUR.i]].go();
   G.tgt.copy(r.p);G.dist=r.dist;if(r.pol)G.pol=r.pol;TOUR.follow=r.follow||null;TOUR.node=r.node||null;if(r.node){TOUR.lb.textContent=r.node.name+' · '+yLbl(r.node.year);r.node.pulse=1;sel=null;ring.visible=true;ring.position.copy(r.node.pos);ring.scale.setScalar(8)}else ring.visible=false;
   lastI=performance.now();const s=TSTEPS[TOUR.seq[TOUR.i]],full=TOUR.seq.length===TSTEPS.length,esc_=TOUR.mode==='esc';card.className='card';
-  card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:#bfe3ff">${esc_?`Escena ${TOUR.i+1} de ${TOUR.seq.length} · ponencia`:`Tour del delfín · ${full?'completo':'esencial'} · ${TOUR.i+1} de ${TOUR.seq.length}`}</div><h2>${esc(s.t)}</h2><p>${esc(s.x)}</p>${TOUR.seq[TOUR.i]===5?'<div class="row"><button class="act go" data-calc>Calculadora de Villarreal</button></div>':''}${esc_?`<div class="row">${shareBtn('escena='+(TOUR.i+1))}</div><p class="note2">Avanza con ⇨ o Re Pág / Av Pág (también con un control remoto de presentaciones).</p>`:''}${TOUR.i===0&&!esc_?`<div class="row"><button class="act" id="tmode">${full?'Cambiar a la versión esencial (8 paradas)':'Cambiar a la versión completa (18 paradas)'}</button></div>`:''}
+  card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:#bfe3ff">${esc_?`Escena ${TOUR.i+1} de ${TOUR.seq.length} · ponencia`:`Tour del delfín · ${full?'completo':'esencial'} · ${TOUR.i+1} de ${TOUR.seq.length}`}</div><h2>${esc(s.t)}</h2><p>${esc(s.x)}</p>${TOUR.seq[TOUR.i]===5?'<div class="row"><button class="act go" data-calc>Calculadora de Villarreal</button></div>':''}${esc_?`<div class="row">${shareBtn('escena='+(TOUR.i+1))}</div><p class="note2">Avanza con ⇨ o Re Pág / Av Pág (también con un control remoto de presentaciones).</p>`:''}${TOUR.i===0&&!esc_?`<div class="row"><button class="act" id="tmode">${full?`Cambiar a la versión esencial (${ESS.length} paradas)`:`Cambiar a la versión completa (${TSTEPS.length} paradas)`}</button></div>`:''}
   <div class="row"><button class="act" id="tprev"${TOUR.i?'':' disabled'}>Anterior</button><button class="act go" id="tnext">${TOUR.i<TOUR.seq.length-1?'Siguiente':'Terminar'}</button><button class="act" id="texit">Salir</button></div>`;
   card.hidden=false;$('#tprev').onclick=()=>tourGo(TOUR.i-1);$('#tnext').onclick=()=>TOUR.i<TOUR.seq.length-1?tourGo(TOUR.i+1):tourEnd();$('#texit').onclick=tourEnd;
   const tm=$('#tmode');if(tm)tm.onclick=()=>{TOUR.seq=full?ESS.slice():TSTEPS.map((_,k)=>k);tourGo(0);$('#tnext').focus()}}
-function tourStart(mode,i){TOUR.mode=mode==='esc'?'esc':'tour';if(TOUR.mode==='esc')TOUR.seq=SCENES.slice();else if(TOUR.seq.length===SCENES.length&&TOUR.seq[1]===5)TOUR.seq=ESS.slice();TOUR.on=true;CAT.close(true);DOL.g.visible=true;DOL.pos.set(G.tgt.x,G.tgt.y+30,G.tgt.z);tourGo(i||0)}
+function tourStart(mode,i){TOUR.mode=mode==='esc'?'esc':'tour';if(TOUR.mode==='esc')TOUR.seq=SCENES.slice();else if(TOUR.seq.length===SCENES.length&&TOUR.seq[1]===5&&TOUR.seq[0]===1)TOUR.seq=ESS.slice();TOUR.on=true;CAT.close(true);DOL.g.visible=true;DOL.pos.set(G.tgt.x,G.tgt.y+30,G.tgt.z);tourGo(i||0)}
 function tourEnd(){TOUR.on=false;TOUR.follow=null;DOL.g.visible=false;ring.visible=false;card.hidden=true}
 $('#tourbtn').addEventListener('click',()=>TOUR.on?tourEnd():tourStart());
 addEventListener('oc-pres',e=>{if(e.detail)tourStart('esc');else if(TOUR.on&&TOUR.mode==='esc')tourEnd()});
@@ -1031,7 +1052,7 @@ el.addEventListener('pointermove',e=>{const p=ptrs.get(e.pointerId);if(!p){if(e.
   if(ptrs.size===2&&pinch){const[a,b]=[...ptrs.values()];const d=Math.hypot(a.x-b.x,a.y-b.y)||1,my=(a.y+b.y)/2;G.dist=cl(G.dist*pinch.d/d,30,440);G.tgt.y=cl(G.tgt.y+(my-pinch.y)*.35*G.dist/150,-200,20);pinch={d,y:my};return}
   if(down&&(down.btn===2||down.shift)){G.tgt.y=cl(G.tgt.y+dy*.3*G.dist/150,-200,20);return}
   G.az+=dx*.006;G.pol=cl(G.pol-dy*.005,.2,2.7)});
-el.addEventListener('pointerup',e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(down&&ptrs.size===0){if(down.moved<7){const pk=(o,t)=>{const q=o&&scr(lv.copy(o));return q&&Math.hypot(q[0]-e.clientX,q[1]-e.clientY)<t};const pr=PEARLS.find(p=>p.g.visible&&pk(p.pos,30));if(pr){selPearl=pr;showFicha(pr.inv);down=null;return}if(SQ.shown&&pk(SQ.pos,36)){showMocap();down=null;return}if(pk(SER.headPos,40)){showSerpent();down=null;return}const evp=EVD.find(x=>x.shown&&pk(x.pos,20));if(evp){showEvid(evp);down=null;return}if(pk(CO.pos,40)){showAgent();down=null;return}if(pk(AO.pos,40)){showAuto();down=null;return}const fs=FO.shown&&scr(lv.copy(FO.pos));if(fs&&Math.hypot(fs[0]-e.clientX,fs[1]-e.clientY)<44){showFrontier()}else select(nearest(e.clientX,e.clientY,e.pointerType==='mouse'?20:32),false)}down=null}});
+el.addEventListener('pointerup',e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(down&&ptrs.size===0){if(down.moved<7){const pk=(o,t)=>{const q=o&&scr(lv.copy(o));return q&&Math.hypot(q[0]-e.clientX,q[1]-e.clientY)<t};const pr=PEARLS.find(p=>p.g.visible&&pk(p.pos,30));if(pr){selPearl=pr;showFicha(pr.inv);down=null;return}if(SQ.shown&&pk(SQ.pos,36)){showMocap();down=null;return}if(LM.shown&&pk(LM.pos,36)){showAndes();down=null;return}if(pk(SER.headPos,40)){showSerpent();down=null;return}const evp=EVD.find(x=>x.shown&&pk(x.pos,20));if(evp){showEvid(evp);down=null;return}if(pk(CO.pos,40)){showAgent();down=null;return}if(pk(AO.pos,40)){showAuto();down=null;return}const fs=FO.shown&&scr(lv.copy(FO.pos));if(fs&&Math.hypot(fs[0]-e.clientX,fs[1]-e.clientY)<44){showFrontier()}else select(nearest(e.clientX,e.clientY,e.pointerType==='mouse'?20:32),false)}down=null}});
 el.addEventListener('pointercancel',e=>{ptrs.delete(e.pointerId);pinch=null;down=null});
 el.addEventListener('pointerleave',()=>{tip.hidden=true});
 el.addEventListener('wheel',e=>{e.preventDefault();G.dist=cl(G.dist*(1+e.deltaY*.001),30,440);lastI=performance.now()},{passive:false});
@@ -1147,6 +1168,15 @@ function frame(now){
      if(best!==SQ.stop){SQ.stop=best;best.pulse=1}
      const t='Calamar del mocap · '+String(best.name).replace(/\s*\(.*?\)\s*/g,' ').trim()+' · '+yLbl(best.year);if(SQ.lb.textContent!==t)SQ.lb.textContent=t}
    place(SQ.lb,lv.set(SQ.pos.x,SQ.pos.y+4.5,SQ.pos.z),SQ.shown,'',98)}
+  {const vis=AND.filter(n=>n.shown);LM.shown=vis.length>1;LM.g.visible=LM.shown;LM.route.visible=LM.shown;
+   if(LM.shown){const cv=new THREE.CatmullRomCurve3(vis.map(n=>V(n.pos.x*1.07,n.pos.y-2,n.pos.z*1.07)));setPts(LM.route,cv.getPoints(239));
+     LM.u+=dt/Math.max(26,vis.length*2.6);if(LM.u>1)LM.u=0;
+     const uu=cl(LM.u,.001,.998),p=cv.getPointAt(uu),tg=cv.getTangentAt(uu);LM.pos.copy(p);LM.g.position.copy(p);LM.g.lookAt(p.x+tg.x,p.y+tg.y,p.z+tg.z);
+     const w=Math.sin(T*5);LM.fl.rotation.z=-.25-.45*w;LM.fr.rotation.z=.25+.45*w;LM.rl.rotation.x=.3*Math.sin(T*5+1);LM.rr.rotation.x=-.3*Math.sin(T*5+1);LM.g.rotateZ(.12*Math.sin(T*2.5));
+     let best=null,bd=1e9;for(const n of vis){const d=n.pos.distanceToSquared(p);if(d<bd){bd=d;best=n}}
+     if(best!==LM.stop){LM.stop=best;best.pulse=1}
+     const t='Lobo marino · '+String(best.name).replace(/\s*\(.*?\)\s*/g,' ').trim()+' · '+yLbl(best.year);if(LM.lb.textContent!==t)LM.lb.textContent=t}
+   place(LM.lb,lv.set(LM.pos.x,LM.pos.y+6,LM.pos.z),LM.shown,'',TOUR.on&&TOUR.follow===LM?99.5:97)}
   // serpiente de la evidencia
   {const yH=surfY+12,NS=SER.NS,m=new THREE.Matrix4(),q=new THREE.Quaternion(),sc=V(1,1,1),up=V(0,1,0);let prev=null;
    for(let i=0;i<NS;i++){const t=i/(NS-1),y=SER.yT+(yH-SER.yT)*t,p=SER.P(y,T);p.y+=Math.pow(Math.max(0,(t-.9)/.1),2)*7;
@@ -1186,7 +1216,7 @@ function frame(now){
 requestAnimationFrame(frame);
 function applyHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const [k,v]=h.split('=');
   if(k==='nodo')HOOK.node(v);else if(k==='ev')HOOK.ev(v);else if(k==='serpiente'){showSerpent();G.tgt.copy(SER.headPos);G.dist=150;lastI=performance.now()}
-  else if(k==='mocap'){showMocap();G.tgt.copy(SQ.pos);G.dist=130;lastI=performance.now()}else if(k==='cima')goCima();else if(k==='catalogo')CAT.open();else if(k==='calc')CALC.open();
+  else if(k==='mocap'){showMocap();G.tgt.copy(SQ.pos);G.dist=130;lastI=performance.now()}else if(k==='andes'){showAndes();G.tgt.copy(LM.pos);G.dist=130;lastI=performance.now()}else if(k==='cima')goCima();else if(k==='catalogo')CAT.open();else if(k==='calc')CALC.open();
   else if(k==='escena'){if(!presOn)$('#presbtn').click();tourGo(cl((+v||1)-1,0,SCENES.length-1))}}
 addEventListener('hashchange',applyHash);if(location.hash){lsSet('oceano.tour.visto',true);setTimeout(applyHash,900)}
 if(!lsGet('oceano.tour.visto',false)){lsSet('oceano.tour.visto',true);setTimeout(()=>{if(card.hidden&&!TOUR.on&&!presOn&&!CAT.isOpen())tourStart()},2500)}
