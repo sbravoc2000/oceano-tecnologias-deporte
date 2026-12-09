@@ -38,8 +38,8 @@ Las primaveras e inviernos de la IA van de 1956-1973, 1974-1980, 1980-1987 y 198
 
 | Nivel de evidencia | Criterio | Nodos |
 |---|---|---|
-| A · verificada | Fuente primaria o institucional consultada (DOI, nota oficial de empresa, federación u organismo) | 83 |
-| B · referenciable | Hito establecido con referencia citada, no re-verificado en línea | 335 |
+| A · verificada | Fuente primaria o institucional consultada (DOI, nota oficial de empresa, federación u organismo) | 84 |
+| B · referenciable | Hito establecido con referencia citada, no re-verificado en línea | 334 |
 | C · aproximada | Fecha o atribución estimada; requiere verificación | 76 |
 
 Estos niveles miden cuán verificada está la **fuente** de cada nodo, no la certeza científica ni la validez del instrumento. La serpiente de la evidencia une documentos y tecnologías por tema; esa unión no demuestra que el dispositivo sea válido ni que se haya usado en el estudio. El atlas es una base curada (no exhaustiva) y no sirve para elegir un instrumento ni para decisiones clínicas.

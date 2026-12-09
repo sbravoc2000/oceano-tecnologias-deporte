@@ -16,6 +16,7 @@ Mejoras a partir de la auditoría independiente de la versión 6.2 (ver `docs/au
 - Botón «Pausar animación» (activado por defecto si el sistema pide reducir el movimiento) y «Modo ponencia» con textos y botones grandes.
 - Tour del delfín esencial de 8 paradas, con opción de pasar a la versión completa; no se abre solo en modo ponencia.
 - En celulares, las leyendas muestran su barra de desplazamiento.
+- Federico Villarreal: ficha completa a partir del original (Lima, Imprenta de la Escuela de Ingenieros, mayo de 1919, 80 p.; ejemplar de la Biblioteca de Ingeniería de la PUCP), con su contenido (impulso, altura del salto, constante del hombre, empuje y lanzamiento); pasa a fuente verificada (A).
 
 ## 6.2.0 · 2026-12-09
 

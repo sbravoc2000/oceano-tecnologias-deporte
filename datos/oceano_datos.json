@@ -621,11 +621,11 @@
    "strand": 1,
    "type": "p",
    "peso": 3,
-   "ev": "B",
+   "ev": "A",
    "ai": 0,
    "name": "Trabajo mecánico del hombre (Federico Villarreal)",
-   "desc": "El matemático peruano Federico Villarreal aplica la mecánica al cuerpo humano y calcula su trabajo: pionero peruano del estudio cuantitativo del movimiento.",
-   "ref": "Villarreal F. Trabajo mecánico del hombre. Lima, 1919",
+   "desc": "En mayo de 1919 el matemático peruano Federico Villarreal trata al cuerpo humano como un motor y analiza con cálculo diferencial la marcha con carga, el acto de empujar o halar y el lanzamiento de una masa. Usa el teorema impulso-cantidad de movimiento y el de las fuerzas vivas, deduce la altura del salto a partir de la velocidad del centro de gravedad (h = V²/2g), estima una «constante del hombre» de 0,343 m con siete series de datos (entre ellas la marcha de los cargadores indígenas del Perú, 1,39 m/s) y calcula el ángulo más ventajoso de la pierna para empujar (24°28′). Pionero peruano del estudio cuantitativo del movimiento.",
+   "ref": "Villarreal F. Trabajo mecánico del hombre: cuando marcha con carga, cuando empuja ó hala y cuando lanza una masa. Datos experimentales y resultados matemáticos. Lima: Imprenta de la Escuela de Ingenieros (César Mesinas); mayo de 1919. 80 p. Ejemplar en la Biblioteca de Ingeniería de la PUCP",
    "link": ""
   },
   {
