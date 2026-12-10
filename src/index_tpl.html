@@ -49,6 +49,8 @@ a{color:var(--gold)}
 <div id="labels"></div>
 <div class="tip" id="tip" hidden></div>
 <div id="fps" hidden aria-hidden="true"></div>
+<div id="toast" hidden></div>
+<div id="hint" aria-hidden="true">Arrastra: girar · Rueda: subir o bajar en el tiempo · Ctrl + rueda, + o −: acercar · Clic derecho y arrastrar: subir o bajar</div>
 
 <style>
 .top{position:fixed;top:0;left:0;right:0;padding:12px clamp(14px,2vw,24px);pointer-events:none}
@@ -73,6 +75,11 @@ h1{font:600 clamp(15px,1.6vw,19px)/1.15 Sora,system-ui,sans-serif;margin:0;text-
 .card li em{font-style:normal;color:var(--gold);white-space:nowrap}
 .card.wide{width:400px}
 .menu{display:none}
+.lvl{display:inline-flex;align-items:center;gap:3px;flex:none}.lvl>span{font-size:11px;color:var(--mute);margin-right:3px}
+.lvl button{height:28px;min-width:28px;padding:0 9px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:12px;cursor:pointer;white-space:nowrap}
+.lvl button[aria-pressed=true]{background:var(--gold);color:#241803;border-color:var(--gold)}
+#toast{position:fixed;left:50%;top:64px;transform:translateX(-50%);max-width:min(560px,92vw);z-index:8;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-size:13px;backdrop-filter:blur(10px);text-align:center;pointer-events:none;transition:opacity .4s}
+#hint{position:fixed;left:clamp(10px,2vw,20px);bottom:calc(var(--dock,80px) + 8px);z-index:4;font-size:12px;color:var(--mute);background:rgba(3,21,31,.6);padding:5px 10px;border-radius:10px;pointer-events:none;transition:opacity .6s}
 #fps{position:fixed;top:8px;right:8px;z-index:9;font:12px/1.3 ui-monospace,monospace;background:rgba(0,0,0,.6);color:#bff;padding:4px 8px;border-radius:8px}
 .card .share{margin:6px 0;padding:8px;border:1px solid var(--line);border-radius:10px}.card .share input{width:100%;height:30px;border-radius:8px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--ink);padding:0 8px;font-size:12px}
 .card .share .qr{background:#fff;display:inline-block;padding:6px;border-radius:8px;margin-top:6px}.card .share .qr svg{display:block;width:150px;height:150px}
@@ -85,7 +92,7 @@ h1{font:600 clamp(15px,1.6vw,19px)/1.15 Sora,system-ui,sans-serif;margin:0;text-
 .card details{border-top:1px solid var(--line)}.card summary{cursor:pointer;padding:7px 0;font-size:13px}
 .card input.cq{width:100%;height:34px;border-radius:17px;border:1px solid var(--line);background:rgba(0,0,0,.25);padding:0 12px;color:var(--ink);font:13.5px "IBM Plex Sans",system-ui,sans-serif}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.nogl .legend,.nogl .play,.nogl .yr,.nogl .rng,.nogl .ctl>*:not(#catbtn):not(#presbtn){display:none}
+.nogl .lvl,.nogl #hint,.nogl .legend,.nogl .play,.nogl .yr,.nogl .rng,.nogl .ctl>*:not(#catbtn):not(#presbtn){display:none}
 .nogl .card.cat{top:118px;bottom:calc(var(--dock,80px) + 8px);height:auto}
 .nogl .err{left:440px;right:20px;inset:auto 20px 45% 440px;text-align:left}
 @media (max-width:600px){.nogl .err{display:none}.nogl .card.cat{top:60px;max-height:none}}
@@ -157,6 +164,8 @@ body.pres .sb{height:44px;font-size:15px}body.pres .lm{font-size:16px}body.pres 
   .ctl input{width:110px}
   .card,.card.wide,.card.cat{left:6px;right:6px;width:auto;max-height:52vh}
   .menu{display:inline-flex;align-items:center}
+  .lvl>span{display:none}.lvl button{height:36px;min-width:36px;padding:0 6px}.lvl button .t{display:none}
+  #hint{display:none}
   body:not(.mopen) .legend,body:not(.mopen) .ctl{display:none}
   .sb{height:40px;font-size:13px;padding:0 12px;border-radius:20px}.chip{min-height:36px;border-radius:18px}.play{width:40px;height:40px}
   .card .act{height:40px;border-radius:20px}
@@ -177,6 +186,7 @@ body.pres .sb{height:44px;font-size:15px}body.pres .lm{font-size:16px}body.pres 
   <div class="bar2">
     <button class="play" id="play" aria-label="Reproducir la historia">▶</button>
     <div class="yr" id="yr">Hoy</div>
+    <div class="lvl" role="group" aria-label="Capas de detalle"><span>Capas</span><button data-lv="1" title="Básico: áreas, núcleo de IA e hitos principales">1<span class="t"> Básico</span></button><button data-lv="2" title="Rutas: todas las tecnologías, calamar del mocap y lobo marino">2<span class="t"> Rutas</span></button><button data-lv="3" title="Evidencia e innovación: serpiente, pulpos dorados y conexiones">3<span class="t"> Evidencia</span></button><button data-lv="4" title="Todo: la cima, los pulpos de la frontera, autómata y con consigna, y las estaciones de la IA">4<span class="t"> Todo</span></button></div>
     <button class="sb menu" id="menubtn" aria-expanded="false" aria-controls="legA legB">Menú</button>
     <div class="rng">
       <input type="range" id="time" min="0" max="1000" value="1000" aria-label="Año visible">
@@ -186,6 +196,8 @@ body.pres .sb{height:44px;font-size:15px}body.pres .lm{font-size:16px}body.pres 
       <button class="sb round" id="up" aria-label="Subir">▲</button>
       <button class="sb cima" id="cima">Cima</button>
       <button class="sb round" id="dn" aria-label="Bajar">▼</button>
+      <button class="sb round" id="zin" aria-label="Acercar">+</button>
+      <button class="sb round" id="zout" aria-label="Alejar">−</button>
       <input id="q" type="search" list="techs" placeholder="Buscar" aria-label="Buscar tecnología" autocomplete="off">
       <datalist id="techs"></datalist>
       <button class="sb" id="catbtn" aria-pressed="false">Catálogo</button>
@@ -231,21 +243,27 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-shar
   if(await loadQR()&&window.qrcode){const q=qrcode(0,'M');q.addData(url);q.make();sh.querySelector('.qr').innerHTML=q.createSvgTag({cellSize:4,margin:2,scalable:true})}else sh.querySelector('.qr').remove()});
 // ---------- calculadora de Villarreal (1919): altura del salto, impulso y potencia con su modelo de fuerza constante
 const CALC={open(){const c=$('#card'),g=9.81;c.className='card wide';
-  c.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:var(--gold)">Federico Villarreal · Lima, 1919</div><h2>Calculadora de Villarreal</h2>
-  <p>Villarreal dedujo la altura del salto a partir de la velocidad con que el centro de gravedad deja el suelo (h = V²/2g) y del esfuerzo muscular K que, sumado al peso P, lo empuja a lo largo de una distancia A: h = A·K/P. Ingresa un salto medido hoy y compáralo con su modelo.</p>
-  <form class="calc" onsubmit="return false"><label for="cm">Masa corporal (kg)</label><input id="cm" type="number" min="20" max="200" step="0.1" value="70">
+  c.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:var(--gold)">Federico Villarreal · Lima, 1919 · § 6, pp. 26-28</div><h2>Calculadora de Villarreal: la altura del salto</h2>
+  <p>En «Movimiento al alzar un fardo» Villarreal calcula el salto vertical. Si el esfuerzo muscular K (constante o su término medio) empuja el centro de gravedad a lo largo de la altura A, la velocidad al dejar el suelo cumple V² = 2g·A·(K − Q)/(P + Q), con P el peso del hombre y Q el del fardo. En el aire el cuerpo es un proyectil: h = V²/2g; sin fardo, <b>h = A·K/P</b>. De ahí concluye que salta más quien pesa poco, se encoge mucho (A grande) y desarrolla un gran esfuerzo K.</p>
+  <div class="row"><button class="act go" id="cex">Ejemplo de Villarreal: P = 65 kg, h = 0,65 m</button><button class="act" id="cnow">Un salto de hoy: 70 kg, 30 cm</button></div>
+  <form class="calc" onsubmit="return false"><label for="cm">Masa corporal P (kg)</label><input id="cm" type="number" min="20" max="200" step="0.1" value="70">
   <fieldset><legend class="sr">Dato del salto</legend><label><input type="radio" name="cmo" value="h" checked> Altura (cm)</label><label><input type="radio" name="cmo" value="t"> Tiempo de vuelo (ms)</label></fieldset>
   <input id="cv" type="number" min="1" max="1200" step="0.1" value="30" aria-label="Altura del salto en cm o tiempo de vuelo en ms">
-  <label for="ca">Desplazamiento del centro de gravedad durante el impulso, A (m)</label><input id="ca" type="number" min="0.05" max="1" step="0.001" value="0.343">
-  <p class="note2">Villarreal estimó A = 0,343 m como promedio de siete series de datos. En un salto con contramovimiento corresponde a la profundidad del descenso, que una plataforma de fuerza o un encoder pueden medir.</p>
+  <label for="cq">Carga Q, el «fardo» (kg; 0 si salta sin carga)</label><input id="cq" type="number" min="0" max="200" step="0.5" value="0">
+  <label for="ca">Altura que sube el centro de gravedad durante el impulso, A (m)</label><input id="ca" type="number" min="0.05" max="1" step="0.001" value="0.343">
+  <p class="note2">Villarreal estimó A = 0,343 m como término medio de siete experiencias. En un salto con contramovimiento equivale a la profundidad del descenso, que una plataforma de fuerza o un encoder pueden medir.</p>
   <div class="res" id="cres" role="status" aria-live="polite"></div></form>
-  <p class="warn">Modelo didáctico de fuerza constante: la plataforma de fuerza mide la curva real fuerza-tiempo y suele dar picos mayores que esta media.</p>
-  <p class="src">Fuente: Villarreal F. Trabajo mecánico del hombre. Lima: Imprenta de la Escuela de Ingenieros; 1919, § 6 «Movimiento al alzar un fardo». Tiempo de vuelo a altura: h = g·t²/8.</p>
+  <p class="note2" id="cnote"></p>
+  <p class="warn">Modelo de fuerza constante: la plataforma de fuerza mide la curva real fuerza-tiempo, con picos mayores que esta media.</p>
+  <p class="src">Fuente: Villarreal F. Trabajo mecánico del hombre. Lima: Imprenta de la Escuela de Ingenieros; 1919, § 6 «Movimiento al alzar un fardo», pp. 26-28. Tiempo de vuelo a altura: h = g·t²/8.</p>
   <div class="row">${shareBtn('calc')}</div>`;
-  const f=()=>{const m=+$('#cm').value,mo=c.querySelector('[name=cmo]:checked').value,v=+$('#cv').value,A=+$('#ca').value;
+  const f=()=>{const m=+$('#cm').value,mo=c.querySelector('[name=cmo]:checked').value,v=+$('#cv').value,Q=Math.max(0,+$('#cq').value||0),A=+$('#ca').value;
     if(!(m>0&&v>0&&A>0)){$('#cres').textContent='Revisa los datos.';return}
-    const h=mo==='h'?v/100:g*Math.pow(v/1000,2)/8,V=Math.sqrt(2*g*h),K=m*h/A,F=(m+K)*g,Pm=F*V/2,tp=2*A/V,n=(x,d)=>x.toLocaleString('es',{maximumFractionDigits:d,minimumFractionDigits:d});
-    $('#cres').innerHTML=`<span>Altura del salto</span><b>${n(h*100,1)} cm</b><span>Velocidad de despegue V</span><b>${n(V,2)} m/s</b><span>Esfuerzo suplementario K (sobre el peso)</span><b>${n(K,1)} kgf · ${n(K*g,0)} N</b><span>Fuerza media de impulso (P + K)</span><b>${n(F,0)} N · ${n(F/(m*g),2)} veces el peso</b><span>Duración del impulso</span><b>${n(tp,2)} s</b><span>Potencia media del impulso</span><b>${n(Pm,0)} W · ${n(Pm/m,1)} W/kg</b>`};
+    const h=mo==='h'?v/100:g*Math.pow(v/1000,2)/8,V=Math.sqrt(2*g*h),K=Q+(m+Q)*h/A,F=(m+K)*g,Pm=F*V/2,tp=2*A/V,Wk=(m+Q)*h,n=(x,d)=>x.toLocaleString('es',{maximumFractionDigits:d,minimumFractionDigits:d});
+    $('#cres').innerHTML=`<span>Altura del salto h</span><b>${n(h*100,1)} cm</b><span>Velocidad al dejar el suelo V = √(2gh)</span><b>${n(V,2)} m/s</b><span>Esfuerzo muscular K = Q + (P + Q)·h/A</span><b>${n(K,1)} kgf · ${n(K*g,0)} N</b><span>Trabajo del impulso (P + Q)·h</span><b>${n(Wk,1)} kgm · ${n(Wk*g,0)} J</b><span>Fuerza media contra el suelo (P + K)</span><b>${n(F,0)} N · ${n(F/(m*g),2)} veces el peso</b><span>Duración del impulso 2A/V</span><b>${n(tp,2)} s</b><span>Potencia media del impulso</span><b>${n(Pm,0)} W · ${n(Pm/m,1)} W/kg</b>`;
+    $('#cnote').textContent=Math.abs(m-65)<.01&&Math.abs(h-.65)<.001&&Q===0?'Así lo calcula Villarreal: Lambert suponía un salto medio de 0,65 m y el peso medio del hombre es 65 kg, de modo que P·h = 42 kilográmetros, el trabajo del esfuerzo K a lo largo de A.':''};
+  const setv=(m,h,q,a)=>{$('#cm').value=m;c.querySelector('[name=cmo][value=h]').checked=true;$('#cv').value=h;$('#cq').value=q;$('#ca').value=a;f()};
+  $('#cex').onclick=()=>setv(65,65,0,0.343);$('#cnow').onclick=()=>setv(70,30,0,0.343);
   c.querySelectorAll('input').forEach(i=>i.addEventListener('input',f));f();c.hidden=false;c.scrollTop=0;
   c.querySelector('.x').addEventListener('click',()=>{c.hidden=true})}};
 // ---------- menú en celulares
@@ -549,7 +567,9 @@ function place(el,p,show,mode,pri){const s=show&&scr(p);if(!s){if(el.style.displ
 function flushLabels(){
   const occ=[],rr=e=>{if(!e||e.hidden)return;const r=e.getBoundingClientRect();if(r.width&&r.height)occ.push([r.left,r.top,r.right,r.bottom])};
   rr($('.top h1'));if(W>600)rr($('.top .sub'));rr($('#dock'));if(!card.hidden)rr(card);
-  LQ.sort((a,b)=>b.pri-a.pri);if(QLOW&&LQ.length>28){for(const q of LQ.slice(28))if(q.el.style.display!=='none')q.el.style.display='none';LQ.length=28}
+  LQ.sort((a,b)=>b.pri-a.pri);let bud=Math.round(LBUD[LEVEL]*(W<600?.5:1)*(presOn?.6:1)),used=0;
+  for(let i=0;i<LQ.length;i++){const q=LQ[i];if(q.pri>=90)continue;if(used>=bud){if(q.el.style.display!=='none')q.el.style.display='none';LQ.splice(i--,1)}else used++}
+  if(QLOW&&LQ.length>28){for(const q of LQ.slice(28))if(q.el.style.display!=='none')q.el.style.display='none';LQ.length=28}
   for(const q of LQ){const el=q.el;
     if(el._w==null||el._t!==el.textContent){el.style.display='';el._w=el.offsetWidth;el._h=el.offsetHeight;el._t=el.textContent}
     const w=el._w,h=el._h,x0=q.mode==='t'?q.x+8:q.mode==='tl'?q.x-8-w:q.x-w/2,y0=q.mode==='t'||q.mode==='tl'?q.y-h/2:q.y-h,r=[x0-3,y0-2,x0+w+3,y0+h+2];
@@ -557,13 +577,25 @@ function flushLabels(){
     occ.push(r);if(el.style.display)el.style.display='';el.style.transform=`translate(${x0.toFixed(1)}px,${y0.toFixed(1)}px)`}
   LQ.length=0}
 
+// capas de detalle: se empieza simple y se agregan seres
+const LVL={1:{menores:0,rutas:0,ser:0,pul:0,xe:0,cima:0,nuc:0},2:{menores:1,rutas:1,ser:0,pul:0,xe:0,cima:0,nuc:0},3:{menores:1,rutas:1,ser:1,pul:1,xe:1,cima:0,nuc:0},4:{menores:1,rutas:1,ser:1,pul:1,xe:1,cima:1,nuc:1}};
+const LVTXT={1:'Capa 1 · Básico: las medusas de las áreas, el núcleo de IA y los hitos principales.',2:'Capa 2 · Rutas: todas las tecnologías, el calamar del mocap y el lobo marino de la ruta andina.',3:'Capa 3 · Evidencia e innovación: la serpiente de la evidencia, los pulpos dorados y las conexiones entre áreas.',4:'Capa 4 · Todo: la cima con los pulpos de la frontera, autómata y con consigna, y las primaveras e inviernos de la IA.'};
+let LEVEL=(()=>{try{const v=+localStorage.getItem('oceano.nivel');return v>=1&&v<=4?v:1}catch(e){return 1}})();
+const L=k=>!!LVL[LEVEL][k];let toastT=0;
+function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;el.style.opacity=1;clearTimeout(toastT);toastT=setTimeout(()=>{el.style.opacity=0;setTimeout(()=>el.hidden=true,450)},4200);$('#live').textContent=t}
+function setLevel(n,quiet){n=cl(n|0,1,4);const ch=n!==LEVEL;LEVEL=n;try{localStorage.setItem('oceano.nivel',n)}catch(e){}
+  document.querySelectorAll('.lvl [data-lv]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.lv===n));const sb=$('.top .sub');if(sb)sb.textContent=LVTXT[n].replace(/^Capa \d · /,'')+' La profundidad es el tiempo: la superficie es hoy.';if(ch&&!quiet)toast(LVTXT[n]);if(typeof updCount==='function')updCount()}
+const ensureLevel=n=>{if(LEVEL<n)setLevel(n)};
+document.querySelectorAll('.lvl [data-lv]').forEach(b=>b.addEventListener('click',()=>setLevel(+b.dataset.lv)));
+setTimeout(()=>setLevel(LEVEL,true),0);
+const LBUD=[0,10,18,28,44];
 // estado
 const typeOn={p:true,pt:true,pr:true,h:true,n:true,cv:true},evOn={A:true,B:true,C:true};
 let curS=1,curYear=2026,surfY=0,playing=false,sel=null,lastI=0,iaMode=false;
 const slider=$('#time'),yrEl=$('#yr'),cntEl=$('#cnt'),playBtn=$('#play'),card=$('#card'),tip=$('#tip');
 const nodeOn=n=>n.year<=curYear&&A[n.area].on&&typeOn[n.type]&&evOn[n.ev];
 const pulpoOn=p=>p.year<=curYear&&typeOn.cv&&evOn[p.ev];
-function updCount(){const n=N.filter(nodeOn),p=P.filter(pulpoOn);cntEl.textContent=`${n.length} tecnologías · ${p.length} pulpos · ${n.concat(p).filter(x=>x.ai).length} con IA`}
+function updCount(){const n=N.filter(x=>nodeOn(x)&&(L('menores')||x.peso>=3)),p=L('pul')?P.filter(pulpoOn):[];cntEl.textContent=`${n.length} tecnologías · ${p.length} pulpos · ${n.concat(p).filter(x=>x.ai).length} con IA`}
 function setTime(s){
   curS=cl(s,0,1);curYear=sToYear(curS);surfY=yOf(curYear);
   slider.value=Math.round(curS*1000);yrEl.textContent=curYear>=2026?'Hoy':fmt(curYear,0);slider.setAttribute('aria-valuetext',curYear>=2026?'Hoy':fmt(curYear,0));
@@ -615,7 +647,7 @@ function showFrontier(){
   <ul>${list.map(n=>{const c=n.kind==='n'?A[n.area].color:'#ffe1a0';return`<li><button data-id="${esc(n.id)}"><span><i class="dot" style="display:inline-block;background:${c};margin-right:6px"></i>${esc(n.kind==='n'?A[n.area].name:'Convergencia')}${n.ai?' · usa IA':''}${FRONT.includes(n)?' · tentáculo del pulpo':''}</span>${esc(n.name)} <em>${n.year}</em></button></li>`}).join('')}</ul>`;
   card.hidden=false;card.scrollTop=0}
 let selEv=null;
-function showSerpent(){sel=null;selEv=null;ring.visible=false;card.className='card wide';const temas=[...new Set(EVD.map(e=>e.tema))];
+function showSerpent(){ensureLevel(3);sel=null;selEv=null;ring.visible=false;card.className='card wide';const temas=[...new Set(EVD.map(e=>e.tema))];
   card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:#8dffd8">Serpiente de la evidencia</div><h2>Lo que hace avanzar al deporte</h2>
   <p>La serpiente marina rodea el océano y lleva en sus escamas la evidencia aplicada: posicionamientos del ACSM y la NSCA, consensos del COI y metaanálisis sobre fuerza, velocidad, sprint, resistencia, prevención, nutrición y recuperación. Cada escama se une a las tecnologías relacionadas: las que aplican o miden lo que estudia el documento. Esa unión muestra qué avance del deporte toca cada tecnología, pero no prueba la validez del dispositivo: para eso está la fuente de cada tecnología.</p>
   ${temas.map(t=>`<h3 style="color:${TEMAC[t]}">${esc(t)}</h3><ul>${EVD.filter(e=>e.tema===t).sort((a,b)=>a.year-b.year).map(e=>`<li><button data-ev="${esc(e.id)}"><span>${e.year} · ${esc(e.tipo)} · evidencia ${e.ev}</span>${esc(e.name)}</button></li>`).join('')}</ul>`).join('')}`;
@@ -630,12 +662,12 @@ function showEvid(e){sel=null;selEv=e;ring.visible=true;ring.position.copy(e.pos
   <div class="row"><button class="act" id="evall">Toda la serpiente</button>${shareBtn('ev='+e.id)}</div>`;
   card.hidden=false;card.scrollTop=0;$('#evall').onclick=showSerpent}
 function yLbl(y){return y<0?Math.abs(y)+' a. C.':String(y)}
-function showMocap(){sel=null;ring.visible=false;card.className='card wide';
+function showMocap(){ensureLevel(2);sel=null;ring.visible=false;card.className='card wide';
   card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:#ffb3d1">Calamar del mocap</div><h2>La ruta de la captura de movimiento</h2>
   <p>El calamar nada por el linaje de la captura de movimiento: del dibujo de proporciones de Leonardo a la fotografía de Muybridge y Marey, los potenciómetros de Harrison y Karpovich, los marcadores ópticos, los trajes mecánicos e inerciales y la captura sin marcadores con IA. Toca una parada para ir a ella.</p>
   <ul>${MOC.map(n=>`<li><button data-id="${esc(n.id)}"><span>${yLbl(n.year)} · ${esc(areaName(n))}</span>${esc(n.name)}</button></li>`).join('')}</ul><div class="row">${shareBtn('mocap')}</div>`;
   card.hidden=false;card.scrollTop=0}
-function showAndes(){sel=null;ring.visible=false;card.className='card wide';
+function showAndes(){ensureLevel(2);sel=null;ring.visible=false;card.className='card wide';
   card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:#ffd2a0">Lobo marino · ruta andina y peruana</div><h2>Del trabajo mecánico del hombre a la altura</h2>
   <p>El lobo marino de la costa peruana nada por una ruta propia: los primeros estudios de la altura en Morococha y México, la mecánica del cuerpo de Federico Villarreal, la respuesta de Monge y Hurtado a Barcroft, la biología andina, la capacidad aeróbica del nativo de altura, México 1968 y, al final, el Laboratorio de Ciencias del Movimiento de la UPC.</p>
   <ul>${AND.map(n=>`<li><button data-id="${esc(n.id)}"><span>${yLbl(n.year)} · ${esc(areaName(n))}</span>${esc(n.name)}</button></li>`).join('')}</ul><div class="row">${shareBtn('andes')}</div>`;
@@ -644,7 +676,7 @@ const SCENES=[1,5,8,9,10,14];
 const TOUR={on:false,i:0,mode:'tour',seq:[0,1,5,6,7,8,9,10,18],follow:null,node:null,lb:mkLb('lm','','#ffe1a0')};
 const nodeStop=(id,dist)=>()=>{const n=byId[id];return n?{p:n.pos.clone(),dist:dist||95,node:n}:{p:V(0,-20,0),dist:base()}};
 const TSTEPS=[
- {t:'Bienvenida al océano',x:'Soy el delfín guía. Te llevaré, uno por uno, por los seres de este mundo marino. Usa «Siguiente» para avanzar; puedes salir cuando quieras.',go:()=>({p:V(0,-20,0),dist:base(),pol:1.15})},
+ {t:'Bienvenida al océano',x:'Soy el delfín guía. Te llevaré, uno por uno, por los seres de este mundo marino. Empezamos en la capa 1, la más simple; con los botones «Capas» 1 a 4 irás sumando rutas, evidencia y pulpos. Usa «Siguiente» para avanzar; puedes salir cuando quieras.',go:()=>({p:V(0,-20,0),dist:base(),pol:1.15})},
  {t:'La profundidad es el tiempo',x:'Mientras más abajo, más antiguo. La regla marca los años en escala logarítmica: la superficie es hoy y el fondo, 10 000 a. C. El control deslizante de abajo recorre la historia.',go:()=>({p:V(0,-90,0),dist:230,pol:1.3})},
  {t:'Los orígenes: el arco y la sandalia',x:'En lo más profundo están el arco y la flecha y la sandalia griega de la época de Maratón: puntos de partida simbólicos de la tecnología deportiva (la fecha de la sandalia es ilustrativa).',go:nodeStop('sandalia',110)},
  {t:'Leonardo da Vinci',x:'Hacia 1510 Leonardo estudió huesos y músculos como palancas y poleas; su manuscrito anatómico es un precursor de la biomecánica. También dibujó el Hombre de Vitruvio y los bocetos de un podómetro.',go:nodeStop('leonardo1510',90)},
@@ -662,9 +694,10 @@ const TSTEPS=[
  {t:'El pulpo autómata',x:'Sobre la cima, el pulpo violeta analiza sin descanso: combina 8 tecnologías, siempre con IA, y registra las mejores como nodos superiores (cristales violetas, código AUT). Se enciende o se apaga con el botón «Autómata».',go:()=>({p:AO.pos.clone(),dist:120,follow:AO})},
  {t:'El pulpo con consigna',x:'Lo más alto es el pulpo turquesa: le das una misión y busca, ata 8 nodos y escribe una ficha de invención (perla dorada, código PUL). Tócalo o usa el botón «Pulpo con consigna».',go:()=>({p:CO.pos.clone(),dist:120,follow:CO})},
  {t:'El registro',x:'Todo lo inventado queda en «Registro»: se guarda en la base de datos y en tu navegador, y se puede exportar. Cada ficha se puede profundizar con Claude.',go:()=>({p:V(0,surfY+30,0),dist:175,pol:1.1})},
- {t:'Listo para explorar',x:'Arrastra para girar, usa ▲ ▼ para subir y bajar, la rueda o el pellizco para acercar y ▶ para recorrer la historia. Vuelve a este recorrido con el botón «Tour del delfín».',go:()=>({p:V(0,cl(surfY-30,-185,-24),0),dist:base(),pol:1.18})}];
+ {t:'Listo para explorar',x:'Arrastra para girar; con la rueda del ratón subes o bajas en el tiempo (también con clic derecho y arrastrando, o con ▲ ▼); Ctrl + rueda, + y − o el pellizco acercan; ▶ recorre la historia. Con «Capas» 1 a 4 eliges cuánto detalle ver. Vuelve a este recorrido con el botón «Tour del delfín».',go:()=>({p:V(0,cl(surfY-30,-185,-24),0),dist:base(),pol:1.18})}];
 const ESS=[0,1,5,6,7,8,9,10,18];
-function tourGo(i){TOUR.i=cl(i,0,TOUR.seq.length-1);setPlay(false);if(curS<1)setTime(1);const r=TSTEPS[TOUR.seq[TOUR.i]].go();
+const TLEV={8:2,9:3,10:2,11:3,13:4,14:4,15:4,16:4,17:4};
+function tourGo(i){TOUR.i=cl(i,0,TOUR.seq.length-1);ensureLevel(TLEV[TOUR.seq[TOUR.i]]||1);setPlay(false);if(curS<1)setTime(1);const r=TSTEPS[TOUR.seq[TOUR.i]].go();
   G.tgt.copy(r.p);G.dist=r.dist;if(r.pol)G.pol=r.pol;TOUR.follow=r.follow||null;TOUR.node=r.node||null;if(r.node){TOUR.lb.textContent=r.node.name+' · '+yLbl(r.node.year);r.node.pulse=1;sel=null;ring.visible=true;ring.position.copy(r.node.pos);ring.scale.setScalar(8)}else ring.visible=false;
   lastI=performance.now();const s=TSTEPS[TOUR.seq[TOUR.i]],full=TOUR.seq.length===TSTEPS.length,esc_=TOUR.mode==='esc';card.className='card';
   card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:#bfe3ff">${esc_?`Escena ${TOUR.i+1} de ${TOUR.seq.length} · ponencia`:`Tour del delfín · ${full?'completo':'esencial'} · ${TOUR.i+1} de ${TOUR.seq.length}`}</div><h2>${esc(s.t)}</h2><p>${esc(s.x)}</p>${TOUR.seq[TOUR.i]===5?'<div class="row"><button class="act go" data-calc>Calculadora de Villarreal</button></div>':''}${esc_?`<div class="row">${shareBtn('escena='+(TOUR.i+1))}</div><p class="note2">Avanza con ⇨ o Re Pág / Av Pág (también con un control remoto de presentaciones).</p>`:''}${TOUR.i===0&&!esc_?`<div class="row"><button class="act" id="tmode">${full?`Cambiar a la versión esencial (${ESS.length} paradas)`:`Cambiar a la versión completa (${TSTEPS.length} paradas)`}</button></div>`:''}
@@ -675,8 +708,8 @@ function tourStart(mode,i){TOUR.mode=mode==='esc'?'esc':'tour';if(TOUR.mode==='e
 function tourEnd(){TOUR.on=false;TOUR.follow=null;DOL.g.visible=false;ring.visible=false;card.hidden=true}
 $('#tourbtn').addEventListener('click',()=>TOUR.on?tourEnd():tourStart());
 addEventListener('oc-pres',e=>{if(e.detail)tourStart('esc');else if(TOUR.on&&TOUR.mode==='esc')tourEnd()});
-function goCima(){setPlay(false);setTime(1);G.tgt.set(0,10,0);G.pol=1.08;G.dist=W/H<.8?240:180;lastI=performance.now()}
-$('#newbtn').addEventListener('click',()=>{goCima();launchFO();showFrontier()});
+function goCima(){ensureLevel(4);setPlay(false);setTime(1);G.tgt.set(0,10,0);G.pol=1.08;G.dist=W/H<.8?240:180;lastI=performance.now()}
+$('#newbtn').addEventListener('click',()=>ensureLevel(4));$('#newbtn').addEventListener('click',()=>{goCima();launchFO();showFrontier()});
 $('#cima').addEventListener('click',goCima);
 let hold=null;
 const nudge=d=>{G.tgt.y=cl(G.tgt.y+d*Math.max(.6,G.dist/150)*2.2,-200,40);lastI=performance.now()};
@@ -1000,12 +1033,12 @@ function refreshReg(){const l=$('#reglist');if(!l)return;const pend=LOCAL.filter
   $('#regtabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===regTab));
   const L=INV.filter(i=>regTab==='todos'||(regTab==='autonomo'?i.origen==='autonomo':i.origen!=='autonomo'));
   l.innerHTML=L.map(i=>`<li><button data-inv="${esc(i.codigo||i.id)}"><span>${esc(i.codigo||i.id)} · ${i.origen==='autonomo'?'autómata':'consigna'} · nivel ${esc(i.nivel||1)} · ${esc(String(i.creado||'').slice(0,10))}</span>${esc(i.titulo||'')}</button></li>`).join('')||'<li class="note2">Aún no hay invenciones.</li>'}
-$('#autobtn').addEventListener('click',()=>{setAuto(!AUTO.on);if(!card.hidden&&$('#autotog'))refreshAuto()});
-$('#regbtn').addEventListener('click',showRegistro);
+$('#autobtn').addEventListener('click',()=>ensureLevel(4));$('#autobtn').addEventListener('click',()=>{setAuto(!AUTO.on);if(!card.hidden&&$('#autotog'))refreshAuto()});
+$('#regbtn').addEventListener('click',()=>ensureLevel(4));$('#regbtn').addEventListener('click',showRegistro);
 updAutoBtn();autoLoop();
-$('#agentbtn').addEventListener('click',showAgent);
+$('#agentbtn').addEventListener('click',()=>ensureLevel(4));$('#agentbtn').addEventListener('click',showAgent);
 card.addEventListener('click',e=>{if(e.target.closest('.x')){select(null);selEv=null;return}if(e.target.closest('[data-calc]')){CALC.open();return}const ve=e.target.closest('[data-ev]');if(ve){const x=EVBY[ve.dataset.ev];if(x)showEvid(x);return}const iv=e.target.closest('[data-inv]');if(iv){const inv=INV.find(i=>(i.codigo||i.id)===iv.dataset.inv);if(inv)showFicha(inv);return}const b=e.target.closest('[data-id]');if(b){const it=byId[b.dataset.id];if(it)focusItem(it)}});
-HOOK={node:id=>{const it=byId[id];if(it)focusItem(it)},ev:id=>{const x=EVBY[id];if(x){if(x.year>curYear)setTime(1);showEvid(x);G.tgt.copy(x.pos);G.dist=Math.min(G.dist,110);lastI=performance.now()}}};
+HOOK={node:id=>{const it=byId[id];if(it)focusItem(it)},ev:id=>{const x=EVBY[id];if(x){ensureLevel(3);if(x.year>curYear)setTime(1);showEvid(x);G.tgt.copy(x.pos);G.dist=Math.min(G.dist,110);lastI=performance.now()}}};
 $('#iabtn').addEventListener('click',showIA);
 
 // filtros
@@ -1028,7 +1061,7 @@ function go(q){const raw=q.trim();q=norm(raw);if(!q)return;const ex=ALL.find(n=>
     ${L.length?`<ul>${L.slice(0,40).map(n=>`<li><button data-id="${esc(n.id)}"><span>${esc(n.kind==='p'?'Pulpo':areaName(n))}${deep.includes(n)?' · coincide en la descripción o la fuente':''}</span>${esc(n.name)} <em>${esc(fmt(n.year,n.approx))}</em></button></li>`).join('')}</ul>${L.length>40?'<p class="note2">Se muestran los primeros 40; afina la búsqueda o usa el catálogo.</p>':''}`:'<p>Prueba con otra palabra o abre el catálogo para explorar por área.</p>'}
     <div class="row"><button class="act" id="opencat">Abrir el catálogo</button></div>`;card.hidden=false;card.scrollTop=0;$('#opencat').onclick=()=>CAT.open();return}
   focusItem(ex||hits[0])}
-function focusItem(it){
+function focusItem(it){ensureLevel(it.kind==='p'?3:it.peso>=3?1:2);
   if(it.kind==='n'){if(!A[it.area].on)toggleArea(it.area,true);if(!typeOn[it.type]){typeOn[it.type]=true;legB.querySelector(`[data-t="${it.type}"]`).setAttribute('aria-pressed',true)}}
   if(!evOn[it.ev]){evOn[it.ev]=true;legB.querySelector(`[data-e="${it.ev}"]`).setAttribute('aria-pressed',true)}
   setPlay(false);select(it,true)}
@@ -1052,10 +1085,13 @@ el.addEventListener('pointermove',e=>{const p=ptrs.get(e.pointerId);if(!p){if(e.
   if(ptrs.size===2&&pinch){const[a,b]=[...ptrs.values()];const d=Math.hypot(a.x-b.x,a.y-b.y)||1,my=(a.y+b.y)/2;G.dist=cl(G.dist*pinch.d/d,30,440);G.tgt.y=cl(G.tgt.y+(my-pinch.y)*.35*G.dist/150,-200,20);pinch={d,y:my};return}
   if(down&&(down.btn===2||down.shift)){G.tgt.y=cl(G.tgt.y+dy*.3*G.dist/150,-200,20);return}
   G.az+=dx*.006;G.pol=cl(G.pol-dy*.005,.2,2.7)});
-el.addEventListener('pointerup',e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(down&&ptrs.size===0){if(down.moved<7){const pk=(o,t)=>{const q=o&&scr(lv.copy(o));return q&&Math.hypot(q[0]-e.clientX,q[1]-e.clientY)<t};const pr=PEARLS.find(p=>p.g.visible&&pk(p.pos,30));if(pr){selPearl=pr;showFicha(pr.inv);down=null;return}if(SQ.shown&&pk(SQ.pos,36)){showMocap();down=null;return}if(LM.shown&&pk(LM.pos,36)){showAndes();down=null;return}if(pk(SER.headPos,40)){showSerpent();down=null;return}const evp=EVD.find(x=>x.shown&&pk(x.pos,20));if(evp){showEvid(evp);down=null;return}if(pk(CO.pos,40)){showAgent();down=null;return}if(pk(AO.pos,40)){showAuto();down=null;return}const fs=FO.shown&&scr(lv.copy(FO.pos));if(fs&&Math.hypot(fs[0]-e.clientX,fs[1]-e.clientY)<44){showFrontier()}else select(nearest(e.clientX,e.clientY,e.pointerType==='mouse'?20:32),false)}down=null}});
+el.addEventListener('pointerup',e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(down&&ptrs.size===0){if(down.moved<7){const pk=(o,t)=>{const q=o&&scr(lv.copy(o));return q&&Math.hypot(q[0]-e.clientX,q[1]-e.clientY)<t};const pr=PEARLS.find(p=>p.g.visible&&pk(p.pos,30));if(pr){selPearl=pr;showFicha(pr.inv);down=null;return}if(SQ.shown&&pk(SQ.pos,36)){showMocap();down=null;return}if(LM.shown&&pk(LM.pos,36)){showAndes();down=null;return}if(L('ser')&&pk(SER.headPos,40)){showSerpent();down=null;return}const evp=EVD.find(x=>x.shown&&pk(x.pos,20));if(evp){showEvid(evp);down=null;return}if(L('cima')&&pk(CO.pos,40)){showAgent();down=null;return}if(L('cima')&&pk(AO.pos,40)){showAuto();down=null;return}const fs=FO.shown&&scr(lv.copy(FO.pos));if(fs&&Math.hypot(fs[0]-e.clientX,fs[1]-e.clientY)<44){showFrontier()}else select(nearest(e.clientX,e.clientY,e.pointerType==='mouse'?20:32),false)}down=null}});
 el.addEventListener('pointercancel',e=>{ptrs.delete(e.pointerId);pinch=null;down=null});
 el.addEventListener('pointerleave',()=>{tip.hidden=true});
-el.addEventListener('wheel',e=>{e.preventDefault();G.dist=cl(G.dist*(1+e.deltaY*.001),30,440);lastI=performance.now()},{passive:false});
+el.addEventListener('wheel',e=>{e.preventDefault();const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?400:1);
+  if(e.ctrlKey||e.metaKey||e.altKey)G.dist=cl(G.dist*(1+dy*.001),30,440);else G.tgt.y=cl(G.tgt.y-dy*.06*G.dist/150,-200,20);lastI=performance.now();hideHint()},{passive:false});
+$('#zin').addEventListener('click',()=>{G.dist=cl(G.dist*.8,30,440);lastI=performance.now()});$('#zout').addEventListener('click',()=>{G.dist=cl(G.dist*1.25,30,440);lastI=performance.now()});
+let hintT=setTimeout(()=>hideHint(),12000);function hideHint(){const h=$('#hint');if(h&&!h.hidden){h.style.opacity=0;setTimeout(()=>h.hidden=true,700)}}
 el.addEventListener('contextmenu',e=>e.preventDefault());
 
 function resize(){W=innerWidth;H=innerHeight;renderer.setSize(W,H,false);camera.aspect=W/H;const dk=$('#dock').offsetHeight;document.documentElement.style.setProperty('--dock',dk+'px');camera.setViewOffset(W,H,0,dk*.45,W,H);camera.updateProjectionMatrix()}
@@ -1085,7 +1121,7 @@ function frame(now){
   const bellY=surfY+10;
   let maxL=1;for(const p of PEARLS)if(p.lvl>maxL)maxL=p.lvl;const pBase=bellY+22,aoAlt=pBase+(maxL-1)*5+9,coAlt=aoAlt+14;
   for(const n of N){const a=A[n.area],sw=a.core?[0,0]:sway(n.by,bellY,a.ph+n.strand*1.7,T);n.pos.set(n.bx+sw[0],n.by,n.bz+sw[1]);
-    n.vis=n.year<=curYear&&a.on;n.shown=n.vis&&typeOn[n.type]&&evOn[n.ev];const dim=iaMode&&!n.ai;
+    n.vis=n.year<=curYear&&a.on;n.shown=n.vis&&typeOn[n.type]&&evOn[n.ev]&&(L('menores')||n.peso>=3||n===sel);const dim=iaMode&&!n.ai;
     n.mesh.visible=n.shown;n.glow.visible=n.shown&&!dim;n.mesh.position.copy(n.pos);n.glow.position.copy(n.pos);n.mesh.rotation.set(T*.3,T*.4+n.bx,0);
     n.pulse=Math.max(0,(n.pulse||0)-dt*1.2);
     n.mesh.scale.setScalar(PS[n.peso]*(dim?.55:iaMode?1.3:1)*(1+n.pulse*1.4));
@@ -1105,7 +1141,7 @@ function frame(now){
   {let c=0;const yv=surfY+CTOP;while(c<RUNG.ys.length&&RUNG.ys[c]<=yv)c++;RUNG.l.geometry.setDrawRange(0,c*2);RUNG.l.visible=CORE.some(a=>a.on);
    CROWN.g.visible=CORE.some(a=>a.on);CROWN.g.position.set(0,bellY+8,0);CROWN.knot.rotation.set(T*.2,T*.35,0)}
   for(const p of P){
-    const vis=pulpoOn(p)&&p.arms.some(m=>m.n.vis)&&!(iaMode&&!p.ai);p.shown=vis;p.g.visible=vis;
+    const vis=L('pul')&&pulpoOn(p)&&p.arms.some(m=>m.n.vis)&&!(iaMode&&!p.ai);p.shown=vis;p.g.visible=vis;
     p.pos.set(p.bx+Math.sin(T*.23+p.ph)*5*MOT,p.by+Math.sin(T*.4+p.ph)*1.5*MOT,p.bz+Math.cos(T*.19+p.ph*1.3)*5*MOT);
     p.g.position.copy(p.pos);p.g.rotation.y=T*.3+p.ph;
     p.legs.forEach((l,k)=>{l.line.visible=vis;if(!vis)return;const pts=[];for(let j=0;j<8;j++){const r=1.2+j*.45,an=l.ang+T*.3+p.ph+Math.sin(T*1.6+j*.6+k)*.35;pts.push(V(p.pos.x+Math.cos(an)*r,p.pos.y-1.3-j*.55+Math.sin(T*1.3+k)*j*.06,p.pos.z+Math.sin(an)*r))}setPts(l.line,pts)});
@@ -1115,7 +1151,7 @@ function frame(now){
       m.dots.forEach((d,j)=>d.position.copy(c.getPoint((T*.18+j*.5+k*.21)%1)))});
   }
   for(const x of XE){
-    const sh=x=>x.kind==='p'?x.shown:x.shown,av=sh(x.s)&&sh(x.d)&&(!iaMode||x.ia);
+    const sh=x=>x.kind==='p'?x.shown:x.shown,av=(L('xe')||iaMode)&&sh(x.s)&&sh(x.d)&&(!iaMode||x.ia);
     x.line.visible=av;if(x.dots)x.dots.forEach(d=>d.visible=av);if(!av)continue;
     const a=x.s.pos,b=x.d.pos,lift=x.ia?14:5;
     const mid=V((a.x+b.x)/2*(x.ia?.6:1),Math.max(a.y,b.y)+lift+Math.sin(T*.7+x.i)*2,(a.z+b.z)/2*(x.ia?.6:1));
@@ -1123,7 +1159,7 @@ function frame(now){
     x.line.material.opacity=x.ia?(iaMode?1:.7):.5;
     if(x.dots)x.dots.forEach((d,j)=>d.position.copy(c.getPoint((T*.22+j*.5+x.i*.13)%1)))}
   // pulpo de la frontera
-  {const on=curYear>=2024&&typeOn.cv;FO.shown=on;FO.g.visible=on;
+  {const on=L('cima')&&curYear>=2024&&typeOn.cv;FO.shown=on;FO.g.visible=on;
    const th=T*.07,ent=Math.max(0,1-(T-FO.launch)/3.2),drop=ent*ent*70,walkY=bellY+6;
    FO.pos.set(Math.cos(th)*36,walkY+9+Math.sin(T*2.2)*.6+drop,Math.sin(th)*36);
    FO.g.position.copy(FO.pos);FO.shell.rotation.y=T*.45;FO.halo.rotation.z=T*.9;
@@ -1147,17 +1183,17 @@ function frame(now){
    else{const a=T*.06;goal=V(Math.cos(a)*30,aoAlt+(on?Math.sin(T*2.4)*.7:-2),Math.sin(a)*30)}
    animOcto(AO,goal,AUTO.tied,.05);AO.radar.visible=on;AO.radar.rotation.z=T*1.8;AO.g.scale.setScalar(on?1:.85);
    const t='Pulpo autómata · '+(on?AUTO.phase.toLowerCase():'apagado');if(AO.lb.textContent!==t)AO.lb.textContent=t;
-   place(AO.lb,lv.set(AO.pos.x,AO.pos.y+6.5,AO.pos.z),true,'',100)}
+   AO.g.visible=L('cima');place(AO.lb,lv.set(AO.pos.x,AO.pos.y+6.5,AO.pos.z),L('cima'),'',100)}
   {let goal;
    if(AG.target){const p=AG.target.pos;goal=V(p.x*.9,p.y+11,p.z*.9)}
    else{const a=-T*.04;goal=V(Math.cos(a)*14,coAlt+Math.sin(T*.9),Math.sin(a)*14)}
    animOcto(CO,goal,AG.tied,.045);
    const t='Pulpo con consigna'+(AG.running?' · trabajando':'');if(CO.lb.textContent!==t)CO.lb.textContent=t;
-   place(CO.lb,lv.set(CO.pos.x,CO.pos.y+6.5,CO.pos.z),true,'',100)}
-  for(const z of SEAS){const on=A.ia.on&&z.a<=curYear;z.g.visible=on;if(!on)continue;z.g.rotation.y=T*.04;
+   CO.g.visible=L('cima');place(CO.lb,lv.set(CO.pos.x,CO.pos.y+6.5,CO.pos.z),L('cima'),'',100)}
+  for(const z of SEAS){const on=(L('nuc')||iaMode)&&A.ia.on&&z.a<=curYear;z.g.visible=on;if(!on)continue;z.g.rotation.y=T*.04;
     z.cyl.material.opacity=SOP[z.kind]*(iaMode?2.2:1)*(z.kind==='invierno'?.8+.2*Math.sin(T*1.5):1)}
   // calamar del mocap
-  {const vis=MOC.filter(n=>n.shown);SQ.shown=vis.length>1;SQ.g.visible=SQ.shown;SQ.route.visible=SQ.shown;
+  {const vis=L('rutas')?MOC.filter(n=>n.shown):[];SQ.shown=vis.length>1;SQ.g.visible=SQ.shown;SQ.route.visible=SQ.shown;
    if(SQ.shown){const cv=new THREE.CatmullRomCurve3(vis.map(n=>V(n.pos.x*1.04,n.pos.y+2.2,n.pos.z*1.04)));setPts(SQ.route,cv.getPoints(239));
      SQ.u+=dt/Math.max(24,vis.length*2.4);if(SQ.u>1)SQ.u=0;
      const uu=cl(SQ.u,.001,.998),p=cv.getPointAt(uu),tg=cv.getTangentAt(uu);SQ.pos.copy(p);SQ.g.position.copy(p);SQ.g.lookAt(p.x+tg.x,p.y+tg.y,p.z+tg.z);
@@ -1168,7 +1204,7 @@ function frame(now){
      if(best!==SQ.stop){SQ.stop=best;best.pulse=1}
      const t='Calamar del mocap · '+String(best.name).replace(/\s*\(.*?\)\s*/g,' ').trim()+' · '+yLbl(best.year);if(SQ.lb.textContent!==t)SQ.lb.textContent=t}
    place(SQ.lb,lv.set(SQ.pos.x,SQ.pos.y+4.5,SQ.pos.z),SQ.shown,'',98)}
-  {const vis=AND.filter(n=>n.shown);LM.shown=vis.length>1;LM.g.visible=LM.shown;LM.route.visible=LM.shown;
+  {const vis=L('rutas')?AND.filter(n=>n.shown):[];LM.shown=vis.length>1;LM.g.visible=LM.shown;LM.route.visible=LM.shown;
    if(LM.shown){const cv=new THREE.CatmullRomCurve3(vis.map(n=>V(n.pos.x*1.07,n.pos.y-2,n.pos.z*1.07)));setPts(LM.route,cv.getPoints(239));
      LM.u+=dt/Math.max(26,vis.length*2.6);if(LM.u>1)LM.u=0;
      const uu=cl(LM.u,.001,.998),p=cv.getPointAt(uu),tg=cv.getTangentAt(uu);LM.pos.copy(p);LM.g.position.copy(p);LM.g.lookAt(p.x+tg.x,p.y+tg.y,p.z+tg.z);
@@ -1178,14 +1214,14 @@ function frame(now){
      const t='Lobo marino · '+String(best.name).replace(/\s*\(.*?\)\s*/g,' ').trim()+' · '+yLbl(best.year);if(LM.lb.textContent!==t)LM.lb.textContent=t}
    place(LM.lb,lv.set(LM.pos.x,LM.pos.y+6,LM.pos.z),LM.shown,'',TOUR.on&&TOUR.follow===LM?99.5:97)}
   // serpiente de la evidencia
-  {const yH=surfY+12,NS=SER.NS,m=new THREE.Matrix4(),q=new THREE.Quaternion(),sc=V(1,1,1),up=V(0,1,0);let prev=null;
+  {const SON=L('ser');SER.body.visible=SON;SER.fins.visible=SON;SER.head.visible=SON;const yH=surfY+12,NS=SER.NS,m=new THREE.Matrix4(),q=new THREE.Quaternion(),sc=V(1,1,1),up=V(0,1,0);let prev=null;
    for(let i=0;i<NS;i++){const t=i/(NS-1),y=SER.yT+(yH-SER.yT)*t,p=SER.P(y,T);p.y+=Math.pow(Math.max(0,(t-.9)/.1),2)*7;
      const rad=.3+.85*Math.min(1,t*4)*(t>.93?1-(t-.93)*4:1);sc.set(rad,rad,rad);m.compose(p,q,sc);SER.body.setMatrixAt(i,m);
      if(i%11===0&&i/11<SER.NF){const f=i/11;const qq=new THREE.Quaternion();m.compose(V(p.x,p.y+rad*1.1,p.z),qq,V(rad*.8,rad*.8,rad*.8));SER.fins.setMatrixAt(f,m)}
      if(i===NS-1){SER.headPos.copy(p);if(prev){SER.head.position.copy(p);SER.head.lookAt(p.clone().add(p.clone().sub(prev)))}}prev=p}
    SER.body.instanceMatrix.needsUpdate=true;SER.fins.instanceMatrix.needsUpdate=true;SER.pos.copy(SER.headPos);
-   place(SER.lb,lv.set(SER.headPos.x,SER.headPos.y+5,SER.headPos.z),true,'',98);
-   for(const e of EVD){const on=e.year<=curYear;e.shown=on;e.m.visible=on;e.gl.visible=on;
+   place(SER.lb,lv.set(SER.headPos.x,SER.headPos.y+5,SER.headPos.z),SON,'',98);
+   for(const e of EVD){const on=SON&&e.year<=curYear;e.shown=on;e.m.visible=on;e.gl.visible=on;
      if(on){e.pos.copy(SER.P(e.by,T,2.2));e.m.position.copy(e.pos);e.gl.position.copy(e.pos);e.m.rotation.y=T*.7}
      const hl=selEv===e;
      for(const t of e.th){const n=byId[t.id],vis=on&&n&&n.shown;t.line.visible=!!vis;if(!vis)continue;t.line.material.opacity=hl?.95:.14;
@@ -1200,17 +1236,17 @@ function frame(now){
    DOL.tail.rotation.x=Math.sin(T*6)*.4;place(DOL.lb,lv.set(DOL.pos.x,DOL.pos.y+4,DOL.pos.z),true,'',99);
    if(TOUR.node)place(TOUR.lb,lv.set(TOUR.node.pos.x,TOUR.node.pos.y+4.5,TOUR.node.pos.z),true,'',99);else place(TOUR.lb,lv,false)}
   else{place(DOL.lb,lv,false);place(TOUR.lb,lv,false)}
-  for(const p of PEARLS){p.pos.set(Math.cos(p.ang+T*.04)*p.rad,pBase+(p.lvl-1)*5+p.hy+Math.sin(T+p.ang)*.6,Math.sin(p.ang+T*.04)*p.rad);p.g.position.copy(p.pos);p.g.rotation.y=T*.5;
+  for(const p of PEARLS){p.g.visible=L('cima');p.pos.set(Math.cos(p.ang+T*.04)*p.rad,pBase+(p.lvl-1)*5+p.hy+Math.sin(T+p.ang)*.6,Math.sin(p.ang+T*.04)*p.rad);p.g.position.copy(p.pos);p.g.rotation.y=T*.5;
     for(const t of p.threads){const n=byId[t.id],q=n?(n.shown?n.pos:null):(PMAP.get(t.id)||{}).pos,show=!!q&&(p.recent||selPearl===p);t.line.visible=show;if(!show)continue;
       const c=new THREE.QuadraticBezierCurve3(p.pos.clone(),V((p.pos.x+q.x)/2,(p.pos.y+q.y)/2+6,(p.pos.z+q.z)/2),q.clone());setPts(t.line,c.getPoints(23))}
-    place(p.lb,lv.set(p.pos.x,p.pos.y+3.4,p.pos.z),true,'',p.au?64:72)}
+    place(p.lb,lv.set(p.pos.x,p.pos.y+3.4,p.pos.z),L('cima'),'',p.au?64:72)}
   const sp=snowG.attributes.position;for(let i=0;i<SN;i++){let y=sp.getY(i)+dt*.6*MOT;if(y>25)y=-185;sp.setY(i,y)}sp.needsUpdate=true;
   if(sel){ring.position.copy(sel.pos);ring.visible=!!sel.shown;ring.material.rotation=T*.6}
   const sx=Math.sin(az),cz=-Math.cos(az);
   for(const a of AREAS){if(a.core){const y=bellY-5-a.hk*8,an=y*HW+a.hph;place(a.lb,lv.set(Math.cos(an)*HR,y,Math.sin(an)*HR),a.on,'t',96)}else place(a.lb,lv.set(a.cx,bellY+a.br+2,a.cz),a.on,'',90)}
   for(const p of P)place(p.lb,lv.set(p.pos.x,p.pos.y+3.4,p.pos.z),p.shown,'',60);
   for(const t of TICKS)place(t.el,lv.set(-sx*17,t.y,-cz*17),t.yr<=curYear,'tl',40);
-  for(const z of SEAS)place(z.lb,lv.set(sx*15.5,z.ym,cz*15.5),A.ia.on&&z.a<=curYear&&(z.kind!=='deshielo'||iaMode),'t',55);
+  for(const z of SEAS)place(z.lb,lv.set(sx*15.5,z.ym,cz*15.5),(L('nuc')||iaMode)&&A.ia.on&&z.a<=curYear&&(z.kind!=='deshielo'||iaMode),'t',55);
   flushLabels();
   renderer.render(scene,camera);requestAnimationFrame(frame)}
 requestAnimationFrame(frame);

@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 6.6.0 · 2026-12-09
+
+- Capas de detalle: la página empieza en la capa 1 (medusas de las áreas, núcleo de IA e hitos principales, sin pulpos ni rutas) y con los botones «Capas» se suman la capa 2 (todas las tecnologías, calamar y lobo marino), la 3 (serpiente, pulpos dorados y conexiones) y la 4 (la cima y las estaciones de la IA). Cada capa avisa qué agregó y limita cuántas etiquetas se muestran a la vez; el tour, las escenas y los enlaces suben de capa solos cuando lo necesitan.
+- Ratón: la rueda sube y baja en el tiempo; Ctrl + rueda (o los nuevos botones + y −) acercan; clic derecho y arrastrar también sube y baja. Una ayuda breve lo explica al abrir la página.
+- Calculadora de Villarreal fiel al § 6 «Movimiento al alzar un fardo» (pp. 26-28): fórmula general con carga Q, V² = 2g·A·(K − Q)/(P + Q), y h = A·K/P sin carga; trabajo del impulso en kilográmetros; botón con su ejemplo (Lambert: h = 0,65 m y P = 65 kg dan 42 kilográmetros).
+
 ## 6.5.0 · 2026-12-09
 
 - Ruta andina y peruana con un lobo marino (como el calamar del mocap): 14 nodos nuevos verificados en esta búsqueda (13 con fuente A) que van de Viault en Morococha (1889) y Vergara Lope en México (1890) a Villarreal (1919), la expedición de Barcroft, la expedición peruana a La Oroya (1927), «La enfermedad de los Andes» de Monge (1928), las mediciones de Hurtado (1928), la tesis de Cervelli sobre el esfuerzo en la altura (1931), el Instituto de Biología Andina, el Instituto de Investigaciones de la Altura (1961), el capítulo de Hurtado en el Handbook of Physiology (1964), México 1968, Frisancho y colaboradores (1973), Kiyamu y colaboradores (2015) y el Laboratorio de Ciencias del Movimiento de la UPC.
