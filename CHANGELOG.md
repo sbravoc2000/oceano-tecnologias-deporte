@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 6.12.0 — 2026-12-10
+
+### Escamas de evidencia más fáciles de tocar
+
+- Al tocar una escama ahora siempre se abre su ficha. El radio de selección crece con el tamaño aparente de la escama, así que funciona también de cerca, y se elige la escama más cercana al toque.
+- Las escamas del mismo año ya no se encimaban en el mismo punto: se separan a lo largo del cuerpo de la serpiente.
+- Tocar el cuerpo de la serpiente abre la evidencia más cercana a ese tramo.
+- Al pasar el puntero sobre una escama aparece su tema, título y año, y el cursor cambia a mano.
+- Escamas algo más grandes.
+
 ## 6.11.0 · 2026-12-09
 
 - Navegación con ratón para entrar al océano: la rueda vuelve a acercar, ahora hacia el punto donde apunta el ratón y hasta muy cerca (distancia mínima 5 en lugar de 30); doble clic lleva a ese punto o a la tecnología más cercana; clic derecho, clic central o Mayús + arrastrar desplazan en todas las direcciones; Mayús + rueda sube y baja en el tiempo. Se anula el menú contextual del clic derecho sobre el océano.

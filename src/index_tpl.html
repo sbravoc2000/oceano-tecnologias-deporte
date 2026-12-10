@@ -528,7 +528,8 @@ const DOL=(()=>{const g=new THREE.Group(),C=new THREE.Color('#9cc9ea');
 // serpiente de la evidencia: posicionamientos, consensos y metaanálisis sobre lo que hace avanzar al deporte
 const TEMAC={'Fuerza':'#ffd166','Velocidad (VBT)':'#ff9f6b','Potencia y salto':'#ffb3d1','Sprint':'#ff7a7a','Resistencia':'#7fe0ff','Prevención y retorno':'#8dffb1','Nutrición y salud':'#d0ff7a','Monitoreo y recuperación':'#b9a2ff','IA aplicada':'#e0c8ff','Salud mental':'#ffc6e8'};
 const EVD=(DATA.evid||[]).map(e=>Object.assign({},e,{kind:'e',by:yOf(e.year),pos:V(0,0,0),col:new THREE.Color(TEMAC[e.tema]||'#ffe1a0'),shown:false}));
-const EVBY={};EVD.forEach(e=>EVBY[e.id]=e);
+const EVBY={};EVD.forEach(e=>EVBY[e.id]=e);{const cnt={};EVD.forEach(e=>{const k=cnt[e.year]=(cnt[e.year]||0)+1;e.by+=(k-1)*1.8})}
+if(/[?&]debug/.test(location.search))window.__OC={EVD,get SER(){return SER},scr:p=>scr(p.clone()),get sel(){return sel},get selEv(){return selEv}};
 const SER=(()=>{const RS=96,yT=Math.min(...EVD.map(e=>e.by),-60)-12,NS=420,C=new THREE.Color('#2fd6a8');
   const mat=new THREE.MeshPhongMaterial({color:0xffffff,emissive:new THREE.Color('#0d3a30'),shininess:90});
   const body=new THREE.InstancedMesh(new THREE.SphereGeometry(1,12,9),mat,NS);body.frustumCulled=false;
@@ -540,11 +541,11 @@ const SER=(()=>{const RS=96,yT=Math.min(...EVD.map(e=>e.by),-60)-12,NS=420,C=new
   const hornG=new THREE.ConeGeometry(.35,2.6,8),h1=new THREE.Mesh(hornG,finM),h2=new THREE.Mesh(hornG,finM);h1.position.set(1,1.9,-.6);h1.rotation.set(-.6,0,-.35);h2.position.set(-1,1.9,-.6);h2.rotation.set(-.6,0,.35);
   const eg=new THREE.SphereGeometry(.4,10,8),em=new THREE.MeshBasicMaterial({color:0xfff3a0}),e1=new THREE.Mesh(eg,em),e2=new THREE.Mesh(eg,em);e1.position.set(1.5,.7,1.6);e2.position.set(-1.5,.7,1.6);
   head.add(skull,jaw,h1,h2,e1,e2,glow(C,22,.5));scene.add(head);
-  const scaleG=new THREE.OctahedronGeometry(1.9);
+  const scaleG=new THREE.OctahedronGeometry(2.4);
   EVD.forEach(e=>{e.m=new THREE.Mesh(scaleG,new THREE.MeshPhongMaterial({color:e.col,emissive:e.col.clone().multiplyScalar(.35),shininess:120,transparent:true,opacity:e.ev==='A'?1:.82}));e.gl=glow(e.col,10,.7);scene.add(e.m,e.gl);
     e.th=e.techs.map(id=>({id,line:mkLine(20,fade(e.col,20,.9,.25),.16)}))});
   const P=(y,T,o)=>{const an=(y-yT)*2*Math.PI*1.6/95+.9,r=RS+Math.sin(y*.35-T*1.6)*3+(o||0);return o===undefined?V(Math.cos(an)*r,y+Math.sin(y*.5-T*1.2)*1.2,Math.sin(an)*r):V(Math.cos(an)*r,y+Math.sin(y*.5-T*1.2)*1.2,Math.sin(an)*r)};
-  return{body,fins,head,NS,NF,yT,P,headPos:V(0,0,0),pos:V(0,0,0),lb:null}})();
+  return{body,fins,head,NS,NF,yT,P,bp:[],headPos:V(0,0,0),pos:V(0,0,0),lb:null}})();
 function launchFO(){FO.launch=T}
 
 // nieve marina
@@ -1122,7 +1123,12 @@ slider.addEventListener('input',()=>{setPlay(false);setTime(slider.value/1000)})
 const el=renderer.domElement;el.style.touchAction='none';
 const ptrs=new Map();let down=null,pinch=null;
 function nearest(x,y,tol){let best=null,bd=tol;for(const it of ALL){if(!it.shown)continue;lv.copy(it.pos);const s=scr(lv);if(!s)continue;const d=Math.hypot(s[0]-x,s[1]-y);if(d<bd){bd=d;best=it}}return best}
-function hover(x,y){const it=nearest(x,y,16);el.style.cursor=it?'pointer':'';if(!it){tip.hidden=true;return}tip.innerHTML=`${esc(it.name)} <em>${esc(fmt(it.year,it.approx))}</em>`;tip.hidden=false;tip.style.transform=`translate(${Math.min(x+14,W-290)}px,${y+14}px)`}
+function pickEv(x,y){if(!L('ser'))return null;let best=null,bs=1;const f=H/(2*Math.tan(camera.fov*Math.PI/360));
+  for(const e of EVD){if(!e.shown)continue;const q=scr(lv.copy(e.pos));if(!q)continue;const r=Math.max(18,2.6*f/camera.position.distanceTo(e.pos)),d=Math.hypot(q[0]-x,q[1]-y)/r;if(d<bs){bs=d;best=e}}return best}
+function pickBody(x,y){if(!L('ser'))return null;let bp=null,bd=22;for(const p of SER.bp){if(!p)continue;const q=scr(lv.copy(p));if(!q)continue;const d=Math.hypot(q[0]-x,q[1]-y);if(d<bd){bd=d;bp=p}}
+  if(!bp)return null;let be=null,dd=1e9;for(const e of EVD){if(!e.shown)continue;const d=e.pos.distanceToSquared(bp);if(d<dd){dd=d;be=e}}return be||'serpiente'}
+function hover(x,y){const ev=pickEv(x,y)||(()=>{const b=pickBody(x,y);return b&&b!=='serpiente'?b:null})();if(ev){el.style.cursor='pointer';tip.innerHTML=`<span style="color:${TEMAC[ev.tema]}">${esc(ev.tema)}</span> · ${esc(ev.name)} <em>${ev.year}</em>`;tip.hidden=false;tip.style.transform=`translate(${Math.min(x+14,W-290)}px,${y+14}px)`;return}
+  const it=nearest(x,y,16);el.style.cursor=it?'pointer':'';if(!it){tip.hidden=true;return}tip.innerHTML=`${esc(it.name)} <em>${esc(fmt(it.year,it.approx))}</em>`;tip.hidden=false;tip.style.transform=`translate(${Math.min(x+14,W-290)}px,${y+14}px)`}
 const MIND=5,RC=new THREE.Raycaster(),_nd=new THREE.Vector2(),_pl=new THREE.Plane(),_dir=V(0,0,0),_hit=V(0,0,0);
 function clampTgt(){G.tgt.y=cl(G.tgt.y,-200,45);const r=Math.hypot(G.tgt.x,G.tgt.z);if(r>170){G.tgt.x*=170/r;G.tgt.z*=170/r}}
 function rayPoint(cx,cy){const r=el.getBoundingClientRect();_nd.set((cx-r.left)/r.width*2-1,-(cy-r.top)/r.height*2+1);RC.setFromCamera(_nd,camera);camera.getWorldDirection(_dir);_pl.setFromNormalAndCoplanarPoint(_dir,tgt);return RC.ray.intersectPlane(_pl,_hit)?_hit.clone():null}
@@ -1139,7 +1145,7 @@ el.addEventListener('pointermove',e=>{const p=ptrs.get(e.pointerId);if(!p){if(e.
   if(ptrs.size===2&&pinch){const[a,b]=[...ptrs.values()];const d=Math.hypot(a.x-b.x,a.y-b.y)||1,my=(a.y+b.y)/2;G.dist=cl(G.dist*pinch.d/d,MIND,440);G.tgt.y=cl(G.tgt.y+(my-pinch.y)*.35*G.dist/150,-200,20);pinch={d,y:my};return}
   if(down&&(down.btn===2||down.btn===1||down.shift)){panBy(dx,dy);return}
   G.az+=dx*.006;G.pol=cl(G.pol-dy*.005,.2,2.7)});
-el.addEventListener('pointerup',e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(down&&ptrs.size===0){if(down.moved<7){const pk=(o,t)=>{const q=o&&scr(lv.copy(o));return q&&Math.hypot(q[0]-e.clientX,q[1]-e.clientY)<t};const pr=PEARLS.find(p=>p.g.visible&&pk(p.pos,30));if(pr){selPearl=pr;showFicha(pr.inv);down=null;return}if(SQ.shown&&pk(SQ.pos,36)){showMocap();down=null;return}if(LM.shown&&pk(LM.pos,36)){showAndes();down=null;return}if(L('ser')&&pk(SER.headPos,40)){showSerpent();down=null;return}const evp=EVD.find(x=>x.shown&&pk(x.pos,20));if(evp){showEvid(evp);down=null;return}if(L('cima')&&pk(CO.pos,40)){showAgent();down=null;return}if(L('cima')&&pk(AO.pos,40)){showAuto();down=null;return}const fs=FO.shown&&scr(lv.copy(FO.pos));if(fs&&Math.hypot(fs[0]-e.clientX,fs[1]-e.clientY)<44){showFrontier()}else select(nearest(e.clientX,e.clientY,e.pointerType==='mouse'?20:32),false)}down=null}});
+el.addEventListener('pointerup',e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(down&&ptrs.size===0){if(down.moved<7){const pk=(o,t)=>{const q=o&&scr(lv.copy(o));return q&&Math.hypot(q[0]-e.clientX,q[1]-e.clientY)<t};const pr=PEARLS.find(p=>p.g.visible&&pk(p.pos,30));if(pr){selPearl=pr;showFicha(pr.inv);down=null;return}if(SQ.shown&&pk(SQ.pos,36)){showMocap();down=null;return}if(LM.shown&&pk(LM.pos,36)){showAndes();down=null;return}if(L('ser')&&pk(SER.headPos,40)){showSerpent();down=null;return}const evp=pickEv(e.clientX,e.clientY)||pickBody(e.clientX,e.clientY);if(evp){if(evp==='serpiente')showSerpent();else showEvid(evp);down=null;return}if(L('cima')&&pk(CO.pos,40)){showAgent();down=null;return}if(L('cima')&&pk(AO.pos,40)){showAuto();down=null;return}const fs=FO.shown&&scr(lv.copy(FO.pos));if(fs&&Math.hypot(fs[0]-e.clientX,fs[1]-e.clientY)<44){showFrontier()}else select(nearest(e.clientX,e.clientY,e.pointerType==='mouse'?20:32),false)}down=null}});
 el.addEventListener('pointercancel',e=>{ptrs.delete(e.pointerId);pinch=null;down=null});
 el.addEventListener('pointerleave',()=>{tip.hidden=true});
 el.addEventListener('wheel',e=>{e.preventDefault();const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?400:1);
@@ -1276,7 +1282,7 @@ function frame(now){
   // serpiente de la evidencia
   {const SON=L('ser');SER.body.visible=SON;SER.fins.visible=SON;SER.head.visible=SON;const yH=surfY+12,NS=SER.NS,m=new THREE.Matrix4(),q=new THREE.Quaternion(),sc=V(1,1,1),up=V(0,1,0);let prev=null;
    for(let i=0;i<NS;i++){const t=i/(NS-1),y=SER.yT+(yH-SER.yT)*t,p=SER.P(y,T);p.y+=Math.pow(Math.max(0,(t-.9)/.1),2)*7;
-     const rad=.3+.85*Math.min(1,t*4)*(t>.93?1-(t-.93)*4:1);sc.set(rad,rad,rad);m.compose(p,q,sc);SER.body.setMatrixAt(i,m);
+     const rad=.3+.85*Math.min(1,t*4)*(t>.93?1-(t-.93)*4:1);sc.set(rad,rad,rad);if(i%3===0)SER.bp[i/3]=p;m.compose(p,q,sc);SER.body.setMatrixAt(i,m);
      if(i%11===0&&i/11<SER.NF){const f=i/11;const qq=new THREE.Quaternion();m.compose(V(p.x,p.y+rad*1.1,p.z),qq,V(rad*.8,rad*.8,rad*.8));SER.fins.setMatrixAt(f,m)}
      if(i===NS-1){SER.headPos.copy(p);if(prev){SER.head.position.copy(p);SER.head.lookAt(p.clone().add(p.clone().sub(prev)))}}prev=p}
    SER.body.instanceMatrix.needsUpdate=true;SER.fins.instanceMatrix.needsUpdate=true;SER.pos.copy(SER.headPos);
