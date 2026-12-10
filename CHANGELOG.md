@@ -1,8 +1,6 @@
 # Historial de versiones
 
-## 6.12.0 — 2026-12-10
-
-### Escamas de evidencia más fáciles de tocar
+## 6.12.0 · 2026-12-10
 
 - Al tocar una escama ahora siempre se abre su ficha. El radio de selección crece con el tamaño aparente de la escama, así que funciona también de cerca, y se elige la escama más cercana al toque.
 - Las escamas del mismo año ya no se encimaban en el mismo punto: se separan a lo largo del cuerpo de la serpiente.
