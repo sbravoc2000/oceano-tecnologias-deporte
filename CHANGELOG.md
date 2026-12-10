@@ -1,5 +1,9 @@
 # Historial de versiones
 
+## 6.11.0 · 2026-12-09
+
+- Navegación con ratón para entrar al océano: la rueda vuelve a acercar, ahora hacia el punto donde apunta el ratón y hasta muy cerca (distancia mínima 5 en lugar de 30); doble clic lleva a ese punto o a la tecnología más cercana; clic derecho, clic central o Mayús + arrastrar desplazan en todas las direcciones; Mayús + rueda sube y baja en el tiempo. Se anula el menú contextual del clic derecho sobre el océano.
+
 ## 6.10.0 · 2026-12-09
 
 - El anillo de medusas se lee como el recorrido del deportista: cada medusa lleva su número (1 equipamiento, 2 imagen y cinemática, 3 cinética y fuerza, 4 fisiología, 5 wearables, 6 tracking, tiempo y arbitraje, 7 datos y analítica), flechas en el sentido del recorrido y una pregunta guía en el catálogo y en el tour (¿con qué compite?, ¿cómo se mueve?, ¿qué fuerza produce?…).

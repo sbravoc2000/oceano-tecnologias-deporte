@@ -50,7 +50,7 @@ a{color:var(--gold)}
 <div class="tip" id="tip" hidden></div>
 <div id="fps" hidden aria-hidden="true"></div>
 <div id="toast" hidden></div>
-<div id="hint" aria-hidden="true">Arrastra: girar · Rueda: subir o bajar en el tiempo · Ctrl + rueda, + o −: acercar · Clic derecho y arrastrar: subir o bajar</div>
+<div id="hint" aria-hidden="true">Arrastra: girar · Rueda: acercarte hacia donde apunta el ratón · Doble clic: entrar ahí · Clic derecho o Mayús + arrastrar: desplazarte · Mayús + rueda: subir o bajar en el tiempo</div>
 
 <style>
 .top{position:fixed;top:0;left:0;right:0;padding:12px clamp(14px,2vw,24px);pointer-events:none}
@@ -718,7 +718,7 @@ const TSTEPS=[
  {t:'El pulpo autómata',x:'Sobre la cima, el pulpo violeta analiza sin descanso: combina 8 tecnologías, siempre con IA, y registra las mejores como nodos superiores (cristales violetas, código AUT). Se enciende o se apaga con el botón «Autómata».',go:()=>({p:AO.pos.clone(),dist:120,follow:AO})},
  {t:'El pulpo con consigna',x:'Lo más alto es el pulpo turquesa: le das una misión y ata tres tentáculos obligatorios (evidencia, IA y sistema) más los que la invención necesite, y escribe una ficha de invención (perla dorada, código PUL). Tócalo o usa el botón «Pulpo con consigna».',go:()=>({p:CO.pos.clone(),dist:120,follow:CO})},
  {t:'El registro',x:'Todo lo inventado queda en «Registro»: se guarda en la base de datos y en tu navegador, y se puede exportar. Cada ficha se puede profundizar con Claude.',go:()=>({p:V(0,surfY+30,0),dist:175,pol:1.1})},
- {t:'Listo para explorar',x:'Arrastra para girar; con la rueda del ratón subes o bajas en el tiempo (también con clic derecho y arrastrando, o con ▲ ▼); Ctrl + rueda, + y − o el pellizco acercan; ▶ recorre la historia. Con «Capas» 1 a 4 eliges cuánto detalle ver. Vuelve a este recorrido con el botón «Tour del delfín».',go:()=>({p:V(0,cl(surfY-30,-185,-24),0),dist:base(),pol:1.18})}];
+ {t:'Listo para explorar',x:'Arrastra para girar; la rueda del ratón te acerca hacia donde apuntas y el doble clic te lleva dentro; con clic derecho (o Mayús) y arrastrando te desplazas hacia arriba, abajo y a los lados; Mayús + rueda o ▲ ▼ suben y bajan en el tiempo; ▶ recorre la historia. Con «Capas» 1 a 4 eliges cuánto detalle ver. Vuelve a este recorrido con el botón «Tour del delfín».',go:()=>({p:V(0,cl(surfY-30,-185,-24),0),dist:base(),pol:1.18})}];
 const ESS=[0,1,5,6,7,8,9,10,18];
 const TLEV={8:2,9:3,10:2,11:3,13:4,14:4,15:4,16:4,17:4};
 function tourGo(i){TOUR.i=cl(i,0,TOUR.seq.length-1);ensureLevel(TLEV[TOUR.seq[TOUR.i]]||1);setPlay(false);if(curS<1)setTime(1);const r=TSTEPS[TOUR.seq[TOUR.i]].go();
@@ -1123,20 +1123,28 @@ const el=renderer.domElement;el.style.touchAction='none';
 const ptrs=new Map();let down=null,pinch=null;
 function nearest(x,y,tol){let best=null,bd=tol;for(const it of ALL){if(!it.shown)continue;lv.copy(it.pos);const s=scr(lv);if(!s)continue;const d=Math.hypot(s[0]-x,s[1]-y);if(d<bd){bd=d;best=it}}return best}
 function hover(x,y){const it=nearest(x,y,16);el.style.cursor=it?'pointer':'';if(!it){tip.hidden=true;return}tip.innerHTML=`${esc(it.name)} <em>${esc(fmt(it.year,it.approx))}</em>`;tip.hidden=false;tip.style.transform=`translate(${Math.min(x+14,W-290)}px,${y+14}px)`}
+const MIND=5,RC=new THREE.Raycaster(),_nd=new THREE.Vector2(),_pl=new THREE.Plane(),_dir=V(0,0,0),_hit=V(0,0,0);
+function clampTgt(){G.tgt.y=cl(G.tgt.y,-200,45);const r=Math.hypot(G.tgt.x,G.tgt.z);if(r>170){G.tgt.x*=170/r;G.tgt.z*=170/r}}
+function rayPoint(cx,cy){const r=el.getBoundingClientRect();_nd.set((cx-r.left)/r.width*2-1,-(cy-r.top)/r.height*2+1);RC.setFromCamera(_nd,camera);camera.getWorldDirection(_dir);_pl.setFromNormalAndCoplanarPoint(_dir,tgt);return RC.ray.intersectPlane(_pl,_hit)?_hit.clone():null}
+function zoomAt(cx,cy,f){const nd=cl(G.dist*f,MIND,440),k=1-nd/G.dist,P=rayPoint(cx,cy);if(P)G.tgt.addScaledVector(P.sub(G.tgt),k);G.dist=nd;clampTgt();lastI=performance.now()}
+function panBy(dx,dy){const s_=G.dist*.0017,rt=V(0,0,0),up=V(0,0,0);camera.matrixWorld.extractBasis(rt,up,_dir);G.tgt.addScaledVector(rt,-dx*s_).addScaledVector(up,dy*s_);clampTgt()}
+el.addEventListener('dblclick',e=>{const P=rayPoint(e.clientX,e.clientY);const near=N.filter(n=>n.shown).map(n=>{const q=scr(lv.copy(n.pos));return q?[n,Math.hypot(q[0]-e.clientX,q[1]-e.clientY)]:null}).filter(x=>x&&x[1]<40).sort((a,b)=>a[1]-b[1])[0];
+  if(near)G.tgt.copy(near[0].pos);else if(P)G.tgt.copy(P);G.dist=cl(G.dist*.45,MIND,440);clampTgt();lastI=performance.now();hideHint()});
+el.addEventListener('contextmenu',e=>e.preventDefault());
 el.addEventListener('pointerdown',e=>{el.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});lastI=performance.now();tip.hidden=true;
   if(ptrs.size===1)down={moved:0,btn:e.button,shift:e.shiftKey};
   if(ptrs.size===2){const[a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),y:(a.y+b.y)/2};if(down)down.moved=99}});
 el.addEventListener('pointermove',e=>{const p=ptrs.get(e.pointerId);if(!p){if(e.pointerType==='mouse')hover(e.clientX,e.clientY);return}
   const dx=e.clientX-p.x,dy=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;lastI=performance.now();if(down)down.moved+=Math.abs(dx)+Math.abs(dy);
-  if(ptrs.size===2&&pinch){const[a,b]=[...ptrs.values()];const d=Math.hypot(a.x-b.x,a.y-b.y)||1,my=(a.y+b.y)/2;G.dist=cl(G.dist*pinch.d/d,30,440);G.tgt.y=cl(G.tgt.y+(my-pinch.y)*.35*G.dist/150,-200,20);pinch={d,y:my};return}
-  if(down&&(down.btn===2||down.shift)){G.tgt.y=cl(G.tgt.y+dy*.3*G.dist/150,-200,20);return}
+  if(ptrs.size===2&&pinch){const[a,b]=[...ptrs.values()];const d=Math.hypot(a.x-b.x,a.y-b.y)||1,my=(a.y+b.y)/2;G.dist=cl(G.dist*pinch.d/d,MIND,440);G.tgt.y=cl(G.tgt.y+(my-pinch.y)*.35*G.dist/150,-200,20);pinch={d,y:my};return}
+  if(down&&(down.btn===2||down.btn===1||down.shift)){panBy(dx,dy);return}
   G.az+=dx*.006;G.pol=cl(G.pol-dy*.005,.2,2.7)});
 el.addEventListener('pointerup',e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(down&&ptrs.size===0){if(down.moved<7){const pk=(o,t)=>{const q=o&&scr(lv.copy(o));return q&&Math.hypot(q[0]-e.clientX,q[1]-e.clientY)<t};const pr=PEARLS.find(p=>p.g.visible&&pk(p.pos,30));if(pr){selPearl=pr;showFicha(pr.inv);down=null;return}if(SQ.shown&&pk(SQ.pos,36)){showMocap();down=null;return}if(LM.shown&&pk(LM.pos,36)){showAndes();down=null;return}if(L('ser')&&pk(SER.headPos,40)){showSerpent();down=null;return}const evp=EVD.find(x=>x.shown&&pk(x.pos,20));if(evp){showEvid(evp);down=null;return}if(L('cima')&&pk(CO.pos,40)){showAgent();down=null;return}if(L('cima')&&pk(AO.pos,40)){showAuto();down=null;return}const fs=FO.shown&&scr(lv.copy(FO.pos));if(fs&&Math.hypot(fs[0]-e.clientX,fs[1]-e.clientY)<44){showFrontier()}else select(nearest(e.clientX,e.clientY,e.pointerType==='mouse'?20:32),false)}down=null}});
 el.addEventListener('pointercancel',e=>{ptrs.delete(e.pointerId);pinch=null;down=null});
 el.addEventListener('pointerleave',()=>{tip.hidden=true});
 el.addEventListener('wheel',e=>{e.preventDefault();const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?400:1);
-  if(e.ctrlKey||e.metaKey||e.altKey)G.dist=cl(G.dist*(1+dy*.001),30,440);else G.tgt.y=cl(G.tgt.y-dy*.06*G.dist/150,-200,20);lastI=performance.now();hideHint()},{passive:false});
-$('#zin').addEventListener('click',()=>{G.dist=cl(G.dist*.8,30,440);lastI=performance.now()});$('#zout').addEventListener('click',()=>{G.dist=cl(G.dist*1.25,30,440);lastI=performance.now()});
+  if(e.shiftKey){G.tgt.y=cl(G.tgt.y-(dy||e.deltaX)*.06*G.dist/150,-200,45);lastI=performance.now()}else zoomAt(e.clientX,e.clientY,1+cl(dy,-120,120)*.0013);hideHint()},{passive:false});
+$('#zin').addEventListener('click',()=>{G.dist=cl(G.dist*.8,MIND,440);lastI=performance.now()});$('#zout').addEventListener('click',()=>{G.dist=cl(G.dist*1.25,MIND,440);lastI=performance.now()});
 let hintT=setTimeout(()=>hideHint(),12000);function hideHint(){const h=$('#hint');if(h&&!h.hidden){h.style.opacity=0;setTimeout(()=>h.hidden=true,700)}}
 el.addEventListener('contextmenu',e=>e.preventDefault());
 
