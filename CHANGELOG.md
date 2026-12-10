@@ -4,7 +4,7 @@
 
 - Nueva relación «Habilita» (se apoya en / habilita a): une cada tecnología del deporte con la tecnología base que la hace posible, sea un sensor (MEMS, galgas, piezorresistivos, CMOS), electrónica (microprocesador, BLE, baterías), una señal o un método matemático (Nyquist, Kalman, FFT, Butterworth) o la IA (redes convolucionales, Transformer, aprendizaje automático). Son 162 conexiones (incluidas las revisadas a mano) generadas por reglas de componente, solo con habilitantes anteriores a la tecnología, como máximo 4 por nodo, con descartes revisados a mano (por ejemplo, el calzado con cámara de aire o la Kinect, que no usaba redes convolucionales). La lista completa queda en `datos/conexiones_habilitantes.csv` para revisión.
 - Vínculos revisados a mano para los balones conectados: Trionda y Al Rihla se apoyan en el acelerómetro MEMS, el muestreo de Nyquist y el VAR; Trionda converge con el fuera de juego semiautomático de 2026.
-- Al seleccionar una tecnología se dibujan en dorado sus conexiones habilitantes y aparecen sus nodos vecinos aunque la capa actual los oculte. Pasan de 679 a 842 conexiones; los nodos del deporte sin ninguna conexión con otra área bajan de 294 a 221 de 344.
+- Al seleccionar una tecnología se dibujan en dorado sus conexiones habilitantes y aparecen sus nodos vecinos aunque la capa actual los oculte. Pasan de 679 a 842 conexiones; los nodos del deporte sin ninguna conexión con otra área bajan de 273 a 221 de 344.
 
 ## 6.7.0 · 2026-12-09
 
