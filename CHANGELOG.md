@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 6.7.0 · 2026-12-09
+
+- Pulpo con consigna con tentáculos con función: ya no ata siempre 8 nodos. Ata tres tentáculos obligatorios, cada uno de un color: uno a la evidencia (una escama de la serpiente), uno a la IA y uno al software, hardware, sensor o sistema. Después suma solo los adicionales que la invención necesite, que pueden ser ninguno o pasar de 8 (máximo 12). En reposo muestra sus tres tentáculos.
+- Claude recibe dos herramientas nuevas (buscar y atar evidencia) y un rol en cada atadura; el modo local también busca primero la evidencia, la IA y el sistema.
+- La ficha agrupa los tentáculos por función (evidencia, IA, sistema, adicionales) y la evidencia abre su escama. El pulpo autómata sigue con 8.
+
 ## 6.6.0 · 2026-12-09
 
 - Capas de detalle: la página empieza en la capa 1 (medusas de las áreas, núcleo de IA e hitos principales, sin pulpos ni rutas) y con los botones «Capas» se suman la capa 2 (todas las tecnologías, calamar y lobo marino), la 3 (serpiente, pulpos dorados y conexiones) y la 4 (la cima y las estaciones de la IA). Cada capa avisa qué agregó y limita cuántas etiquetas se muestran a la vez; el tour, las escenas y los enlaces suben de capa solos cuando lo necesitan.

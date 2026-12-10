@@ -465,12 +465,16 @@ function mkOcto(col,emi,extra){const g=new THREE.Group(),C=new THREE.Color(col);
   const eyeG=new THREE.SphereGeometry(.5,12,10),eyeM=new THREE.MeshBasicMaterial({color:0x10202a});const e1=new THREE.Mesh(eyeG,eyeM),e2=new THREE.Mesh(eyeG,eyeM);e1.position.set(2.3,.5,1);e2.position.set(2.3,.5,-1);
   g.add(head,e1,e2,...extra);scene.add(g);
   const legs=Array.from({length:8},(_,k)=>({k,line:mkLine(16,fade(C,16,1,.4),1),foot:V(0,40,0)}));
-  return{g,head,legs,pos:V(0,60,0),shown:true,lb:null}}
+  return{g,head,legs,C,nLegs:8,pos:V(0,60,0),shown:true,lb:null}}
 const radar=new THREE.Mesh(new THREE.CircleGeometry(9,32,0,.9),new THREE.MeshBasicMaterial({color:0xc9a8ff,transparent:true,opacity:.22,side:THREE.DoubleSide,depthWrite:false,blending:THREE.AdditiveBlending}));radar.rotation.x=-Math.PI/2;radar.position.y=-1.5;
 const radarRing=new THREE.Mesh(new THREE.TorusGeometry(9,.12,6,64),new THREE.MeshBasicMaterial({color:0xc9a8ff,transparent:true,opacity:.6,blending:THREE.AdditiveBlending,depthWrite:false}));radarRing.rotation.x=Math.PI/2;radarRing.position.y=-1.5;
 const AO=mkOcto('#e2ccff','#4a2a7a',[glow(IAC,22,.55),radar,radarRing]);AO.radar=radar;
 // pulpo con consigna: flota más arriba y solo trabaja cuando recibe una misión
 const CO=mkOcto('#a8f4e8','#1d5a55',[glow(new THREE.Color('#9ff3e6'),22,.5),sprite(ringT,GOLD,11,.7)]);
+// tentáculos con función: evidencia, IA y sistema (obligatorios) y los adicionales que la invención necesite
+const MAXT=12,ROLES={evidencia:'Evidencia',ia:'IA',sistema:'Software, hardware, sensor o sistema',extra:'Adicional'},ROLEC={evidencia:'#8dffd8',ia:'#d9b8ff',sistema:'#9fd6ff',extra:'#a8f4e8'};
+CO.legs.forEach((l,i)=>{scene.remove(l.line);l.line.geometry.dispose();l.line=mkLine(16,fade(new THREE.Color(ROLEC[['evidencia','ia','sistema'][i]||'extra']),16,1,.4),1)});CO.nLegs=3;
+function legsFor(O,n){while(O.legs.length<n){const k=O.legs.length;O.legs.push({k,line:mkLine(16,fade(O.C,16,1,.4),1),foot:O.pos.clone()})}O.nLegs=n}
 // perlas: cada invención inscrita es un nodo superior atado a sus nodos
 const PEARLS=[],PMAP=new Map(),pearlGeo=new THREE.SphereGeometry(2.2,24,16),crystalGeo=new THREE.OctahedronGeometry(2.3);
 // calamar del mocap: nada por el linaje de la captura de movimiento, del Hombre de Vitruvio a OpenCap
@@ -692,7 +696,7 @@ const TSTEPS=[
  {t:'Primaveras e inviernos de la IA',x:'Los anillos alrededor del núcleo marcan la historia de la IA: primaveras de optimismo y dos inviernos de recortes (1974-1980 y 1987-1993), hasta la gran primavera actual desde 2012.',go:()=>({p:V(0,yOf(1980),0),dist:95,pol:1.25})},
  {t:'El pulpo de la frontera',x:'En la cima camina el faro de cristal: siembra las tecnologías de 2024-2026. El botón «Lo más nuevo» las muestra.',go:()=>({p:FO.pos.clone(),dist:115,follow:FO})},
  {t:'El pulpo autómata',x:'Sobre la cima, el pulpo violeta analiza sin descanso: combina 8 tecnologías, siempre con IA, y registra las mejores como nodos superiores (cristales violetas, código AUT). Se enciende o se apaga con el botón «Autómata».',go:()=>({p:AO.pos.clone(),dist:120,follow:AO})},
- {t:'El pulpo con consigna',x:'Lo más alto es el pulpo turquesa: le das una misión y busca, ata 8 nodos y escribe una ficha de invención (perla dorada, código PUL). Tócalo o usa el botón «Pulpo con consigna».',go:()=>({p:CO.pos.clone(),dist:120,follow:CO})},
+ {t:'El pulpo con consigna',x:'Lo más alto es el pulpo turquesa: le das una misión y ata tres tentáculos obligatorios (evidencia, IA y sistema) más los que la invención necesite, y escribe una ficha de invención (perla dorada, código PUL). Tócalo o usa el botón «Pulpo con consigna».',go:()=>({p:CO.pos.clone(),dist:120,follow:CO})},
  {t:'El registro',x:'Todo lo inventado queda en «Registro»: se guarda en la base de datos y en tu navegador, y se puede exportar. Cada ficha se puede profundizar con Claude.',go:()=>({p:V(0,surfY+30,0),dist:175,pol:1.1})},
  {t:'Listo para explorar',x:'Arrastra para girar; con la rueda del ratón subes o bajas en el tiempo (también con clic derecho y arrastrando, o con ▲ ▼); Ctrl + rueda, + y − o el pellizco acercan; ▶ recorre la historia. Con «Capas» 1 a 4 eliges cuánto detalle ver. Vuelve a este recorrido con el botón «Tour del delfín».',go:()=>({p:V(0,cl(surfY-30,-185,-24),0),dist:base(),pol:1.18})}];
 const ESS=[0,1,5,6,7,8,9,10,18];
@@ -741,15 +745,27 @@ function buscar(q,k=10){const toks=expand(q);return ALL.map(n=>{const h=hayOf(n)
 function agLog(html){AG.log.push(html);const ul=$('#aglog');if(ul){const li=document.createElement('li');li.innerHTML=html;ul.appendChild(li);ul.scrollTop=1e6}}
 function setStatus(t){AG.status=t;const e=$('#agst');if(e)e.textContent=t}
 function updBtns(){const g=$('#aggo'),s=$('#agstop');if(g)g.disabled=AG.running;if(s)s.disabled=!AG.running}
-async function tie(n,aporte){
-  if(AG.tied.length>=8)throw new Error('Ya hay 8 nodos atados.');
+const isSis=n=>n.kind==='n'&&(['el','wb','se'].includes(n.area)||n.type==='pr'||n.type==='pt');
+const isIAn=n=>n.kind==='n'&&(n.ai||n.area==='ia');
+const rolesOK=()=>['evidencia','ia','sistema'].every(r=>AG.tied.some(t=>t.rol===r));
+function tieStatus(){const f=r=>AG.tied.some(t=>t.rol===r)?'✓':'pendiente';const x=AG.tied.filter(t=>t.rol==='extra').length;return `Tentáculos: ${AG.tied.length} · evidencia ${f('evidencia')} · IA ${f('ia')} · sistema ${f('sistema')}${x?` · ${x} adicional${x>1?'es':''}`:''}`}
+const evBrief=e=>({id:e.id,nombre:e.name,anio:e.year,tema:e.tema,tipo:e.tipo,evidencia:e.ev,avance:e.avance,referencia:e.ref,tecnologias:e.techs.map(t=>byId[t]?byId[t].name:t)});
+function buscarEv(q,k=6){const toks=expand(q);return EVD.map(e=>{const h=norm(e.name+' '+e.short+' '+e.tema+' '+e.tipo+' '+e.avance+' '+e.techs.map(t=>byId[t]?byId[t].name:'').join(' '));let s=0;for(const t of toks){if(t.length<3)continue;if(h.includes(t))s+=t.length>5?2:1}if(s)s+=e.ev==='A'?.5:0;return{e,s}}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,k).map(x=>x.e)}
+async function tie(n,aporte,rol){
+  rol=ROLES[rol]?rol:'extra';
+  if(AG.tied.length>=MAXT)throw new Error(`Ya hay ${MAXT} tentáculos atados.`);
   if(AG.tied.some(t=>t.n===n))throw new Error('Ese nodo ya está atado.');
-  if(n.kind==='n'&&!A[n.area].on)toggleArea(n.area,true);
+  if(rol!=='extra'&&AG.tied.some(t=>t.rol===rol))rol='extra';
+  if(rol==='evidencia'&&n.kind!=='e')throw new Error('El tentáculo de evidencia va a una escama de la serpiente: usa atar_evidencia.');
+  if(n.kind==='e'&&rol!=='evidencia')rol='evidencia';
+  if(rol==='ia'&&!isIAn(n))throw new Error('Ese nodo no usa IA: elige otro para el tentáculo de IA.');
+  if(rol==='sistema'&&!isSis(n))throw new Error('Ese nodo no es software, hardware, sensor ni sistema.');
+  if(n.kind==='n'&&!A[n.area].on)toggleArea(n.area,true);if(n.kind==='e')ensureLevel(3);
   AG.target=n;agLog(`Va hacia <b>${esc(n.name)}</b>`);await wait(1200);
-  AG.tied.push({n,aporte:String(aporte||'')});n.pulse=1;
-  agLog(`Ata el tentáculo ${AG.tied.length}: <b>${esc(n.name)}</b> (${n.year})${aporte?' · '+esc(aporte):''}`);
-  setStatus(`Tentáculos atados: ${AG.tied.length} de 8`);
-  return{atados:AG.tied.length,restantes:8-AG.tied.length}}
+  AG.tied.push({n,aporte:String(aporte||''),rol});n.pulse=1;
+  agLog(`Tentáculo de ${ROLES[rol].toLowerCase()}: <b>${esc(n.name)}</b> (${n.year})${aporte?' · '+esc(aporte):''}`);
+  setStatus(tieStatus());
+  return{atados:AG.tied.length,faltan:['evidencia','ia','sistema'].filter(r=>!AG.tied.some(t=>t.rol===r)),maximo:MAXT}}
 const TOOLS=[
  {name:'buscar_nodos',description:'Busca tecnologías del océano por palabras clave en español (por ejemplo "presión plantar", "plataforma de fuerza", "IMU", "aprendizaje automático"). Devuelve hasta 10 nodos con id, nombre, año, área, evidencia y descripción.',
   inputSchema:{type:'object',properties:{consulta:{type:'string'}},required:['consulta']},
@@ -758,11 +774,17 @@ const TOOLS=[
   inputSchema:{type:'object',properties:{id:{type:'string'}},required:['id']},
   execute:async(inp)=>{const n=byId[String(inp.id)];if(!n)throw new Error('No existe ese id');AG.target=n;agLog(`Examina <b>${esc(n.name)}</b>`);await wait(600);
     return Object.assign(brief(n),{referencia:n.ref,conexiones:(adj[n.id]||[]).slice(0,12).map(c=>({tipo:c.k,id:c.o,nodo:byId[c.o].name}))})}},
- {name:'atar_nodo',description:'Ata un tentáculo del pulpo a un nodo por su id (máximo 8 nodos). En "aporte" di qué toma la invención de ese nodo.',
+ {name:'buscar_evidencia',description:'Busca en la serpiente de la evidencia (posicionamientos del ACSM, la NSCA y el COI, y metaanálisis) los documentos que respaldan un objetivo deportivo. Devuelve hasta 6 con id, tema, avance para el deporte y tecnologías relacionadas.',
+  inputSchema:{type:'object',properties:{consulta:{type:'string'}},required:['consulta']},
+  execute:async(inp)=>{const q=String(inp.consulta||'');agLog(`Busca evidencia: «${esc(q)}»`);ensureLevel(3);const r=buscarEv(q,6);if(r[0])AG.target=r[0];await wait(500);return r.map(evBrief)}},
+ {name:'atar_evidencia',description:'Ata el tentáculo de evidencia a una escama de la serpiente por su id. Obligatorio y único. En "aporte" di qué respalda ese documento.',
   inputSchema:{type:'object',properties:{id:{type:'string'},aporte:{type:'string'}},required:['id','aporte']},
-  execute:async(inp)=>{const n=byId[String(inp.id)];if(!n)throw new Error('No existe ese id');return tie(n,inp.aporte)}}];
+  execute:async(inp)=>{const e=EVBY[String(inp.id)];if(!e)throw new Error('No existe esa evidencia');return tie(e,inp.aporte,'evidencia')}},
+ {name:'atar_nodo',description:'Ata un tentáculo a un nodo por su id. "rol" es "ia" (una tecnología que usa IA; obligatorio y único), "sistema" (el software, hardware, sensor o sistema que la hace funcionar; obligatorio y único) o "extra" (cualquier otro nodo que la invención de verdad necesite). Máximo 12 tentáculos en total. En "aporte" di qué toma la invención de ese nodo.',
+  inputSchema:{type:'object',properties:{id:{type:'string'},rol:{type:'string',enum:['ia','sistema','extra']},aporte:{type:'string'}},required:['id','rol','aporte']},
+  execute:async(inp)=>{const n=byId[String(inp.id)];if(!n)throw new Error('No existe ese id');return tie(n,inp.aporte,inp.rol)}}];
 const AREAS_TXT=()=>AREAS.map(a=>a.name+' ('+a.strands.join(', ')+')').join('; ');
-const FORMAT=`{"titulo":"nombre corto y memorable","resumen":"2-3 frases","problema":"qué problema resuelve","propuesta":"cómo funciona","nodos":[{"id":"id del nodo","aporte":"qué aporta"}],"arquitectura":{"hardware":["..."],"software":["..."],"datos":["..."]},"variables":["variables que mide"],"validacion":"protocolo frente a patrón de oro y estadística","aplicaciones":["usos en deporte"],"riesgos":["riesgo y mitigación"],"trl":2,"proximos_pasos":["..."],"preguntas":["preguntas de investigación"]}`;
+const FORMAT=`{"titulo":"nombre corto y memorable","resumen":"2-3 frases","problema":"qué problema resuelve","propuesta":"cómo funciona","nodos":[{"id":"id del nodo o de la evidencia","rol":"evidencia | ia | sistema | extra","aporte":"qué aporta"}],"arquitectura":{"hardware":["..."],"software":["..."],"datos":["..."]},"variables":["variables que mide"],"validacion":"protocolo frente a patrón de oro y estadística","aplicaciones":["usos en deporte"],"riesgos":["riesgo y mitigación"],"trl":2,"proximos_pasos":["..."],"preguntas":["preguntas de investigación"]}`;
 const CTX='Lo usa un fisioterapeuta e investigador en ciencias del movimiento que dirige un laboratorio con plataformas de fuerza AMTI, captura óptica Qualisys y sensores inerciales, y que desarrolla herramientas propias de análisis de huella plantar.';
 function missionPrompt(m){return `Eres el «pulpo autómata» del Océano de tecnologías del deporte: un mapa 3D de ${ALL.length} tecnologías del deporte (medusas por área, tentáculos = linajes en el tiempo). ${CTX}
 
@@ -771,31 +793,35 @@ Consigna: «${m}»
 Áreas del océano: ${AREAS_TXT()}; además hay pulpos de convergencia.
 
 Procedimiento:
-1. Explora con buscar_nodos usando al menos 4 consultas distintas y examina con ver_nodo los nodos más prometedores.
-2. Ata EXACTAMENTE 8 nodos con atar_nodo, de al menos 4 áreas distintas, priorizando evidencia A, y di en «aporte» qué toma la invención de cada uno.
-3. Inventa UNA aplicación nueva, concreta y factible, que combine esos 8 nodos para cumplir la consigna.
+1. Explora con buscar_nodos (al menos 3 consultas distintas) y examina con ver_nodo los nodos más prometedores.
+2. Ata los tres tentáculos obligatorios, uno de cada uno: (a) con buscar_evidencia y atar_evidencia, el documento de evidencia aplicada que respalda el objetivo deportivo; (b) con atar_nodo y rol "ia", la tecnología de IA; (c) con atar_nodo y rol "sistema", el software, hardware, sensor o sistema que hará funcionar la invención.
+3. Suma con atar_nodo y rol "extra" solo los nodos adicionales que la invención de verdad necesite: pueden ser ninguno o varios, y el total puede pasar de 8 si hace falta (máximo 12). No ates nodos de relleno. Prioriza evidencia A y di en «aporte» qué toma la invención de cada uno.
+4. Inventa UNA aplicación nueva, concreta y factible, que combine esos tentáculos para cumplir la consigna.
 
 Tu mensaje final debe ser SOLO un objeto JSON en español con esta forma:
 ${FORMAT}
 No inventes datos de los nodos: usa solo lo que devuelven las herramientas.`}
 function fichaPrompt(m){return `Eres el «pulpo autómata» del Océano de tecnologías del deporte. ${CTX}
 Consigna: «${m}»
-El pulpo ató estos 8 nodos (JSON): ${JSON.stringify(AG.tied.map(t=>brief(t.n)))}
+El pulpo ató estos tentáculos (JSON; «rol» dice su función): ${JSON.stringify(AG.tied.map(t=>Object.assign({rol:t.rol},t.n.kind==='e'?evBrief(t.n):brief(t.n))))}
 Inventa UNA aplicación nueva, concreta y factible, que los combine para cumplir la consigna. Responde SOLO con un objeto JSON en español con esta forma:
 ${FORMAT}`}
 async function localExplore(m){
   const toks=norm(m).split(/[^a-z0-9]+/),concepts=[];
   for(const t of toks)for(const k in SYN)if(((t.length>3&&k.startsWith(t.slice(0,6)))||t.startsWith(k))&&!concepts.includes(k))concepts.push(k);
   const qs=concepts.length?concepts.map(k=>SYN[k].join(' ')):expand(m).filter(t=>t.length>3);
-  const res=[];for(const q of qs){if(AG.tied.length>=8)break;agLog(`Busca: «${esc(q)}»`);setStatus('Explorando el océano (modo local)…');const r=buscar(q,6);if(r[0])AG.target=r[0];res.push(r);await wait(400)}
-  for(let round=0;round<3&&AG.tied.length<8;round++)for(const r of res){if(AG.tied.length>=8)break;const n=r.find(x=>!AG.tied.some(t=>t.n===x));if(n)await tie(n,'')}
-  for(const n of N.filter(n=>n.ev==='A'&&n.year>=2015)){if(AG.tied.length>=8)break;if(!AG.tied.some(t=>t.n===n))await tie(n,'')}}
+  const res=[];for(const q of qs.slice(0,5)){agLog(`Busca: «${esc(q)}»`);setStatus('Explorando el océano (modo local)…');const r=buscar(q,8);if(r[0])AG.target=r[0];res.push(r);await wait(400)}
+  const pool=[...new Set(res.flat().concat(buscar(m,12)))],free=n=>n&&!AG.tied.some(t=>t.n===n),has=r=>AG.tied.some(t=>t.rol===r);
+  if(!has('evidencia')){agLog(`Busca evidencia: «${esc(m.slice(0,60))}»`);const e=buscarEv(m,3).find(free)||EVD.filter(x=>x.ev==='A').find(free);if(e)await tie(e,'','evidencia')}
+  if(!has('ia')){const n=pool.find(x=>isIAn(x)&&free(x))||N.filter(x=>x.ai&&x.ev==='A'&&free(x)).sort((a,b)=>b.year-a.year)[0];if(n)await tie(n,'','ia')}
+  if(!has('sistema')){const n=pool.find(x=>isSis(x)&&free(x))||N.filter(x=>isSis(x)&&x.ev==='A'&&free(x)).sort((a,b)=>b.year-a.year)[0];if(n)await tie(n,'','sistema')}
+  let extra=0;for(const r of res){if(AG.tied.length>=MAXT||extra>=4)break;const n=r.find(free);if(n){await tie(n,'','extra');extra++}}}
 function localFicha(m){const ns=AG.tied.map(t=>t.n);return{titulo:'Propuesta preliminar: '+m.split(/[.;:]/)[0].slice(0,70),
-  resumen:'Ficha generada sin IA a partir de los 8 nodos que el pulpo ató por coincidencia de palabras clave. Es un punto de partida: profundízala con Claude cuando esté disponible.',
-  problema:m,propuesta:'Combinar: '+ns.map(n=>n.name).join('; ')+'.',nodos:AG.tied.map(t=>({id:t.n.id,aporte:t.n.desc})),
-  arquitectura:{hardware:ns.filter(n=>n.type==='pr').map(n=>n.name),software:ns.filter(n=>n.ai).map(n=>n.name),datos:['Variables de cada nodo atado']},
+  resumen:'Ficha generada sin IA a partir de los tentáculos que el pulpo ató por coincidencia de palabras clave: uno a la evidencia, uno a la IA, uno al sistema y los adicionales que encontró. Es un punto de partida: profundízala con Claude cuando esté disponible.',
+  problema:m,propuesta:'Combinar: '+ns.map(n=>n.name).join('; ')+'.',nodos:AG.tied.map(t=>({id:t.n.id,rol:t.rol,aporte:t.n.kind==='e'?t.n.avance:t.n.desc})),
+  arquitectura:{hardware:ns.filter(n=>n.type==='pr'||(n.kind==='n'&&isSis(n))).map(n=>n.name),software:ns.filter(n=>n.ai).map(n=>n.name),datos:['Variables de cada nodo atado']},
   variables:[],validacion:'Comparar contra el patrón de oro del área (por ejemplo, plataforma de fuerza de laboratorio) con ICC, SEM y Bland-Altman.',
-  aplicaciones:[],riesgos:['Selección por palabras clave: revisar la pertinencia de cada nodo.'],trl:1,proximos_pasos:['Revisar los 8 nodos','Profundizar con Claude'],preguntas:[]}}
+  aplicaciones:[],riesgos:['Selección por palabras clave: revisar la pertinencia de cada nodo.'],trl:1,proximos_pasos:['Revisar los tentáculos','Profundizar con Claude'],preguntas:[]}}
 function nextCode(pre){const y=new Date().getFullYear(),re=new RegExp('^'+pre+'-(\\d{4})-(\\d{3,4})$');let mx=0;for(const i of INV){const r=re.exec(String(i.codigo||i.id));if(r&&+r[1]===y)mx=Math.max(mx,+r[2])}return `${pre}-${y}-${String(mx+1).padStart(pre==='AUT'?4:3,'0')}`}
 // ---------- registro persistente: base de datos del artefacto + copia en este navegador + exportación
 const LS_KEY='oceano.inventos.v1',LS_AUTO='oceano.autonomo',LS_DAY='oceano.autonomo.dia';
@@ -822,8 +848,8 @@ async function exportReg(note){const data=JSON.stringify({exportado:new Date().t
   try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download=name;document.body.appendChild(a);a.click();a.remove();note('Registro descargado: '+name)}catch(e){note('No se pudo descargar el registro.')}}
 async function saveInv(f,motor){
   f=f&&typeof f==='object'?f:{};const code=nextCode('PUL');const fn=Array.isArray(f.nodos)?f.nodos:[];
-  let nodos=AG.tied.map(t=>{const m=fn.find(x=>String(x&&x.id)===t.n.id);return{id:t.n.id,nombre:t.n.name,aporte:String((m&&m.aporte)||t.aporte||'')}});
-  if(!nodos.length)nodos=fn.filter(x=>x&&byId[String(x.id)]).slice(0,8).map(x=>({id:String(x.id),nombre:byId[String(x.id)].name,aporte:String(x.aporte||'')}));
+  let nodos=AG.tied.map(t=>{const m=fn.find(x=>String(x&&x.id)===t.n.id);return{id:t.n.id,nombre:t.n.name,rol:t.rol,aporte:String((m&&m.aporte)||t.aporte||'')}});
+  if(!nodos.length)nodos=fn.filter(x=>x&&(byId[String(x.id)]||EVBY[String(x.id)])).slice(0,MAXT).map(x=>{const o=byId[String(x.id)]||EVBY[String(x.id)];return{id:String(x.id),nombre:o.name,rol:ROLES[x.rol]?x.rol:(o.kind==='e'?'evidencia':'extra'),aporte:String(x.aporte||'')}});
   const ar=f.arquitectura&&typeof f.arquitectura==='object'?f.arquitectura:{};
   const doc={codigo:code,titulo:String(f.titulo||'Invención sin título').slice(0,160),consigna:AG.mission,resumen:String(f.resumen||''),problema:String(f.problema||''),propuesta:String(f.propuesta||''),nodos,
     arquitectura:{hardware:arr(ar.hardware),software:arr(ar.software),datos:arr(ar.datos)},variables:arr(f.variables),validacion:String(f.validacion||''),aplicaciones:arr(f.aplicaciones),riesgos:arr(f.riesgos),
@@ -839,7 +865,7 @@ async function runMission(){
     const lim=SAMPLE?await SAMPLE.limits().catch(()=>null):null;
     if(SAMPLE&&lim&&lim.tools){AG.ctl=new AbortController();setStatus('Esperando a Claude (la primera vez pide permiso)…');
       f=await SAMPLE.json(missionPrompt(m),{tools:TOOLS,signal:AG.ctl.signal,modelTier:'default'});motor='Claude';
-      if(AG.tied.length<8){agLog('Completa los tentáculos que faltan.');await localExplore(m)}}
+      if(!rolesOK()){agLog('Completa los tentáculos obligatorios que faltan.');await localExplore(m)}}
     else{await localExplore(m);
       if(SAMPLE){AG.ctl=new AbortController();setStatus('Claude redacta la ficha…');f=await SAMPLE.json(fichaPrompt(m),{signal:AG.ctl.signal,cache:false});motor='Claude'}
       else f=localFicha(m)}
@@ -848,7 +874,7 @@ async function runMission(){
     if(c==='cancelled'){setStatus('Detenido.');AG.running=false;AG.idle=true;AG.target=null;updBtns();return}
     if(['not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed'].includes(c))SAMPLE=null;
     agLog('Claude no respondió ('+esc(c||(e&&e.message)||'error')+'); el pulpo sigue en modo local.');
-    if(AG.tied.length<8)await localExplore(m);f=localFicha(m);motor='local'}
+    if(!rolesOK())await localExplore(m);f=localFicha(m);motor='local'}
   setStatus('Inscribiendo la invención…');AG.target=null;
   const doc=await saveInv(f,motor);AG.running=false;AG.idle=true;updBtns();
   setStatus(`Invención inscrita: ${doc.codigo} · guardada en ${doc._where}`);
@@ -856,7 +882,7 @@ async function runMission(){
 function showAgent(){
   sel=null;ring.visible=false;card.className='card wide';
   card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:#a8f4e8">Pulpo con consigna · el más alto</div><h2>Lanzar un pulpo con consigna</h2>
-  <p>Escribe una misión. El pulpo baja desde lo más alto, explora el océano, ata 8 tecnologías y propone una invención que queda inscrita con su código PUL y su ficha.</p>
+  <p>Escribe una misión. El pulpo baja desde lo más alto, explora el océano y ata un tentáculo a la evidencia (una escama de la serpiente), otro a la IA y otro al software, hardware, sensor o sistema; luego suma solo los que la invención necesite, aunque pasen de 8 (máximo 12). Propone una invención que queda inscrita con su código PUL y su ficha.</p>
   <textarea id="agm" aria-label="Consigna"></textarea>
   <div class="row"><button class="act go" id="aggo">Lanzar pulpo</button><button class="act" id="agstop">Detener</button><button class="act" id="agdef">Consigna de ejemplo</button></div>
   <div class="status" id="agst"></div><ul class="log" id="aglog"></ul>
@@ -877,7 +903,7 @@ const strip=inv=>{const o=Object.assign({},inv);delete o.profundizaciones;delete
 function fichaMd(inv){const ar=inv.arquitectura||{},L=(t,a)=>a&&a.length?`\n## ${t}\n`+a.map(x=>'- '+x).join('\n')+'\n':'',P=(t,v)=>v?`\n## ${t}\n${v}\n`:'';
   return `# ${inv.codigo||inv.id} · ${inv.titulo||''}\n\nFecha: ${String(inv.creado||'').slice(0,10)} · Motor: ${inv.motor||''}${inv.trl?' · TRL '+inv.trl:''}\n\n${inv.resumen||''}\n`
    +P('Consigna',inv.consigna)+P('Problema',inv.problema)+P('Propuesta',inv.propuesta)
-   +L('Nodos atados',(inv.nodos||[]).map(x=>`${x.nombre||x.id} (${x.id})${x.aporte?': '+x.aporte:''}${byId[x.id]&&byId[x.id].ref?' — '+byId[x.id].ref:''}`))
+   +L('Tentáculos atados',(inv.nodos||[]).map(x=>{const o=byId[x.id]||EVBY[x.id];return `${x.rol&&ROLES[x.rol]?ROLES[x.rol]+': ':''}${x.nombre||x.id} (${x.id})${x.aporte?': '+x.aporte:''}${o&&o.ref?' — '+o.ref:''}`}))
    +L('Hardware',ar.hardware)+L('Software',ar.software)+L('Datos',ar.datos)+L('Variables',inv.variables)+P('Validación',inv.validacion)
    +L('Aplicaciones en el deporte',inv.aplicaciones)+L('Riesgos y mitigación',inv.riesgos)+L('Próximos pasos',inv.proximos_pasos)+L('Preguntas de investigación',inv.preguntas)
    +(inv.profundizaciones||[]).map((p,i)=>`\n## Profundización ${i+1} (${String(p.fecha||'').slice(0,10)})\n\n${p.texto||''}\n`).join('')}
@@ -887,7 +913,7 @@ function showFicha(inv){
   card.className='card';card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:var(--gold)">Hipótesis de diseño · ${esc(code)}</div><h2>${esc(inv.titulo||'')}</h2><p class="warn">Propuesta generada por ${inv.origen==='autonomo'?'combinación heurística (ponderación aleatoria y similitud con lo ya registrado)':'el pulpo con consigna'}; no evalúa novedad, patentabilidad ni validez. Requiere revisión humana, búsqueda de anterioridad y un plan de validación propio.</p>
   <div class="badges"><span class="badge">${esc(String(inv.creado||'').slice(0,10))}</span><span class="badge ia">${inv.origen==='autonomo'?'Pulpo autómata':'Consigna'} · nivel ${esc(inv.nivel||1)}</span><span class="badge">Motor: ${esc(inv.motor||'')}</span>${inv.trl?`<span class="badge">TRL ${esc(inv.trl)}</span>`:''}${inv.puntaje?`<span class="badge">Puntaje ${Math.round(inv.puntaje*100)}</span>`:''}${inv._pend?'<span class="badge C">Solo en este navegador</span>':''}</div>
   <p>${esc(inv.resumen||'')}</p>${txt('Consigna',inv.consigna)}${txt('Problema',inv.problema)}${txt('Propuesta',inv.propuesta)}
-  <div class="sec"><h4>Los 8 nodos atados</h4><ul>${(inv.nodos||[]).map(x=>`<li style="list-style:none;margin-left:-16px"><button ${byId[x.id]?`data-id="${esc(x.id)}"`:`data-inv="${esc(x.id)}"`}><span>${esc(byId[x.id]?areaName(byId[x.id]):'Nodo superior (invención)')}${x.aporte?' · '+esc(x.aporte):''}</span>${esc(x.nombre||x.id)}</button></li>`).join('')}</ul></div>
+  <div class="sec"><h4>Tentáculos atados (${(inv.nodos||[]).length})</h4><ul>${(inv.nodos||[]).slice().sort((a,b)=>['evidencia','ia','sistema','extra'].indexOf(a.rol||'extra')-['evidencia','ia','sistema','extra'].indexOf(b.rol||'extra')).map(x=>`<li style="list-style:none;margin-left:-16px"><button ${byId[x.id]?`data-id="${esc(x.id)}"`:EVBY[x.id]?`data-ev="${esc(x.id)}"`:`data-inv="${esc(x.id)}"`}><span>${x.rol&&ROLES[x.rol]?`<b style="color:${ROLEC[x.rol]}">${esc(ROLES[x.rol])}</b> · `:''}${esc(byId[x.id]?areaName(byId[x.id]):EVBY[x.id]?'Serpiente de la evidencia':'Nodo superior (invención)')}${x.aporte?' · '+esc(x.aporte):''}</span>${esc(x.nombre||x.id)}</button></li>`).join('')}</ul></div>
   ${lst('Hardware',ar.hardware)}${lst('Software',ar.software)}${lst('Datos',ar.datos)}${lst('Variables',inv.variables)}${txt('Validación',inv.validacion)}${lst('Aplicaciones en el deporte',inv.aplicaciones)}${lst('Riesgos y mitigación',inv.riesgos)}${lst('Próximos pasos',inv.proximos_pasos)}${lst('Preguntas de investigación',inv.preguntas)}
   ${(inv.profundizaciones||[]).map((p,i)=>`<div class="sec"><h4>Profundización ${i+1} · ${esc(String(p.fecha||'').slice(0,10))}</h4><pre>${esc(p.texto||'')}</pre></div>`).join('')}
   <div class="sec" id="deepbox" hidden><h4>Profundizando con Claude</h4><pre id="deepout"></pre></div>
@@ -902,7 +928,7 @@ async function downloadMd(inv){const n=$('#fnote'),dl=await cu('downloads'),name
   try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/markdown'}));a.download=name;document.body.appendChild(a);a.click();a.remove();n.textContent='Descarga lista: '+name}catch(e){n.textContent='La descarga no se completó; usa «Copiar ficha».'}}
 async function deepen(inv){
   if(!SAMPLE)return;const box=$('#deepbox'),out=$('#deepout'),b=$('#fdeep'),note=$('#fnote');box.hidden=false;b.disabled=true;out.textContent='Pensando… (puede tardar uno o dos minutos)';
-  const nodes=(inv.nodos||[]).map(x=>byId[x.id]).filter(Boolean).map(n=>Object.assign(brief(n),{referencia:n.ref}));
+  const nodes=(inv.nodos||[]).map(x=>byId[x.id]||EVBY[x.id]).filter(Boolean).map(n=>n.kind==='e'?evBrief(n):Object.assign(brief(n),{referencia:n.ref}));
   const prompt=`Eres ingeniero biomédico e investigador en biomecánica deportiva. Profundiza esta invención para que un equipo de fisioterapia, ingeniería y ciencias del deporte la desarrolle en un laboratorio con plataformas de fuerza AMTI, captura óptica Qualisys y sensores inerciales.
 
 Ficha (JSON):
@@ -934,7 +960,7 @@ function syncPearls(){
         glow(new THREE.Color(au?'#cdb4ff':'#ffe7b8'),au?9:12,.6),sprite(haloT,au?IAC:GOLD,au?6:7.5,.75));scene.add(g);
       p={k,g,au,threads:[],lb:mkLb('lp'+(au?' aut':''),k),pos:V(0,0,0)};PMAP.set(k,p)}
     p.inv=inv;p.lvl=Math.max(1,+inv.nivel||1);p.recent=!p.au||aut.indexOf(inv)<6;
-    const ids=(inv.nodos||[]).map(x=>String(x.id)).slice(0,8);if(p.threads.map(t=>t.id).join()!==ids.join()){p.threads.forEach(t=>{scene.remove(t.line);t.line.geometry.dispose()});p.threads=ids.map(id=>({id,line:mkLine(24,fade(p.au?IAC:GOLD,24,.85,.15),p.au?.45:.6)}))}}
+    const ids=(inv.nodos||[]).map(x=>String(x.id)).slice(0,MAXT);if(p.threads.map(t=>t.id).join()!==ids.join()){p.threads.forEach(t=>{scene.remove(t.line);t.line.geometry.dispose()});p.threads=ids.map(id=>({id,line:mkLine(24,fade(p.au?IAC:GOLD,24,.85,.15),p.au?.45:.6)}))}}
   PEARLS.length=0;const byL={};for(const p of PMAP.values()){PEARLS.push(p);const L=p.lvl;(byL[L]=byL[L]||[]).push(p)}
   for(const L in byL)byL[L].sort((a,b)=>a.k.localeCompare(b.k)).forEach((p,i)=>{p.ang=i*2.39996+(+L)*.7;p.rad=17+(i%4)*5;p.hy=(i%2)*1.6})}
 cu('sample').then(f=>{SAMPLE=f;refreshAgent()});
@@ -1102,7 +1128,8 @@ resize();G.dist=dist=base();setTime(1);
 let selPearl=null;
 function animOcto(O,goal,tied,spd){const dir=goal.clone().sub(O.pos);O.pos.lerp(goal,spd);O.g.position.copy(O.pos);
   if(dir.length()>.3){O.g.lookAt(O.pos.x+dir.x,O.pos.y,O.pos.z+dir.z);O.g.rotateY(-Math.PI/2)}
-  for(const l of O.legs){const tie=tied[l.k],ang=l.k/8*Math.PI*2+T*.2,rr=7+Math.sin(T*2+l.k)*1.5;
+  const nL=O.nLegs||8,gv=O.g.visible!==false;
+  for(const l of O.legs){l.line.visible=gv&&l.k<nL;if(!l.line.visible)continue;const tie=tied[l.k],ang=l.k/nL*Math.PI*2+T*.2,rr=7+Math.sin(T*2+l.k)*1.5;
     const free=V(O.pos.x+Math.cos(ang)*rr,O.pos.y-6+Math.sin(T*2.5+l.k*.8)*2,O.pos.z+Math.sin(ang)*rr);
     l.foot.lerp(tie?tie.n.pos:free,tie?.12:.3);const body=V(O.pos.x,O.pos.y-1.3,O.pos.z);
     const knee=tie?V((body.x+l.foot.x)/2,Math.max(body.y,l.foot.y)+5,(body.z+l.foot.z)/2):V(O.pos.x+Math.cos(ang)*4,O.pos.y-3,O.pos.z+Math.sin(ang)*4);
@@ -1181,15 +1208,16 @@ function frame(now){
   {const on=AUTO.on;let goal;
    if(on&&AUTO.target){const p=AUTO.target.pos;goal=V(p.x*.9,p.y+11,p.z*.9)}
    else{const a=T*.06;goal=V(Math.cos(a)*30,aoAlt+(on?Math.sin(T*2.4)*.7:-2),Math.sin(a)*30)}
-   animOcto(AO,goal,AUTO.tied,.05);AO.radar.visible=on;AO.radar.rotation.z=T*1.8;AO.g.scale.setScalar(on?1:.85);
+   AO.g.visible=L('cima');animOcto(AO,goal,AUTO.tied,.05);AO.radar.visible=on;AO.radar.rotation.z=T*1.8;AO.g.scale.setScalar(on?1:.85);
    const t='Pulpo autómata · '+(on?AUTO.phase.toLowerCase():'apagado');if(AO.lb.textContent!==t)AO.lb.textContent=t;
-   AO.g.visible=L('cima');place(AO.lb,lv.set(AO.pos.x,AO.pos.y+6.5,AO.pos.z),L('cima'),'',100)}
+   place(AO.lb,lv.set(AO.pos.x,AO.pos.y+6.5,AO.pos.z),L('cima'),'',100)}
   {let goal;
    if(AG.target){const p=AG.target.pos;goal=V(p.x*.9,p.y+11,p.z*.9)}
    else{const a=-T*.04;goal=V(Math.cos(a)*14,coAlt+Math.sin(T*.9),Math.sin(a)*14)}
-   animOcto(CO,goal,AG.tied,.045);
+   const ri={evidencia:0,ia:1,sistema:2},slots=[null,null,null];for(const t of AG.tied){if(t.rol in ri&&!slots[ri[t.rol]])slots[ri[t.rol]]=t;else slots.push(t)}
+   legsFor(CO,Math.max(3,slots.length));CO.g.visible=L('cima');animOcto(CO,goal,slots,.045);
    const t='Pulpo con consigna'+(AG.running?' · trabajando':'');if(CO.lb.textContent!==t)CO.lb.textContent=t;
-   CO.g.visible=L('cima');place(CO.lb,lv.set(CO.pos.x,CO.pos.y+6.5,CO.pos.z),L('cima'),'',100)}
+   place(CO.lb,lv.set(CO.pos.x,CO.pos.y+6.5,CO.pos.z),L('cima'),'',100)}
   for(const z of SEAS){const on=(L('nuc')||iaMode)&&A.ia.on&&z.a<=curYear;z.g.visible=on;if(!on)continue;z.g.rotation.y=T*.04;
     z.cyl.material.opacity=SOP[z.kind]*(iaMode?2.2:1)*(z.kind==='invierno'?.8+.2*Math.sin(T*1.5):1)}
   // calamar del mocap
@@ -1237,7 +1265,7 @@ function frame(now){
    if(TOUR.node)place(TOUR.lb,lv.set(TOUR.node.pos.x,TOUR.node.pos.y+4.5,TOUR.node.pos.z),true,'',99);else place(TOUR.lb,lv,false)}
   else{place(DOL.lb,lv,false);place(TOUR.lb,lv,false)}
   for(const p of PEARLS){p.g.visible=L('cima');p.pos.set(Math.cos(p.ang+T*.04)*p.rad,pBase+(p.lvl-1)*5+p.hy+Math.sin(T+p.ang)*.6,Math.sin(p.ang+T*.04)*p.rad);p.g.position.copy(p.pos);p.g.rotation.y=T*.5;
-    for(const t of p.threads){const n=byId[t.id],q=n?(n.shown?n.pos:null):(PMAP.get(t.id)||{}).pos,show=!!q&&(p.recent||selPearl===p);t.line.visible=show;if(!show)continue;
+    for(const t of p.threads){const n=byId[t.id]||EVBY[t.id],q=n?(n.shown?n.pos:null):(PMAP.get(t.id)||{}).pos,show=!!q&&(p.recent||selPearl===p);t.line.visible=show;if(!show)continue;
       const c=new THREE.QuadraticBezierCurve3(p.pos.clone(),V((p.pos.x+q.x)/2,(p.pos.y+q.y)/2+6,(p.pos.z+q.z)/2),q.clone());setPts(t.line,c.getPoints(23))}
     place(p.lb,lv.set(p.pos.x,p.pos.y+3.4,p.pos.z),L('cima'),'',p.au?64:72)}
   const sp=snowG.attributes.position;for(let i=0;i<SN;i++){let y=sp.getY(i)+dt*.6*MOT;if(y>25)y=-185;sp.setY(i,y)}sp.needsUpdate=true;
