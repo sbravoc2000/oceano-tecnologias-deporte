@@ -331,7 +331,7 @@ let presOn=false;$('#presbtn').addEventListener('click',()=>{presOn=!presOn;docu
   new MutationObserver(()=>{if(!card.hidden){if(!card.contains(document.activeElement)&&document.activeElement!==document.body)back=document.activeElement;const h=card.querySelector('h2');live.textContent=h?h.textContent:''}
     else if(back&&(card.contains(document.activeElement)||document.activeElement===document.body)){back.focus&&back.focus();back=null}}).observe(card,{attributes:true,attributeFilter:['hidden'],childList:true})}
 const GLOK=(()=>{try{const c=document.createElement('canvas');return !!(window.WebGLRenderingContext&&(c.getContext('webgl2')||c.getContext('webgl')))}catch(e){return false}})();
-const KL={'Evolución':['Antecesor en el linaje','Sucesor en el linaje'],'Convergencia':['Integra','Converge en'],'Impulso IA':['Impulsado por IA','Impulsa con IA'],'Transferencia':['Viene de','Transfiere a'],'Regulación':['Responde a','Provoca la norma']};
+const KL={'Evolución':['Antecesor en el linaje','Sucesor en el linaje'],'Convergencia':['Integra','Converge en'],'Impulso IA':['Impulsado por IA','Impulsa con IA'],'Transferencia':['Viene de','Transfiere a'],'Regulación':['Responde a','Provoca la norma'],'Habilita':['Se apoya en','Habilita a']};
 
 if(!window.THREE)noGL('No se pudo cargar el motor 3D (revisa la conexión y recarga la página).');
 else if(!GLOK)noGL('Este navegador o equipo no pudo iniciar el modo 3D (WebGL).');
@@ -429,8 +429,8 @@ const P=DATA.pulpos.map((d,i)=>{
 const ALL=N.concat(P);
 
 // aristas entre áreas
-const XE=DATA.edges.filter(e=>e.kind==='Impulso IA'||e.kind==='Transferencia'||e.kind==='Regulación').map((e,i)=>{
-  const ia=e.kind==='Impulso IA',col=ia?IAC:(e.kind==='Regulación'?new THREE.Color('#ff7a7a'):new THREE.Color('#bfe6f0'));
+const XE=DATA.edges.filter(e=>e.kind==='Impulso IA'||e.kind==='Transferencia'||e.kind==='Regulación'||e.kind==='Habilita').map((e,i)=>{
+  const ia=e.kind==='Impulso IA',col=ia?IAC:(e.kind==='Regulación'?new THREE.Color('#ff7a7a'):e.kind==='Habilita'?new THREE.Color('#ffd27a'):new THREE.Color('#bfe6f0'));
   const o={e,s:byId[e.src],d:byId[e.dst],ia,i,line:mkLine(28,fade(col,28,ia?.25:.15,ia?.95:.6),ia?.8:.55)};
   if(ia){o.dots=[sprite(glowT,IAC,2,.95),sprite(glowT,IAC,2,.95)];o.dots.forEach(s=>scene.add(s))}
   return o});
@@ -593,6 +593,7 @@ const ensureLevel=n=>{if(LEVEL<n)setLevel(n)};
 document.querySelectorAll('.lvl [data-lv]').forEach(b=>b.addEventListener('click',()=>setLevel(+b.dataset.lv)));
 setTimeout(()=>setLevel(LEVEL,true),0);
 const LBUD=[0,10,18,28,44];
+let SELP=null,SELN=new Set();
 // estado
 const typeOn={p:true,pt:true,pr:true,h:true,n:true,cv:true},evOn={A:true,B:true,C:true};
 let curS=1,curYear=2026,surfY=0,playing=false,sel=null,lastI=0,iaMode=false;
@@ -1147,8 +1148,9 @@ function frame(now){
   camera.position.set(tgt.x+dist*Math.sin(pol)*Math.cos(az),tgt.y+dist*Math.cos(pol),tgt.z+dist*Math.sin(pol)*Math.sin(az));camera.lookAt(tgt);
   const bellY=surfY+10;
   let maxL=1;for(const p of PEARLS)if(p.lvl>maxL)maxL=p.lvl;const pBase=bellY+22,aoAlt=pBase+(maxL-1)*5+9,coAlt=aoAlt+14;
+  if(sel!==SELP){SELP=sel;SELN=new Set(sel&&adj[sel.id]?adj[sel.id].map(c=>c.o):[])}
   for(const n of N){const a=A[n.area],sw=a.core?[0,0]:sway(n.by,bellY,a.ph+n.strand*1.7,T);n.pos.set(n.bx+sw[0],n.by,n.bz+sw[1]);
-    n.vis=n.year<=curYear&&a.on;n.shown=n.vis&&typeOn[n.type]&&evOn[n.ev]&&(L('menores')||n.peso>=3||n===sel);const dim=iaMode&&!n.ai;
+    n.vis=n.year<=curYear&&a.on;n.shown=n.vis&&typeOn[n.type]&&evOn[n.ev]&&(L('menores')||n.peso>=3||n===sel||SELN.has(n.id));const dim=iaMode&&!n.ai;
     n.mesh.visible=n.shown;n.glow.visible=n.shown&&!dim;n.mesh.position.copy(n.pos);n.glow.position.copy(n.pos);n.mesh.rotation.set(T*.3,T*.4+n.bx,0);
     n.pulse=Math.max(0,(n.pulse||0)-dt*1.2);
     n.mesh.scale.setScalar(PS[n.peso]*(dim?.55:iaMode?1.3:1)*(1+n.pulse*1.4));
@@ -1178,12 +1180,12 @@ function frame(now){
       m.dots.forEach((d,j)=>d.position.copy(c.getPoint((T*.18+j*.5+k*.21)%1)))});
   }
   for(const x of XE){
-    const sh=x=>x.kind==='p'?x.shown:x.shown,av=(L('xe')||iaMode)&&sh(x.s)&&sh(x.d)&&(!iaMode||x.ia);
+    const sh=x=>x.kind==='p'?x.shown:x.shown,hab=x.e.kind==='Habilita',av=(hab?(sel===x.s||sel===x.d):(L('xe')||iaMode||sel===x.s||sel===x.d))&&sh(x.s)&&sh(x.d)&&(hab||!iaMode||x.ia);
     x.line.visible=av;if(x.dots)x.dots.forEach(d=>d.visible=av);if(!av)continue;
     const a=x.s.pos,b=x.d.pos,lift=x.ia?14:5;
     const mid=V((a.x+b.x)/2*(x.ia?.6:1),Math.max(a.y,b.y)+lift+Math.sin(T*.7+x.i)*2,(a.z+b.z)/2*(x.ia?.6:1));
     const c=new THREE.QuadraticBezierCurve3(a.clone(),mid,b.clone());setPts(x.line,c.getPoints(27));
-    x.line.material.opacity=x.ia?(iaMode?1:.7):.5;
+    x.line.material.opacity=x.ia?(iaMode?1:.7):(sel===x.s||sel===x.d)?.95:.5;
     if(x.dots)x.dots.forEach((d,j)=>d.position.copy(c.getPoint((T*.22+j*.5+x.i*.13)%1)))}
   // pulpo de la frontera
   {const on=L('cima')&&curYear>=2024&&typeOn.cv;FO.shown=on;FO.g.visible=on;

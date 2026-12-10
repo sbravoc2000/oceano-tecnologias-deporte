@@ -51,6 +51,16 @@ inventos.sort(key=lambda i: i.get('creado', ''), reverse=True)
 with open('inventos/index.json', 'w', encoding='utf-8') as f:
     json.dump(inventos, f, ensure_ascii=False, indent=1)
 
+# Conexiones «Habilita» para revisión humana
+import csv  # noqa: E402
+_N = {n['id']: n for n in datos['nodes']}
+with open('datos/conexiones_habilitantes.csv', 'w', newline='', encoding='utf-8') as f:
+    w = csv.writer(f)
+    w.writerow(['habilitante_id', 'habilitante', 'anio_habilitante', 'tecnologia_id', 'tecnologia', 'anio', 'nota'])
+    for e in sorted((e for e in datos['edges'] if e['kind'] == 'Habilita'), key=lambda e: (_N[e['dst']]['area'], _N[e['dst']]['year'])):
+        a, b = _N[e['src']], _N[e['dst']]
+        w.writerow([a['id'], a['name'], a['year'], b['id'], b['name'], b['year'], e['note']])
+
 compacto = json.dumps(datos, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 with open('src/index_tpl.html', encoding='utf-8') as f:
     plantilla = f.read()

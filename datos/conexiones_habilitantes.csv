@@ -1,0 +1,163 @@
+habilitante_id,habilitante,anio_habilitante,tecnologia_id,tecnologia,anio,nota
+galga,Galga extensométrica,1938,jamar,Dinamómetro de mano Jamar,1954,Tecnología habilitante: Galga extensométrica
+wheatstone,Puente de Wheatstone,1843,jamar,Dinamómetro de mano Jamar,1954,Tecnología habilitante: Puente de Wheatstone
+galga,Galga extensométrica,1938,kistler,Plataforma piezoeléctrica comercial (Kistler),1969,Tecnología habilitante: Galga extensométrica
+wheatstone,Puente de Wheatstone,1843,kistler,Plataforma piezoeléctrica comercial (Kistler),1969,Tecnología habilitante: Puente de Wheatstone
+wheatstone,Puente de Wheatstone,1843,amti,Plataforma con galgas extensiométricas (AMTI),1976,Tecnología habilitante: Puente de Wheatstone
+fsr,Resistencia sensible a la fuerza (FSR),1977,emed,Plataformas y plantillas de presión (emed y pedar),1983,Tecnología habilitante: Sensor resistivo de fuerza
+piezores,Piezorresistividad del silicio (Smith),1954,emed,Plataformas y plantillas de presión (emed y pedar),1983,Tecnología habilitante: Piezorresistividad
+galga,Galga extensométrica,1938,biodex,Dinamómetro isocinético Biodex,1985,Tecnología habilitante: Galga extensométrica
+wheatstone,Puente de Wheatstone,1843,biodex,Dinamómetro isocinético Biodex,1985,Tecnología habilitante: Puente de Wheatstone
+wheatstone,Puente de Wheatstone,1843,srm,Potenciómetro de ciclismo (SRM),1986,Tecnología habilitante: Puente de Wheatstone
+fsr,Resistencia sensible a la fuerza (FSR),1977,fscan,F-Scan: presión dentro del zapato (Tekscan),1991,Tecnología habilitante: Sensor resistivo de fuerza
+piezores,Piezorresistividad del silicio (Smith),1954,fscan,F-Scan: presión dentro del zapato (Tekscan),1991,Tecnología habilitante: Piezorresistividad
+liion,Batería de ion de litio,1991,gymaware,GymAware,2004,Tecnología habilitante: Batería recargable
+fsr,Resistencia sensible a la fuerza (FSR),1977,opengo,Plantilla inalámbrica con presión y acelerómetro (OpenGo),2015,Tecnología habilitante: Sensor resistivo de fuerza
+piezores,Piezorresistividad del silicio (Smith),1954,opengo,Plantilla inalámbrica con presión y acelerómetro (OpenGo),2015,Tecnología habilitante: Piezorresistividad
+ble,Bluetooth de bajo consumo (4.0),2010,loadsol,Plantillas de fuerza inalámbricas (loadsol),2015,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,loadsol,Plantillas de fuerza inalámbricas (loadsol),2015,Tecnología habilitante: Batería recargable
+fsr,Resistencia sensible a la fuerza (FSR),1977,loadsol,Plantillas de fuerza inalámbricas (loadsol),2015,Tecnología habilitante: Sensor resistivo de fuerza
+piezores,Piezorresistividad del silicio (Smith),1954,loadsol,Plantillas de fuerza inalámbricas (loadsol),2015,Tecnología habilitante: Piezorresistividad
+ble,Bluetooth de bajo consumo (4.0),2010,hawkin,Hawkin Dynamics,2017,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,hawkin,Hawkin Dynamics,2017,Tecnología habilitante: Batería recargable
+aws,Computación en la nube (AWS),2006,hawkin,Hawkin Dynamics,2017,Tecnología habilitante: Computación en la nube
+www,World Wide Web,1991,hawkin,Hawkin Dynamics,2017,Tecnología habilitante: World Wide Web
+ble,Bluetooth de bajo consumo (4.0),2010,kinvent,Dinamómetros conectados,2018,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,kinvent,Dinamómetros conectados,2018,Tecnología habilitante: Batería recargable
+galga,Galga extensométrica,1938,kinvent,Dinamómetros conectados,2018,Tecnología habilitante: Galga extensométrica
+wheatstone,Puente de Wheatstone,1843,kinvent,Dinamómetros conectados,2018,Tecnología habilitante: Puente de Wheatstone
+piezores,Piezorresistividad del silicio (Smith),1954,velostat,Plantilla piezorresistiva de Velostat con BLE,2021,Tecnología habilitante: Piezorresistividad
+fsr,Resistencia sensible a la fuerza (FSR),1977,annplantar,Revisión: redes neuronales para presión plantar,2024,Tecnología habilitante: Sensor resistivo de fuerza
+piezores,Piezorresistividad del silicio (Smith),1954,annplantar,Revisión: redes neuronales para presión plantar,2024,Tecnología habilitante: Piezorresistividad
+fsr,Resistencia sensible a la fuerza (FSR),1977,forceinsole,Plantillas de fuerza de bajo costo con ESP32,2024,Tecnología habilitante: Sensor resistivo de fuerza
+piezores,Piezorresistividad del silicio (Smith),1954,forceinsole,Plantillas de fuerza de bajo costo con ESP32,2024,Tecnología habilitante: Piezorresistividad
+fsr,Resistencia sensible a la fuerza (FSR),1977,pmaps,Plantilla de Velostat con electrodos de oro (P-MAPS),2026,Tecnología habilitante: Sensor resistivo de fuerza
+piezores,Piezorresistividad del silicio (Smith),1954,pmaps,Plantilla de Velostat con electrodos de oro (P-MAPS),2026,Tecnología habilitante: Piezorresistividad
+ccd,Sensor de imagen CCD,1969,sportscode,SportsCode,1997,Tecnología habilitante: Sensor de imagen CCD
+cmos,Sensor de imagen CMOS de píxel activo,1993,wyscout,Wyscout,2004,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,hudl,Hudl,2006,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,pixellot,Producción automática de video (Pixellot),2013,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,veo,Cámara con IA para fútbol amateur (Veo),2017,Tecnología habilitante: Sensor de imagen CMOS
+gps,GPS civil de precisión,2000,rossi,Predicción de lesiones con GPS y ML (Rossi),2018,Tecnología habilitante: Posicionamiento satelital
+samuel,Aprendizaje automático en damas (Samuel),1959,rossi,Predicción de lesiones con GPS y ML (Rossi),2018,Tecnología habilitante: Aprendizaje automático
+transformer,Arquitectura Transformer,2017,stravaai,Strava Athlete Intelligence,2024,Tecnología habilitante: Arquitectura Transformer
+samuel,Aprendizaje automático en damas (Samuel),1959,leckey,Revisión: ML para riesgo de lesión (Leckey et al.),2025,Tecnología habilitante: Aprendizaje automático
+transformer,Arquitectura Transformer,2017,aipro,Football AI Pro (FIFA y Lenovo),2026,Tecnología habilitante: Arquitectura Transformer
+ccd,Sensor de imagen CCD,1969,pump,Reebok Pump,1989,Tecnología habilitante: Sensor de imagen CCD
+einthoven,Electrocardiógrafo (Einthoven),1903,smarttextile,Camiseta con sensores,2013,Tecnología habilitante: Registro eléctrico del corazón
+var,VAR en el Mundial 2018,2018,alrihla,Balón conectado Al Rihla,2022,Sistema VAR que recibió los datos del balón (Qatar 2022)
+memsgyro,Giroscopio MEMS,1991,alrihla,Balón conectado Al Rihla,2022,Tecnología habilitante: Giroscopio MEMS
+madgwick,Filtro de orientación de Madgwick,2011,alrihla,Balón conectado Al Rihla,2022,Tecnología habilitante: Fusión de sensores para la orientación
+kalman,Filtro de Kalman,1960,alrihla,Balón conectado Al Rihla,2022,Tecnología habilitante: Fusión y filtrado de sensores
+fsr,Resistencia sensible a la fuerza (FSR),1977,smartinsole,Plantillas con sensores e IA,2023,Tecnología habilitante: Sensor resistivo de fuerza
+piezores,Piezorresistividad del silicio (Smith),1954,smartinsole,Plantillas con sensores e IA,2023,Tecnología habilitante: Piezorresistividad
+adxl,Acelerómetro MEMS en chip (ADXL50),1991,trionda,Balón conectado Trionda (Mundial 2026),2025,Sensor de movimiento MEMS dentro del balón
+nyquist,Criterio de muestreo (Nyquist),1928,trionda,Balón conectado Trionda (Mundial 2026),2025,Muestreo a 500 Hz de cada toque
+var,VAR en el Mundial 2018,2018,trionda,Balón conectado Trionda (Mundial 2026),2025,Sistema VAR que recibe cada toque del balón en tiempo real
+micro,Microprocesador Intel 4004,1971,trionda,Balón conectado Trionda (Mundial 2026),2025,Tecnología habilitante: Microprocesador
+butterworth,Filtro Butterworth,1930,deluca97,La EMG de superficie en biomecánica (De Luca),1997,Tecnología habilitante: Filtrado de la señal
+butterworth,Filtro Butterworth,1930,seniam,Recomendaciones SENIAM de EMG de superficie,2000,Tecnología habilitante: Filtrado de la señal
+adxl,Acelerómetro MEMS en chip (ADXL50),1991,wirelessemg,EMG inalámbrica con IMU integrada,2009,Tecnología habilitante: Acelerómetro MEMS
+memsgyro,Giroscopio MEMS,1991,wirelessemg,EMG inalámbrica con IMU integrada,2009,Tecnología habilitante: Giroscopio MEMS
+kalman,Filtro de Kalman,1960,wirelessemg,EMG inalámbrica con IMU integrada,2009,Tecnología habilitante: Fusión y filtrado de sensores
+liion,Batería de ion de litio,1991,wirelessemg,EMG inalámbrica con IMU integrada,2009,Tecnología habilitante: Batería recargable
+butterworth,Filtro Butterworth,1930,hdemg,EMG de alta densidad,2010,Tecnología habilitante: Filtrado de la señal
+micro,Microprocesador Intel 4004,1971,nirs,Oxímetro muscular portátil (NIRS),2013,Tecnología habilitante: Microprocesador
+fft,Transformada rápida de Fourier (FFT),1965,kubios,Kubios HRV,2014,Tecnología habilitante: Análisis espectral
+welch,Espectro por el método de Welch,1967,kubios,Kubios HRV,2014,Tecnología habilitante: Espectro de potencia
+ble,Bluetooth de bajo consumo (4.0),2010,polarppg,Pulso óptico en la muñeca (Polar A360),2015,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,polarppg,Pulso óptico en la muñeca (Polar A360),2015,Tecnología habilitante: Batería recargable
+ble,Bluetooth de bajo consumo (4.0),2010,ecgwatch,ECG en el reloj (Apple Watch Series 4),2018,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,ecgwatch,ECG en el reloj (Apple Watch Series 4),2018,Tecnología habilitante: Batería recargable
+cmos,Sensor de imagen CMOS de píxel activo,1993,gx2021,Parche de sudor Gx,2021,Tecnología habilitante: Sensor de imagen CMOS
+ble,Bluetooth de bajo consumo (4.0),2010,apphtn,Alertas de hipertensión en el reloj (Apple Watch),2025,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,apphtn,Alertas de hipertensión en el reloj (Apple Watch),2025,Tecnología habilitante: Batería recargable
+samuel,Aprendizaje automático en damas (Samuel),1959,apphtn,Alertas de hipertensión en el reloj (Apple Watch),2025,Tecnología habilitante: Aprendizaje automático
+led,LED visible (Holonyak),1962,selspot,Captura optoelectrónica con LED (Selspot),1975,Tecnología habilitante: Emisores LED
+ccd,Sensor de imagen CCD,1969,qualisys,Qualisys,1989,Tecnología habilitante: Sensor de imagen CCD
+ccd,Sensor de imagen CCD,1969,highspeed,Cámaras digitales de alta velocidad,1997,Tecnología habilitante: Sensor de imagen CCD
+ccd,Sensor de imagen CCD,1969,dartfish,Dartfish: análisis de video deportivo,1999,Tecnología habilitante: Sensor de imagen CCD
+cmos,Sensor de imagen CMOS de píxel activo,1993,gopro,Cámara de acción GoPro,2004,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,kinect,Cámara de profundidad (Kinect),2010,Tecnología habilitante: Sensor de imagen CMOS
+samuel,Aprendizaje automático en damas (Samuel),1959,kinect,Cámara de profundidad (Kinect),2010,Tecnología habilitante: Aprendizaje automático
+micro,Microprocesador Intel 4004,1971,kinect,Cámara de profundidad (Kinect),2010,Tecnología habilitante: Microprocesador
+cmos,Sensor de imagen CMOS de píxel activo,1993,skillspector,SkillSpector,2010,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,drone,Drones con cámara,2013,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,slowmophone,Cámara lenta en el celular,2013,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,openpose,OpenPose: pose sin marcadores,2017,Tecnología habilitante: Sensor de imagen CMOS
+yolo,YOLO: detección en tiempo real,2016,openpose,OpenPose: pose sin marcadores,2017,Tecnología habilitante: Detección en tiempo real
+resnet,Redes residuales (ResNet),2016,openpose,OpenPose: pose sin marcadores,2017,Tecnología habilitante: Redes profundas para visión
+cmos,Sensor de imagen CMOS de píxel activo,1993,kinatrax,Biomecánica sin marcadores en béisbol,2017,Tecnología habilitante: Sensor de imagen CMOS
+cnn89,Red convolucional (LeCun),1989,kinatrax,Biomecánica sin marcadores en béisbol,2017,Tecnología habilitante: Redes convolucionales
+yolo,YOLO: detección en tiempo real,2016,kinatrax,Biomecánica sin marcadores en béisbol,2017,Tecnología habilitante: Detección en tiempo real
+resnet,Redes residuales (ResNet),2016,kinatrax,Biomecánica sin marcadores en béisbol,2017,Tecnología habilitante: Redes profundas para visión
+cnn89,Red convolucional (LeCun),1989,blazepose,MediaPipe BlazePose,2020,Tecnología habilitante: Redes convolucionales
+yolo,YOLO: detección en tiempo real,2016,blazepose,MediaPipe BlazePose,2020,Tecnología habilitante: Detección en tiempo real
+resnet,Redes residuales (ResNet),2016,blazepose,MediaPipe BlazePose,2020,Tecnología habilitante: Redes profundas para visión
+cmos,Sensor de imagen CMOS de píxel activo,1993,theia,Theia3D: captura comercial sin marcadores,2021,Tecnología habilitante: Sensor de imagen CMOS
+cnn89,Red convolucional (LeCun),1989,theia,Theia3D: captura comercial sin marcadores,2021,Tecnología habilitante: Redes convolucionales
+yolo,YOLO: detección en tiempo real,2016,theia,Theia3D: captura comercial sin marcadores,2021,Tecnología habilitante: Detección en tiempo real
+resnet,Redes residuales (ResNet),2016,theia,Theia3D: captura comercial sin marcadores,2021,Tecnología habilitante: Redes profundas para visión
+cmos,Sensor de imagen CMOS de píxel activo,1993,needham2021,Exactitud de la pose sin marcadores (Needham),2021,Tecnología habilitante: Sensor de imagen CMOS
+cnn89,Red convolucional (LeCun),1989,needham2021,Exactitud de la pose sin marcadores (Needham),2021,Tecnología habilitante: Redes convolucionales
+yolo,YOLO: detección en tiempo real,2016,needham2021,Exactitud de la pose sin marcadores (Needham),2021,Tecnología habilitante: Detección en tiempo real
+resnet,Redes residuales (ResNet),2016,needham2021,Exactitud de la pose sin marcadores (Needham),2021,Tecnología habilitante: Redes profundas para visión
+cmos,Sensor de imagen CMOS de píxel activo,1993,pose2sim,Pose2Sim,2022,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,sportsvlm,Modelos de visión y lenguaje para video deportivo,2025,Tecnología habilitante: Sensor de imagen CMOS
+transformer,Arquitectura Transformer,2017,sportsvlm,Modelos de visión y lenguaje para video deportivo,2025,Tecnología habilitante: Arquitectura Transformer
+ccd,Sensor de imagen CCD,1969,nflreplay,Repetición para arbitrar en la NFL,1986,Tecnología habilitante: Sensor de imagen CCD
+ccd,Sensor de imagen CCD,1969,prozone,Tracking óptico de partidos (Prozone),1995,Tecnología habilitante: Sensor de imagen CCD
+ccd,Sensor de imagen CCD,1969,amisco,Amisco: tracking óptico en fútbol,1998,Tecnología habilitante: Sensor de imagen CCD
+cmos,Sensor de imagen CMOS de píxel activo,1993,hawkeye,Hawk-Eye,2001,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,tmo,Árbitro de video en rugby (TMO),2001,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,sportvu,SportVU en todas las arenas de la NBA,2013,Tecnología habilitante: Sensor de imagen CMOS
+shroutfleiss,Correlación intraclase (Shrout y Fleiss),1979,scott2016,Validez de los GPS deportivos,2016,Tecnología habilitante: Correlación intraclase
+blandaltman,Límites de acuerdo de Bland-Altman,1986,scott2016,Validez de los GPS deportivos,2016,Tecnología habilitante: Límites de acuerdo
+cnn89,Red convolucional (LeCun),1989,secondspectrum,Second Spectrum (NBA),2017,Tecnología habilitante: Redes convolucionales
+yolo,YOLO: detección en tiempo real,2016,secondspectrum,Second Spectrum (NBA),2017,Tecnología habilitante: Detección en tiempo real
+resnet,Redes residuales (ResNet),2016,secondspectrum,Second Spectrum (NBA),2017,Tecnología habilitante: Redes profundas para visión
+samuel,Aprendizaje automático en damas (Samuel),1959,secondspectrum,Second Spectrum (NBA),2017,Tecnología habilitante: Aprendizaje automático
+cmos,Sensor de imagen CMOS de píxel activo,1993,var,VAR en el Mundial 2018,2018,Tecnología habilitante: Sensor de imagen CMOS
+laser,Láser (Maiman),1960,jss,Apoyo al juzgamiento en gimnasia (Fujitsu–FIG),2019,Tecnología habilitante: Haz láser
+cmos,Sensor de imagen CMOS de píxel activo,1993,hawkeyemlb,Hawk-Eye en Statcast (MLB),2020,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,omega2024,Visión por computador de OMEGA (París 2024),2024,Tecnología habilitante: Sensor de imagen CMOS
+cnn89,Red convolucional (LeCun),1989,omega2024,Visión por computador de OMEGA (París 2024),2024,Tecnología habilitante: Redes convolucionales
+yolo,YOLO: detección en tiempo real,2016,omega2024,Visión por computador de OMEGA (París 2024),2024,Tecnología habilitante: Detección en tiempo real
+resnet,Redes residuales (ResNet),2016,omega2024,Visión por computador de OMEGA (París 2024),2024,Tecnología habilitante: Redes profundas para visión
+cmos,Sensor de imagen CMOS de píxel activo,1993,refcam,Cámaras corporales de árbitros (Mundial de Clubes 2025),2025,Tecnología habilitante: Sensor de imagen CMOS
+cmos,Sensor de imagen CMOS de píxel activo,1993,abs2026,Sistema de desafío ABS en la MLB,2026,Tecnología habilitante: Sensor de imagen CMOS
+cnn89,Red convolucional (LeCun),1989,avatars,Avatares 3D con IA y fuera de juego semiautomático avanzado,2026,Tecnología habilitante: Redes convolucionales
+yolo,YOLO: detección en tiempo real,2016,avatars,Avatares 3D con IA y fuera de juego semiautomático avanzado,2026,Tecnología habilitante: Detección en tiempo real
+resnet,Redes residuales (ResNet),2016,avatars,Avatares 3D con IA y fuera de juego semiautomático avanzado,2026,Tecnología habilitante: Redes profundas para visión
+kalman,Filtro de Kalman,1960,gypsygyro,Gypsy Gyro: primer traje de captura inercial,2004,Tecnología habilitante: Fusión y filtrado de sensores
+adxl,Acelerómetro MEMS en chip (ADXL50),1991,iphone,Smartphone con acelerómetro,2007,Tecnología habilitante: Acelerómetro MEMS
+liion,Batería de ion de litio,1991,fitbit,Pulsera de actividad (Fitbit),2009,Tecnología habilitante: Batería recargable
+adxl,Acelerómetro MEMS en chip (ADXL50),1991,gt3x,ActiGraph GT3X,2009,Tecnología habilitante: Acelerómetro MEMS
+kalman,Filtro de Kalman,1960,opal,Sensores APDM Opal,2010,Tecnología habilitante: Fusión y filtrado de sensores
+ble,Bluetooth de bajo consumo (4.0),2010,jawbone,Jawbone UP,2011,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,jawbone,Jawbone UP,2011,Tecnología habilitante: Batería recargable
+madgwick,Filtro de orientación de Madgwick,2011,awinda,Xsens MTw Awinda,2013,Tecnología habilitante: Fusión de sensores para la orientación
+kalman,Filtro de Kalman,1960,awinda,Xsens MTw Awinda,2013,Tecnología habilitante: Fusión y filtrado de sensores
+ble,Bluetooth de bajo consumo (4.0),2010,awinda,Xsens MTw Awinda,2013,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,awinda,Xsens MTw Awinda,2013,Tecnología habilitante: Batería recargable
+aws,Computación en la nube (AWS),2006,zwift,Zwift,2014,Tecnología habilitante: Computación en la nube
+www,World Wide Web,1991,zwift,Zwift,2014,Tecnología habilitante: World Wide Web
+micro,Microprocesador Intel 4004,1971,peloton,Peloton,2014,Tecnología habilitante: Microprocesador
+liion,Batería de ion de litio,1991,oura,Anillo Oura,2015,Tecnología habilitante: Batería recargable
+fft,Transformada rápida de Fourier (FFT),1965,whoopstrap,Banda WHOOP,2015,Tecnología habilitante: Análisis espectral
+welch,Espectro por el método de Welch,1967,whoopstrap,Banda WHOOP,2015,Tecnología habilitante: Espectro de potencia
+madgwick,Filtro de orientación de Madgwick,2011,movesense,Movesense,2017,Tecnología habilitante: Fusión de sensores para la orientación
+kalman,Filtro de Kalman,1960,movesense,Movesense,2017,Tecnología habilitante: Fusión y filtrado de sensores
+einthoven,Electrocardiógrafo (Einthoven),1903,movesense,Movesense,2017,Tecnología habilitante: Registro eléctrico del corazón
+ble,Bluetooth de bajo consumo (4.0),2010,polarh10,Banda de pecho Polar H10,2017,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,polarh10,Banda de pecho Polar H10,2017,Tecnología habilitante: Batería recargable
+einthoven,Electrocardiógrafo (Einthoven),1903,polarh10,Banda de pecho Polar H10,2017,Tecnología habilitante: Registro eléctrico del corazón
+madgwick,Filtro de orientación de Madgwick,2011,bluetrident,IMU de alto rango para impactos,2019,Tecnología habilitante: Fusión de sensores para la orientación
+kalman,Filtro de Kalman,1960,bluetrident,IMU de alto rango para impactos,2019,Tecnología habilitante: Fusión y filtrado de sensores
+transformer,Arquitectura Transformer,2017,whoopcoach,WHOOP Coach (GPT-4),2023,Tecnología habilitante: Arquitectura Transformer
+ble,Bluetooth de bajo consumo (4.0),2010,smartring,Anillos inteligentes con resúmenes por IA,2024,Tecnología habilitante: Conexión inalámbrica de bajo consumo
+liion,Batería de ion de litio,1991,smartring,Anillos inteligentes con resúmenes por IA,2024,Tecnología habilitante: Batería recargable
+transformer,Arquitectura Transformer,2017,smartring,Anillos inteligentes con resúmenes por IA,2024,Tecnología habilitante: Arquitectura Transformer
+transformer,Arquitectura Transformer,2017,garminai,Garmin Connect+ con Active Intelligence,2025,Tecnología habilitante: Arquitectura Transformer
+liion,Batería de ion de litio,1991,airpods3,Auriculares con frecuencia cardíaca (AirPods Pro 3),2025,Tecnología habilitante: Batería recargable
+einthoven,Electrocardiógrafo (Einthoven),1903,airpods3,Auriculares con frecuencia cardíaca (AirPods Pro 3),2025,Tecnología habilitante: Registro eléctrico del corazón

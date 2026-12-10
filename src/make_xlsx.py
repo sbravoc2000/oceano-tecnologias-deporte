@@ -61,6 +61,7 @@ lines = [
     ('Impulso IA · un avance de la IA que hace posible una tecnología de otra área.', False),
     ('Transferencia · una tecnología o idea que pasa de un área a otra.', False),
     ('Regulación · una innovación que provoca una norma o política.', False),
+    ('Habilita · la tecnología base (sensor, electrónica, señal o IA) que hace posible otra; generada por reglas de componente y listada para revisión en datos/conexiones_habilitantes.csv.', False),
     ('', False),
     ('Hojas', True),
     ('Nodos · cada tecnología (los pulpos aparecen con área «Convergencia (pulpo)»).', False),
@@ -103,7 +104,7 @@ for r in range(2, last_n + 1):
 ws = wb.create_sheet('Conexiones')
 names = {n['id']: n['name'] for n in d['nodes']} | {p['id']: p['name'] for p in d['pulpos']}
 erows = [[e['src'], names[e['src']], e['dst'], names[e['dst']], e['kind'], e['ev'], e['note']] for e in d['edges']]
-kind_order = ['Evolución', 'Convergencia', 'Impulso IA', 'Transferencia', 'Regulación']
+kind_order = ['Evolución', 'Convergencia', 'Impulso IA', 'Transferencia', 'Regulación', 'Habilita']
 erows.sort(key=lambda r: (kind_order.index(r[4]), r[0]))
 table(ws, ['Origen ID', 'Origen', 'Destino ID', 'Destino', 'Tipo de conexión', 'Evidencia (la más débil)', 'Nota'],
       erows, [13, 36, 13, 36, 16, 12, 52])

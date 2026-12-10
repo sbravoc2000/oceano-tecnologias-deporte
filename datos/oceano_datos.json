@@ -12873,6 +12873,1147 @@
    "kind": "Convergencia",
    "note": "Plataformas de fuerza del LCM",
    "ev": "B"
+  },
+  {
+   "src": "adxl",
+   "dst": "trionda",
+   "kind": "Habilita",
+   "note": "Sensor de movimiento MEMS dentro del balón",
+   "ev": "A"
+  },
+  {
+   "src": "nyquist",
+   "dst": "trionda",
+   "kind": "Habilita",
+   "note": "Muestreo a 500 Hz de cada toque",
+   "ev": "B"
+  },
+  {
+   "src": "var",
+   "dst": "trionda",
+   "kind": "Habilita",
+   "note": "Sistema VAR que recibe cada toque del balón en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "trionda",
+   "dst": "avatars",
+   "kind": "Convergencia",
+   "note": "Balón conectado y fuera de juego semiautomático en el Mundial 2026",
+   "ev": "A"
+  },
+  {
+   "src": "var",
+   "dst": "alrihla",
+   "kind": "Habilita",
+   "note": "Sistema VAR que recibió los datos del balón (Qatar 2022)",
+   "ev": "B"
+  },
+  {
+   "src": "memsgyro",
+   "dst": "alrihla",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Giroscopio MEMS",
+   "ev": "C"
+  },
+  {
+   "src": "madgwick",
+   "dst": "alrihla",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión de sensores para la orientación",
+   "ev": "A"
+  },
+  {
+   "src": "kalman",
+   "dst": "alrihla",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión y filtrado de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "micro",
+   "dst": "trionda",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Microprocesador",
+   "ev": "B"
+  },
+  {
+   "src": "led",
+   "dst": "selspot",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Emisores LED",
+   "ev": "C"
+  },
+  {
+   "src": "cmos",
+   "dst": "kinect",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "samuel",
+   "dst": "kinect",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Aprendizaje automático",
+   "ev": "B"
+  },
+  {
+   "src": "micro",
+   "dst": "kinect",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Microprocesador",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "openpose",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "openpose",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "openpose",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "theia",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cnn89",
+   "dst": "theia",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "theia",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "theia",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "B"
+  },
+  {
+   "src": "galga",
+   "dst": "kistler",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Galga extensométrica",
+   "ev": "B"
+  },
+  {
+   "src": "wheatstone",
+   "dst": "kistler",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Puente de Wheatstone",
+   "ev": "B"
+  },
+  {
+   "src": "wheatstone",
+   "dst": "amti",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Puente de Wheatstone",
+   "ev": "B"
+  },
+  {
+   "src": "wheatstone",
+   "dst": "srm",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Puente de Wheatstone",
+   "ev": "B"
+  },
+  {
+   "src": "fsr",
+   "dst": "fscan",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor resistivo de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "fscan",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "B"
+  },
+  {
+   "src": "fsr",
+   "dst": "opengo",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor resistivo de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "opengo",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "B"
+  },
+  {
+   "src": "piezores",
+   "dst": "velostat",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "B"
+  },
+  {
+   "src": "fsr",
+   "dst": "annplantar",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor resistivo de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "annplantar",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "B"
+  },
+  {
+   "src": "fsr",
+   "dst": "forceinsole",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor resistivo de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "forceinsole",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "B"
+  },
+  {
+   "src": "fsr",
+   "dst": "pmaps",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor resistivo de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "pmaps",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "B"
+  },
+  {
+   "src": "ble",
+   "dst": "polarppg",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "polarppg",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "B"
+  },
+  {
+   "src": "ble",
+   "dst": "apphtn",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "apphtn",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "B"
+  },
+  {
+   "src": "samuel",
+   "dst": "apphtn",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Aprendizaje automático",
+   "ev": "B"
+  },
+  {
+   "src": "ble",
+   "dst": "ecgwatch",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "ecgwatch",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "B"
+  },
+  {
+   "src": "adxl",
+   "dst": "iphone",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Acelerómetro MEMS",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "fitbit",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "B"
+  },
+  {
+   "src": "transformer",
+   "dst": "whoopcoach",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Arquitectura Transformer",
+   "ev": "B"
+  },
+  {
+   "src": "transformer",
+   "dst": "garminai",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Arquitectura Transformer",
+   "ev": "B"
+  },
+  {
+   "src": "ccd",
+   "dst": "prozone",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CCD",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "hawkeye",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "sportvu",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cnn89",
+   "dst": "secondspectrum",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "secondspectrum",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "secondspectrum",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "B"
+  },
+  {
+   "src": "samuel",
+   "dst": "secondspectrum",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Aprendizaje automático",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "var",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "laser",
+   "dst": "jss",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Haz láser",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "omega2024",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cnn89",
+   "dst": "omega2024",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "omega2024",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "omega2024",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "refcam",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "abs2026",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cnn89",
+   "dst": "avatars",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "avatars",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "avatars",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "pixellot",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "veo",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "gps",
+   "dst": "rossi",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Posicionamiento satelital",
+   "ev": "B"
+  },
+  {
+   "src": "samuel",
+   "dst": "rossi",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Aprendizaje automático",
+   "ev": "B"
+  },
+  {
+   "src": "transformer",
+   "dst": "stravaai",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Arquitectura Transformer",
+   "ev": "B"
+  },
+  {
+   "src": "transformer",
+   "dst": "aipro",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Arquitectura Transformer",
+   "ev": "B"
+  },
+  {
+   "src": "samuel",
+   "dst": "leckey",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Aprendizaje automático",
+   "ev": "B"
+  },
+  {
+   "src": "ccd",
+   "dst": "pump",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CCD",
+   "ev": "B"
+  },
+  {
+   "src": "fsr",
+   "dst": "smartinsole",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor resistivo de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "smartinsole",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "C"
+  },
+  {
+   "src": "einthoven",
+   "dst": "smarttextile",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Registro eléctrico del corazón",
+   "ev": "C"
+  },
+  {
+   "src": "ccd",
+   "dst": "highspeed",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CCD",
+   "ev": "C"
+  },
+  {
+   "src": "ccd",
+   "dst": "dartfish",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CCD",
+   "ev": "C"
+  },
+  {
+   "src": "cmos",
+   "dst": "gopro",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "drone",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "slowmophone",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "ccd",
+   "dst": "qualisys",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CCD",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "kinatrax",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "C"
+  },
+  {
+   "src": "cnn89",
+   "dst": "kinatrax",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "C"
+  },
+  {
+   "src": "yolo",
+   "dst": "kinatrax",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "C"
+  },
+  {
+   "src": "resnet",
+   "dst": "kinatrax",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "C"
+  },
+  {
+   "src": "cnn89",
+   "dst": "blazepose",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "blazepose",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "blazepose",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "needham2021",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cnn89",
+   "dst": "needham2021",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "needham2021",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "needham2021",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "pose2sim",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "sportsvlm",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "C"
+  },
+  {
+   "src": "transformer",
+   "dst": "sportsvlm",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Arquitectura Transformer",
+   "ev": "C"
+  },
+  {
+   "src": "ble",
+   "dst": "hawkin",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "hawkin",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "C"
+  },
+  {
+   "src": "aws",
+   "dst": "hawkin",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Computación en la nube",
+   "ev": "C"
+  },
+  {
+   "src": "www",
+   "dst": "hawkin",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: World Wide Web",
+   "ev": "C"
+  },
+  {
+   "src": "galga",
+   "dst": "jamar",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Galga extensométrica",
+   "ev": "B"
+  },
+  {
+   "src": "wheatstone",
+   "dst": "jamar",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Puente de Wheatstone",
+   "ev": "B"
+  },
+  {
+   "src": "galga",
+   "dst": "biodex",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Galga extensométrica",
+   "ev": "C"
+  },
+  {
+   "src": "wheatstone",
+   "dst": "biodex",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Puente de Wheatstone",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "gymaware",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "C"
+  },
+  {
+   "src": "ble",
+   "dst": "kinvent",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "kinvent",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "C"
+  },
+  {
+   "src": "galga",
+   "dst": "kinvent",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Galga extensométrica",
+   "ev": "C"
+  },
+  {
+   "src": "wheatstone",
+   "dst": "kinvent",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Puente de Wheatstone",
+   "ev": "C"
+  },
+  {
+   "src": "fsr",
+   "dst": "emed",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor resistivo de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "emed",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "C"
+  },
+  {
+   "src": "ble",
+   "dst": "loadsol",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "loadsol",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "C"
+  },
+  {
+   "src": "fsr",
+   "dst": "loadsol",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor resistivo de fuerza",
+   "ev": "C"
+  },
+  {
+   "src": "piezores",
+   "dst": "loadsol",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Piezorresistividad",
+   "ev": "C"
+  },
+  {
+   "src": "fft",
+   "dst": "kubios",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Análisis espectral",
+   "ev": "B"
+  },
+  {
+   "src": "welch",
+   "dst": "kubios",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Espectro de potencia",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "gx2021",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "micro",
+   "dst": "nirs",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Microprocesador",
+   "ev": "C"
+  },
+  {
+   "src": "butterworth",
+   "dst": "deluca97",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Filtrado de la señal",
+   "ev": "B"
+  },
+  {
+   "src": "butterworth",
+   "dst": "seniam",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Filtrado de la señal",
+   "ev": "B"
+  },
+  {
+   "src": "adxl",
+   "dst": "wirelessemg",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Acelerómetro MEMS",
+   "ev": "C"
+  },
+  {
+   "src": "memsgyro",
+   "dst": "wirelessemg",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Giroscopio MEMS",
+   "ev": "C"
+  },
+  {
+   "src": "kalman",
+   "dst": "wirelessemg",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión y filtrado de sensores",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "wirelessemg",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "C"
+  },
+  {
+   "src": "butterworth",
+   "dst": "hdemg",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Filtrado de la señal",
+   "ev": "C"
+  },
+  {
+   "src": "adxl",
+   "dst": "gt3x",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Acelerómetro MEMS",
+   "ev": "C"
+  },
+  {
+   "src": "kalman",
+   "dst": "opal",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión y filtrado de sensores",
+   "ev": "C"
+  },
+  {
+   "src": "madgwick",
+   "dst": "awinda",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión de sensores para la orientación",
+   "ev": "C"
+  },
+  {
+   "src": "kalman",
+   "dst": "awinda",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión y filtrado de sensores",
+   "ev": "C"
+  },
+  {
+   "src": "ble",
+   "dst": "awinda",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "awinda",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "C"
+  },
+  {
+   "src": "madgwick",
+   "dst": "movesense",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión de sensores para la orientación",
+   "ev": "C"
+  },
+  {
+   "src": "kalman",
+   "dst": "movesense",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión y filtrado de sensores",
+   "ev": "C"
+  },
+  {
+   "src": "einthoven",
+   "dst": "movesense",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Registro eléctrico del corazón",
+   "ev": "C"
+  },
+  {
+   "src": "madgwick",
+   "dst": "bluetrident",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión de sensores para la orientación",
+   "ev": "C"
+  },
+  {
+   "src": "kalman",
+   "dst": "bluetrident",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión y filtrado de sensores",
+   "ev": "C"
+  },
+  {
+   "src": "ble",
+   "dst": "jawbone",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "jawbone",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "B"
+  },
+  {
+   "src": "aws",
+   "dst": "zwift",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Computación en la nube",
+   "ev": "B"
+  },
+  {
+   "src": "www",
+   "dst": "zwift",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: World Wide Web",
+   "ev": "B"
+  },
+  {
+   "src": "micro",
+   "dst": "peloton",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Microprocesador",
+   "ev": "B"
+  },
+  {
+   "src": "liion",
+   "dst": "oura",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "B"
+  },
+  {
+   "src": "fft",
+   "dst": "whoopstrap",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Análisis espectral",
+   "ev": "B"
+  },
+  {
+   "src": "welch",
+   "dst": "whoopstrap",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Espectro de potencia",
+   "ev": "B"
+  },
+  {
+   "src": "ble",
+   "dst": "polarh10",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "polarh10",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "C"
+  },
+  {
+   "src": "einthoven",
+   "dst": "polarh10",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Registro eléctrico del corazón",
+   "ev": "C"
+  },
+  {
+   "src": "ble",
+   "dst": "smartring",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Conexión inalámbrica de bajo consumo",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "smartring",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "C"
+  },
+  {
+   "src": "transformer",
+   "dst": "smartring",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Arquitectura Transformer",
+   "ev": "C"
+  },
+  {
+   "src": "liion",
+   "dst": "airpods3",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Batería recargable",
+   "ev": "B"
+  },
+  {
+   "src": "einthoven",
+   "dst": "airpods3",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Registro eléctrico del corazón",
+   "ev": "B"
+  },
+  {
+   "src": "shroutfleiss",
+   "dst": "scott2016",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Correlación intraclase",
+   "ev": "B"
+  },
+  {
+   "src": "blandaltman",
+   "dst": "scott2016",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Límites de acuerdo",
+   "ev": "B"
+  },
+  {
+   "src": "ccd",
+   "dst": "nflreplay",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CCD",
+   "ev": "B"
+  },
+  {
+   "src": "ccd",
+   "dst": "amisco",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CCD",
+   "ev": "C"
+  },
+  {
+   "src": "cmos",
+   "dst": "tmo",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "C"
+  },
+  {
+   "src": "cmos",
+   "dst": "hawkeyemlb",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "wyscout",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "C"
+  },
+  {
+   "src": "ccd",
+   "dst": "sportscode",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CCD",
+   "ev": "C"
+  },
+  {
+   "src": "cmos",
+   "dst": "hudl",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "kalman",
+   "dst": "gypsygyro",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Fusión y filtrado de sensores",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "skillspector",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
   }
  ],
  "frontier": [

@@ -714,6 +714,8 @@ def build():
     for (s, d, k, note) in EXTRA:
         assert s in ids and d in ids, (s, d)
         edges.append(dict(src=s, dst=d, kind=k, note=note))
+    from habilitantes import generar as _hab
+    edges += _hab(nodes, edges, ids)
     ev_of = {n['id']: n['ev'] for n in nodes} | {p['id']: p['ev'] for p in pulpos}
     order = {'A': 0, 'B': 1, 'C': 2}
     for e in edges:  # evidencia de una conexión = la más débil de sus extremos
