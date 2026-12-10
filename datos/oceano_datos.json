@@ -131,7 +131,10 @@
    "name": "Arco y flecha",
    "desc": "Máquina que almacena energía elástica para lanzar; raíz del tiro con arco deportivo.",
    "ref": "Evidencia arqueológica; fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "inv",
+   "ctx": "com"
   },
   {
    "id": "halteres",
@@ -146,7 +149,10 @@
    "name": "Halteres para el salto",
    "desc": "Pesas que los saltadores griegos balanceaban para alargar el salto en el pentatlón.",
    "ref": "Fuentes clásicas; fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "inv",
+   "ctx": "com"
   },
   {
    "id": "sandalia",
@@ -161,7 +167,10 @@
    "name": "Sandalia griega (época de Maratón)",
    "desc": "Calzado de cuero atado al pie. La fecha es simbólica (Maratón, 490 a. C.): no es la fecha de invención de la sandalia, sino un punto de partida ilustrativo del calzado deportivo.",
    "ref": "Batalla de Maratón, 490 a. C. (fecha simbólica)",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "vulcan",
@@ -176,7 +185,10 @@
    "name": "Caucho vulcanizado (Goodyear)",
    "desc": "Caucho estable y elástico: hace posibles las pelotas modernas y las suelas de goma.",
    "ref": "Patente US 3633 (1844)",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "spikes",
@@ -191,7 +203,10 @@
    "name": "Zapatilla con clavos para pista",
    "desc": "Talleres británicos como el de J. W. Foster fabrican calzado con clavos para correr.",
    "ref": "Historia del calzado deportivo; fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "keds",
@@ -206,7 +221,10 @@
    "name": "Zapatilla de lona y caucho (Keds)",
    "desc": "La suela de caucho vulcanizado llega al calzado deportivo de producción masiva.",
    "ref": "US Rubber Company, 1916",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "dassler",
@@ -221,7 +239,10 @@
    "name": "Calzado con clavos de los hermanos Dassler",
    "desc": "Fundan Gebrüder Dassler (1924) y fabrican zapatillas de pista con clavos forjados.",
    "ref": "adidas Group, historia de Adolf Dassler",
-   "link": "https://www.adidas-group.com/en/magazine/innovation/adolf-dassler-the-creative-and-innovative-leader-behind-adidas"
+   "link": "https://www.adidas-group.com/en/magazine/innovation/adolf-dassler-the-creative-and-innovative-leader-behind-adidas",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "studs",
@@ -236,7 +257,10 @@
    "name": "Tacos a rosca intercambiables (Mundial 1954)",
    "desc": "Botines livianos con tacos roscados en la final de Berna; la idea tenía patentes previas (1925, 1929).",
    "ref": "Oficina Alemana de Patentes (DPMA)",
-   "link": "https://dpma.de/english/our_office/publications/milestones/inventionsthatmadehistory/screstudshoe"
+   "link": "https://dpma.de/english/our_office/publications/milestones/inventionsthatmadehistory/screstudshoe",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "pertiga",
@@ -251,7 +275,10 @@
    "name": "Pértiga de fibra de vidrio",
    "desc": "Material flexible que almacena energía y dispara las marcas del salto con pértiga.",
    "ref": "Fecha aproximada (inicios de los 60)",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "astroturf",
@@ -266,7 +293,10 @@
    "name": "Césped artificial AstroTurf (Astrodome)",
    "desc": "Primer partido de Grandes Ligas sobre superficie sintética, en el Astrodome de Houston.",
    "ref": "MLB.com, aniversario del césped artificial",
-   "link": "https://www.mlb.com/news/artificial-turf-s-50th-anniversary-in-baseball-c172874106"
+   "link": "https://www.mlb.com/news/artificial-turf-s-50th-anniversary-in-baseball-c172874106",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "tartan",
@@ -281,7 +311,10 @@
    "name": "Pista sintética (Tartán, México 1968)",
    "desc": "Primera pista sintética en unos Juegos Olímpicos: superficie uniforme y más rápida.",
    "ref": "Juegos Olímpicos de México 1968",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "waffle",
@@ -296,7 +329,10 @@
    "name": "Suela waffle (Bowerman)",
    "desc": "Tacos moldeados en una wafflera: tracción ligera para correr.",
    "ref": "Nike, 1972",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "air",
@@ -311,7 +347,10 @@
    "name": "Amortiguación con aire encapsulado",
    "desc": "Cámara de gas en la mediasuela (patente de F. Rudy, llevada a la Nike Tailwind).",
    "ref": "Nike Tailwind, 1979",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "klap",
@@ -326,7 +365,10 @@
    "name": "Patín clap (klapschaats)",
    "desc": "Bisagra en la punta que permite extender el tobillo; ola de récords en 1997-98 y Nagano 1998.",
    "ref": "Olympedia, patinaje de velocidad Nagano 1998",
-   "link": "https://www.olympedia.org/editions/46/sports/SSK"
+   "link": "https://www.olympedia.org/editions/46/sports/SSK",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "lzr",
@@ -341,7 +383,10 @@
    "name": "Bañador LZR Racer",
    "desc": "Tejido con paneles de poliuretano, compresión y flotación; ola de récords mundiales en 2008.",
    "ref": "ABC News, 2010",
-   "link": "https://abcnews.go.com/Politics/full-body-swimsuit-now-banned-professional-swimmers/story?id=9437780"
+   "link": "https://abcnews.go.com/Politics/full-body-swimsuit-now-banned-professional-swimmers/story?id=9437780",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "fina2010",
@@ -356,7 +401,10 @@
    "name": "Prohibición de bañadores no textiles (FINA)",
    "desc": "Desde enero de 2010 solo se admiten trajes textiles en competencia.",
    "ref": "ABC News, 2010",
-   "link": "https://abcnews.go.com/Politics/full-body-swimsuit-now-banned-professional-swimmers/story?id=9437780"
+   "link": "https://abcnews.go.com/Politics/full-body-swimsuit-now-banned-professional-swimmers/story?id=9437780",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "vaporfly",
@@ -371,7 +419,10 @@
    "name": "Placa de carbono y espuma PEBA (Vaporfly)",
    "desc": "Reduce ~4 % el costo energético de correr frente a zapatillas de maratón establecidas.",
    "ref": "Hoogkamer et al., Sports Med 2018;48:1009-1019",
-   "link": "https://doi.org/10.1007/s40279-017-0811-2"
+   "link": "https://doi.org/10.1007/s40279-017-0811-2",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "wa2020",
@@ -386,7 +437,10 @@
    "name": "Reglas de calzado de World Athletics",
    "desc": "Suela de máximo 40 mm, una sola placa rígida y prohibición de prototipos.",
    "ref": "World Athletics, nota de prensa 31-01-2020",
-   "link": "https://worldathletics.org/news/press-release/modified-rules-shoes"
+   "link": "https://worldathletics.org/news/press-release/modified-rules-shoes",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "alrihla",
@@ -401,7 +455,10 @@
    "name": "Balón conectado Al Rihla",
    "desc": "Sensor inercial (IMU) de 500 Hz suspendido en el centro del balón del Mundial 2022.",
    "ref": "adidas, nota de prensa 01-07-2022",
-   "link": "https://news.adidas.com/football/adidas-reveals-the-first-fifa-world-cup-official-match-ball-featuring-connected-ball-technology/s/cccb7187-a67c-4166-b57d-2b28f1d36fa0"
+   "link": "https://news.adidas.com/football/adidas-reveals-the-first-fifa-world-cup-official-match-ball-featuring-connected-ball-technology/s/cccb7187-a67c-4166-b57d-2b28f1d36fa0",
+   "mide": "tac",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "trionda",
@@ -416,7 +473,10 @@
    "name": "Balón conectado Trionda (Mundial 2026)",
    "desc": "Sensor de movimiento de 500 Hz en un panel lateral que envía cada toque al VAR en tiempo real. Presentado por la FIFA el 2 de octubre de 2025 para el Mundial 2026.",
    "ref": "FIFA, lanzamiento del balón oficial (octubre de 2025)",
-   "link": "https://inside.fifa.com/organisation/media-releases/fifa-celebrates-launch-official-match-ball-world-cup-26-trionda"
+   "link": "https://inside.fifa.com/organisation/media-releases/fifa-celebrates-launch-official-match-ball-world-cup-26-trionda",
+   "mide": "tac",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "muybridge",
@@ -431,7 +491,10 @@
    "name": "Caballo en movimiento (Muybridge)",
    "desc": "Cámaras en serie disparadas por hilos: primera descomposición fotográfica de un gesto.",
    "ref": "Muybridge, 1878",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "marey",
@@ -446,7 +509,10 @@
    "name": "Fusil cronofotográfico (Marey)",
    "desc": "Varias exposiciones en una placa; nace el análisis cuantitativo del movimiento por imagen.",
    "ref": "Marey, 1882",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "braune",
@@ -461,7 +527,10 @@
    "name": "Marcha humana en 3D (Braune y Fischer)",
    "desc": "Masas y centros de masa segmentarios; reconstrucción tridimensional de la marcha.",
    "ref": "Braune W, Fischer O. Der Gang des Menschen, 1895",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "replay",
@@ -476,7 +545,10 @@
    "name": "Repetición instantánea en TV",
    "desc": "El video grabado permite volver a ver y analizar la jugada.",
    "ref": "Transmisión deportiva, 1963",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "esp",
+   "ctx": "lab"
   },
   {
    "id": "selspot",
@@ -491,7 +563,10 @@
    "name": "Captura optoelectrónica con LED (Selspot)",
    "desc": "Marcadores activos infrarrojos para medir el movimiento en 3D en laboratorios de marcha.",
    "ref": "Descrito en laboratorios clínicos hacia 1980; fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "vicon",
@@ -506,7 +581,10 @@
    "name": "Primer sistema Vicon (Oxford)",
    "desc": "Sistema óptico lanzado en 1979; Oxford Metrics se funda en 1984 y lo lleva a la biomecánica.",
    "ref": "Vicon, historia de la empresa",
-   "link": "https://www.vicon.com/about-us/"
+   "link": "https://www.vicon.com/about-us/",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "opensim",
@@ -521,7 +599,10 @@
    "name": "OpenSim (Delp et al.)",
    "desc": "Software libre para modelar el sistema musculoesquelético y simular el movimiento.",
    "ref": "Delp et al., IEEE Trans Biomed Eng 2007;54:1940-1950",
-   "link": "https://doi.org/10.1109/TBME.2007.901024"
+   "link": "https://doi.org/10.1109/TBME.2007.901024",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "kinect",
@@ -536,7 +617,10 @@
    "name": "Cámara de profundidad (Kinect)",
    "desc": "Esqueleto en tiempo real sin marcadores a precio de consola, con aprendizaje automático.",
    "ref": "Microsoft, 2010",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "openpose",
@@ -551,7 +635,10 @@
    "name": "OpenPose: pose sin marcadores",
    "desc": "Redes neuronales detectan articulaciones de varias personas en video común.",
    "ref": "Cao Z et al., CVPR 2017",
-   "link": "https://arxiv.org/abs/1611.08050"
+   "link": "https://arxiv.org/abs/1611.08050",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "dlc",
@@ -566,7 +653,10 @@
    "name": "DeepLabCut",
    "desc": "Seguimiento de puntos anatómicos entrenado con pocas imágenes etiquetadas.",
    "ref": "Mathis A et al., Nat Neurosci 2018",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "theia",
@@ -581,7 +671,10 @@
    "name": "Theia3D: captura comercial sin marcadores",
    "desc": "Aprendizaje profundo sobre video multicámara, validado frente a captura con marcadores.",
    "ref": "Riazati et al., Front Hum Neurosci 2022 (confiabilidad); Kanko et al. 2021 (validez)",
-   "link": "https://doi.org/10.3389/fnhum.2022.867474"
+   "link": "https://doi.org/10.3389/fnhum.2022.867474",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "arquimedes",
@@ -596,7 +689,10 @@
    "name": "Ley de la palanca (Arquímedes)",
    "desc": "Base mecánica para entender huesos y músculos como palancas.",
    "ref": "Siglo III a. C.; fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "borelli",
@@ -611,7 +707,10 @@
    "name": "De motu animalium (Borelli)",
    "desc": "Tratado que analiza músculos y articulaciones como máquinas.",
    "ref": "Borelli GA, 1680-1681",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "villarreal",
@@ -626,7 +725,10 @@
    "name": "Trabajo mecánico del hombre (Federico Villarreal)",
    "desc": "En mayo de 1919 el matemático peruano Federico Villarreal trata al cuerpo humano como un motor y analiza con cálculo diferencial la marcha con carga, el acto de empujar o halar y el lanzamiento de una masa. Usa el teorema impulso-cantidad de movimiento y el de las fuerzas vivas, deduce la altura del salto a partir de la velocidad del centro de gravedad (h = V²/2g), estima una «constante del hombre» de 0,343 m con siete series de datos (entre ellas la marcha de los cargadores indígenas del Perú, 1,39 m/s) y calcula el ángulo más ventajoso de la pierna para empujar (24°28′). Pionero peruano del estudio cuantitativo del movimiento.",
    "ref": "Villarreal F. Trabajo mecánico del hombre: cuando marcha con carga, cuando empuja ó hala y cuando lanza una masa. Datos experimentales y resultados matemáticos. Lima: Imprenta de la Escuela de Ingenieros (César Mesinas); mayo de 1919. 80 p. Ejemplar en la Biblioteca de Ingeniería de la PUCP",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "amar",
@@ -641,7 +743,10 @@
    "name": "Plataforma neumática de Amar",
    "desc": "Jules Amar usa plataformas de fuerza neumáticas con heridos de la Primera Guerra Mundial.",
    "ref": "Baker R. Gait Posture 2007;26:331-342 (historia del análisis de marcha)",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "elftman",
@@ -656,7 +761,10 @@
    "name": "Plataforma de fuerza para la marcha (Elftman)",
    "desc": "Primera plataforma de fuerza exitosa para medir la reacción del suelo en la marcha.",
    "ref": "Elftman, 1938",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "hislop",
@@ -671,7 +779,10 @@
    "name": "Concepto isocinético (Hislop y Perrine)",
    "desc": "Velocidad constante con resistencia adaptable: base de la dinamometría isocinética.",
    "ref": "Phys Ther 1967",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "kistler",
@@ -686,7 +797,10 @@
    "name": "Plataforma piezoeléctrica comercial (Kistler)",
    "desc": "Primera plataforma de fuerza comercial, con cristales piezoeléctricos.",
    "ref": "International Society of Biomechanics, archivo histórico",
-   "link": "https://isbweb.org/news/isb-now/193-december-2023/915-biomechanics-through-time"
+   "link": "https://isbweb.org/news/isb-now/193-december-2023/915-biomechanics-through-time",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "amti",
@@ -701,7 +815,10 @@
    "name": "Plataforma con galgas extensiométricas (AMTI)",
    "desc": "Primera plataforma de fuerza comercial basada en galgas extensiométricas.",
    "ref": "International Society of Biomechanics, archivo histórico",
-   "link": "https://isbweb.org/news/isb-now/193-december-2023/915-biomechanics-through-time"
+   "link": "https://isbweb.org/news/isb-now/193-december-2023/915-biomechanics-through-time",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "bosco",
@@ -716,7 +833,10 @@
    "name": "Plataforma de contacto para saltos (Bosco)",
    "desc": "Potencia mecánica estimada desde el tiempo de vuelo.",
    "ref": "Bosco C et al., Eur J Appl Physiol 1983",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "srm",
@@ -731,7 +851,10 @@
    "name": "Potenciómetro de ciclismo (SRM)",
    "desc": "Galgas extensiométricas en las bielas: potencia en vatios fuera del laboratorio.",
    "ref": "SRM, 1986",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "wii",
@@ -746,7 +869,10 @@
    "name": "Wii Balance Board",
    "desc": "Plataforma de videojuego validada como herramienta de bajo costo para el equilibrio.",
    "ref": "Clark RA et al., Gait Posture 2010;31:307-310",
-   "link": "https://doi.org/10.1016/j.gaitpost.2009.11.012"
+   "link": "https://doi.org/10.1016/j.gaitpost.2009.11.012",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "vbt",
@@ -761,7 +887,10 @@
    "name": "Relación carga-velocidad (VBT)",
    "desc": "La velocidad de la barra estima la intensidad relativa del ejercicio de fuerza.",
    "ref": "González-Badillo y Sánchez-Medina, Int J Sports Med 2010",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "nordbord",
@@ -776,7 +905,10 @@
    "name": "Dispositivo nórdico de isquiotibiales",
    "desc": "Celdas de carga miden la fuerza excéntrica de isquiotibiales en el ejercicio nórdico (origen de NordBord).",
    "ref": "Opar DA et al., J Orthop Sports Phys Ther 2013;43:636-640",
-   "link": "https://doi.org/10.2519/jospt.2013.4837"
+   "link": "https://doi.org/10.2519/jospt.2013.4837",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "pedobaro",
@@ -791,7 +923,10 @@
    "name": "Primer registro pedobarográfico con caucho y tinta",
    "desc": "Huella impresa con presión: punto de partida de la pedobarografía.",
    "ref": "Historia de la pedobarografía (1882)",
-   "link": "https://en.wikipedia.org/wiki/Pedobarography"
+   "link": "https://en.wikipedia.org/wiki/Pedobarography",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "nicol",
@@ -806,7 +941,10 @@
    "name": "Matriz capacitiva de presión (Nicol y Hennig)",
    "desc": "Matriz de sensores capacitivos que da origen a uno de los primeros sistemas comerciales (Novel) para deporte y salud.",
    "ref": "Revisión de sensores de presión en salud y deporte (Universidad de Swansea)",
-   "link": "https://cronfa.swan.ac.uk/Record/cronfa64110"
+   "link": "https://cronfa.swan.ac.uk/Record/cronfa64110",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "fscan",
@@ -821,7 +959,10 @@
    "name": "F-Scan: presión dentro del zapato (Tekscan)",
    "desc": "Plantillas ultradelgadas de sensores para mapear la presión plantar dinámica dentro del calzado.",
    "ref": "Tekscan, historia de F-Scan",
-   "link": "https://www.tekscan.com/blog/medical/tekscan-medical-biomechanics-evolutionary-partnership"
+   "link": "https://www.tekscan.com/blog/medical/tekscan-medical-biomechanics-evolutionary-partnership",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "opengo",
@@ -836,7 +977,10 @@
    "name": "Plantilla inalámbrica con presión y acelerómetro (OpenGo)",
    "desc": "13 sensores capacitivos y acelerómetro 3D en la plantilla; validada para parámetros de marcha.",
    "ref": "Braun BJ et al., J Foot Ankle Res 2015;8:54",
-   "link": "https://doi.org/10.1186/s13047-015-0111-8"
+   "link": "https://doi.org/10.1186/s13047-015-0111-8",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "lowcostfp",
@@ -851,7 +995,10 @@
    "name": "Plataforma de fuerza portátil de bajo costo validada",
    "desc": "Alta linealidad y correlación con plataformas de laboratorio en CMJ y drop jump.",
    "ref": "Sands WA et al., Isokinet Exerc Sci 2020;28:247-253",
-   "link": "https://doi.org/10.3233/IES-202106"
+   "link": "https://doi.org/10.3233/IES-202106",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "velostat",
@@ -866,7 +1013,10 @@
    "name": "Plantilla piezorresistiva de Velostat con BLE",
    "desc": "Matriz de sensores de Velostat en sándwich, Arduino y Bluetooth de bajo consumo para presión plantar.",
    "ref": "Sensors 2021;21:4539 (plantilla autoalimentada con BLE)",
-   "link": "https://doi.org/10.3390/s21134539"
+   "link": "https://doi.org/10.3390/s21134539",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "annplantar",
@@ -881,7 +1031,10 @@
    "name": "Revisión: redes neuronales para presión plantar",
    "desc": "Revisión sistemática de técnicas de redes neuronales artificiales para analizar la presión plantar.",
    "ref": "Biocybern Biomed Eng 2024;44:197-208",
-   "link": "https://doi.org/10.1016/j.bbe.2024.01.005"
+   "link": "https://doi.org/10.1016/j.bbe.2024.01.005",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "forceinsole",
@@ -896,7 +1049,10 @@
    "name": "Plantillas de fuerza de bajo costo con ESP32",
    "desc": "Sensores piezorresistivos e impresión 3D para estimar fuerzas de reacción en la marcha; diseño replicable.",
    "ref": "HardwareX 2024;20:e00589",
-   "link": "https://doi.org/10.1016/j.ohx.2024.e00589"
+   "link": "https://doi.org/10.1016/j.ohx.2024.e00589",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "pmaps",
@@ -911,7 +1067,10 @@
    "name": "Plantilla de Velostat con electrodos de oro (P-MAPS)",
    "desc": "Topología a medida y validación dinámica de la marcha frente a la plantilla comercial Pedar.",
    "ref": "Osorio Salazar A et al., IEEE Sensors J 2026;26(11)",
-   "link": "https://www.hug.ch/sites/interhug/files/structures/contrepoids/pressure-redistribution-in-diabetic-foot-care_2026.pdf"
+   "link": "https://www.hug.ch/sites/interhug/files/structures/contrepoids/pressure-redistribution-in-diabetic-foot-care_2026.pdf",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "galeno",
@@ -926,7 +1085,10 @@
    "name": "Galeno: ejercicio con pelota pequeña",
    "desc": "Texto médico antiguo que prescribe un juego como ejercicio saludable.",
    "ref": "Siglo II d. C.; fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "einthoven",
@@ -941,7 +1103,10 @@
    "name": "Electrocardiógrafo (Einthoven)",
    "desc": "Registro eléctrico del corazón con galvanómetro de cuerda.",
    "ref": "Einthoven, 1903",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "douglas",
@@ -956,7 +1121,10 @@
    "name": "Bolsa de Douglas",
    "desc": "Recolecta el aire espirado para medir el consumo de oxígeno.",
    "ref": "Douglas, 1911",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "krogh",
@@ -971,7 +1139,10 @@
    "name": "Cicloergómetro (Krogh)",
    "desc": "Carga de trabajo controlada para estudiar el ejercicio en laboratorio.",
    "ref": "Krogh, 1913",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "hill",
@@ -986,7 +1157,10 @@
    "name": "Concepto de VO2máx (Hill y Lupton)",
    "desc": "El techo del consumo de oxígeno como indicador de capacidad aeróbica.",
    "ref": "Hill AV, Lupton H. QJM 1923",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "holter",
@@ -1001,7 +1175,10 @@
    "name": "Monitor Holter",
    "desc": "Electrocardiograma ambulatorio continuo; base del registro cardíaco fuera del laboratorio.",
    "ref": "Holter NJ. Science 1961;134:1214-1220",
-   "link": "https://historyofmedicine.com/author/d/norman-jefferis-holter"
+   "link": "https://historyofmedicine.com/author/d/norman-jefferis-holter",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "borg",
@@ -1016,7 +1193,10 @@
    "name": "Escala de esfuerzo percibido (Borg)",
    "desc": "La percepción del esfuerzo como indicador de carga; la escala 6-20 se vuelve estándar.",
    "ref": "Borg G. Scand J Rehabil Med 1970;2:92-98",
-   "link": "https://acsm.org/gunnar-borg/"
+   "link": "https://acsm.org/gunnar-borg/",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "aoyagi",
@@ -1031,7 +1211,10 @@
    "name": "Oximetría de pulso (Aoyagi)",
    "desc": "Luz roja e infrarroja estiman la saturación de oxígeno; base de la fotopletismografía.",
    "ref": "Aoyagi T, 1974",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "jobsis",
@@ -1046,7 +1229,10 @@
    "name": "NIRS para oxigenación tisular (Jöbsis)",
    "desc": "Luz infrarroja cercana atraviesa tejidos y mide su oxigenación.",
    "ref": "Jöbsis FF. Science 1977",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "polar",
@@ -1061,7 +1247,10 @@
    "name": "Pulsómetro inalámbrico (Polar Sport Tester PE 2000)",
    "desc": "Banda de pecho y reloj: frecuencia cardíaca durante el entrenamiento real.",
    "ref": "Polar, historia del pulsómetro",
-   "link": "https://www.polar.com/en/guide/how-heart-rate-monitors-changed-endurance-sports"
+   "link": "https://www.polar.com/en/guide/how-heart-rate-monitors-changed-endurance-sports",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "gases",
@@ -1076,7 +1265,10 @@
    "name": "Analizador de gases portátil",
    "desc": "Mide el VO2 en el campo, fuera del laboratorio.",
    "ref": "Fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "polarppg",
@@ -1091,7 +1283,10 @@
    "name": "Pulso óptico en la muñeca (Polar A360)",
    "desc": "Primer monitor de Polar que lee la frecuencia cardíaca con luz en la muñeca, sin banda de pecho.",
    "ref": "Polar Electro (Wikipedia)",
-   "link": "https://en.wikipedia.org/wiki/Polar_Electro"
+   "link": "https://en.wikipedia.org/wiki/Polar_Electro",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "stelo",
@@ -1106,7 +1301,10 @@
    "name": "Monitor continuo de glucosa sin receta (Dexcom Stelo)",
    "desc": "Primer monitor continuo de glucosa autorizado por la FDA sin receta (marzo de 2024), también para ver cómo la dieta y el ejercicio afectan la glucosa.",
    "ref": "FDA, comunicado de marzo de 2024",
-   "link": "https://www.fda.gov/news-events/press-announcements/fda-clears-first-over-counter-continuous-glucose-monitor"
+   "link": "https://www.fda.gov/news-events/press-announcements/fda-clears-first-over-counter-continuous-glucose-monitor",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "apphtn",
@@ -1121,7 +1319,10 @@
    "name": "Alertas de hipertensión en el reloj (Apple Watch)",
    "desc": "Modelos de aprendizaje automático sobre 30 días de señal óptica (PPG); autorización de la FDA en septiembre de 2025.",
    "ref": "Apple, documento de validación (septiembre de 2025)",
-   "link": "https://9to5mac.com/2025/09/11/apple-watch-hypertension-alerts-feature-receives-fda-clearance/"
+   "link": "https://9to5mac.com/2025/09/11/apple-watch-hypertension-alerts-feature-receives-fda-clearance/",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "ecgwatch",
@@ -1136,7 +1337,10 @@
    "name": "ECG en el reloj (Apple Watch Series 4)",
    "desc": "Electrocardiograma de una derivación en un reloj de consumo.",
    "ref": "Apple, 2018",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "leonardo",
@@ -1151,7 +1355,10 @@
    "name": "Bocetos de podómetro (Leonardo da Vinci)",
    "desc": "Mecanismo que cuenta pasos con el balanceo de la pierna.",
    "ref": "Fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "manpokei",
@@ -1166,7 +1373,10 @@
    "name": "Podómetro Manpo-kei",
    "desc": "Medidor de «10 000 pasos» que populariza contar la actividad diaria.",
    "ref": "Japón, 1965",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "adxl",
@@ -1181,7 +1391,10 @@
    "name": "Acelerómetro MEMS en chip (ADXL50)",
    "desc": "Nació para activar airbags; abarató los sensores de movimiento que hoy usan relojes, IMU y balones.",
    "ref": "DigiKey / Analog Devices",
-   "link": "https://www.digikey.com/en/blog/mems-sensors-are-good-but-the-revolution-is-just-beginning"
+   "link": "https://www.digikey.com/en/blog/mems-sensors-are-good-but-the-revolution-is-just-beginning",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "freedson",
@@ -1196,7 +1409,10 @@
    "name": "Puntos de corte de acelerometría (Freedson)",
    "desc": "Convierte cuentas del acelerómetro en intensidad de actividad física.",
    "ref": "Freedson PS et al., Med Sci Sports Exerc 1998",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "nikeipod",
@@ -1211,7 +1427,10 @@
    "name": "Nike+iPod Sport Kit",
    "desc": "Sensor en la zapatilla que envía ritmo y distancia al reproductor de música.",
    "ref": "Apple, nota de prensa 23-05-2006",
-   "link": "https://www.apple.com/newsroom/2006/05/23Nike-and-Apple-Team-Up-to-Launch-Nike-iPod/"
+   "link": "https://www.apple.com/newsroom/2006/05/23Nike-and-Apple-Team-Up-to-Launch-Nike-iPod/",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "xsens",
@@ -1226,7 +1445,10 @@
    "name": "Traje inercial Moven / MVN (Xsens)",
    "desc": "Varias IMU estiman la cinemática de todo el cuerpo fuera del laboratorio; MVN Biomech en 2009.",
    "ref": "Xsens (Wikipedia, historia de la empresa)",
-   "link": "https://en.wikipedia.org/wiki/Xsens"
+   "link": "https://en.wikipedia.org/wiki/Xsens",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "iphone",
@@ -1241,7 +1463,10 @@
    "name": "Smartphone con acelerómetro",
    "desc": "Pone sensores, cámara y cómputo en el bolsillo de cada deportista.",
    "ref": "Apple iPhone, 2007",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "fitbit",
@@ -1256,7 +1481,10 @@
    "name": "Pulsera de actividad (Fitbit)",
    "desc": "Conteo de pasos y sueño como producto de consumo masivo.",
    "ref": "Fitbit, 2009",
-   "link": ""
+   "link": "",
+   "mide": "rec",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "whoopcoach",
@@ -1271,7 +1499,10 @@
    "name": "WHOOP Coach (GPT-4)",
    "desc": "Primer wearable con asesoría conversacional generada con un modelo de lenguaje.",
    "ref": "WHOOP, nota de prensa 26-09-2023",
-   "link": "https://www.whoop.com/us/en/press-center/whoop-unveils-the-new-whoop-coach-powered-by-openai/"
+   "link": "https://www.whoop.com/us/en/press-center/whoop-unveils-the-new-whoop-coach-powered-by-openai/",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "garminai",
@@ -1286,7 +1517,10 @@
    "name": "Garmin Connect+ con Active Intelligence",
    "desc": "Suscripción anunciada en marzo de 2025 con resúmenes y consejos generados con IA.",
    "ref": "TechRadar, 2025",
-   "link": "https://www.techradar.com/health-fitness/fitness-trackers/garmin-is-embracing-ai-with-a-keen-sense-of-authenticity-according-to-its-coo-but-acquired-trainingpeaks-for-consumers-who-want-to-engage-with-a-human-coach"
+   "link": "https://www.techradar.com/health-fitness/fitness-trackers/garmin-is-embracing-ai-with-a-keen-sense-of-authenticity-according-to-its-coo-but-acquired-trainingpeaks-for-consumers-who-want-to-engage-with-a-human-coach",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "rieussec",
@@ -1301,7 +1535,10 @@
    "name": "Cronógrafo para carreras de caballos (Rieussec)",
    "desc": "Mide intervalos de tiempo durante una carrera.",
    "ref": "Rieussec, 1821",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "photofinish",
@@ -1316,7 +1553,10 @@
    "name": "Foto-finish olímpico (Londres 1948)",
    "desc": "La cámara de llegada decide los finales ajustados.",
    "ref": "Juegos Olímpicos de Londres 1948",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "champion",
@@ -1331,7 +1571,10 @@
    "name": "Chip de cronometraje (ChampionChip)",
    "desc": "Transpondedor en la zapatilla: tiempo individual en carreras masivas.",
    "ref": "ChampionChip, 1994",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "prozone",
@@ -1346,7 +1589,10 @@
    "name": "Tracking óptico de partidos (Prozone)",
    "desc": "Fundada en Leeds en 1995; cámaras fijas registran la posición de cada jugador.",
    "ref": "SVG, compra de Prozone por STATS (2015)",
-   "link": "https://www.sportsvideo.org/2015/05/05/stats-acquires-prozone/"
+   "link": "https://www.sportsvideo.org/2015/05/05/stats-acquires-prozone/",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "gps",
@@ -1361,7 +1607,10 @@
    "name": "GPS civil de precisión",
    "desc": "El fin de la disponibilidad selectiva mejora la precisión para uso civil.",
    "ref": "Mayo de 2000",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "hawkeye",
@@ -1376,7 +1625,10 @@
    "name": "Hawk-Eye",
    "desc": "Triangulación con varias cámaras para reconstruir la trayectoria de la pelota.",
    "ref": "ITF, documento sobre cantado de líneas (2021)",
-   "link": "https://itftennis.com/media/7203/line-calling.pdf"
+   "link": "https://itftennis.com/media/7203/line-calling.pdf",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "hawkchallenge",
@@ -1391,7 +1643,10 @@
    "name": "Desafío con Hawk-Eye en tenis",
    "desc": "Primer uso oficial en un torneo del circuito (Miami, 2006); ese año llega al US Open.",
    "ref": "Prensa especializada en tenis",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "sportvu",
@@ -1406,7 +1661,10 @@
    "name": "SportVU en todas las arenas de la NBA",
    "desc": "Seis cámaras por arena registran jugadores y balón en cada partido desde 2013-14.",
    "ref": "NBA, comunicado con STATS LLC",
-   "link": "https://pr.nba.com/nba-stats-llc-partnership"
+   "link": "https://pr.nba.com/nba-stats-llc-partnership",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "secondspectrum",
@@ -1421,7 +1679,10 @@
    "name": "Second Spectrum (NBA)",
    "desc": "Reemplaza a SportVU desde 2017-18 con visión por computador y aprendizaje automático.",
    "ref": "NBA, comunicado 22-09-2016",
-   "link": "https://pr.nba.com/nba-announces-multiyear-partnership-sportradar-second-spectrum"
+   "link": "https://pr.nba.com/nba-announces-multiyear-partnership-sportradar-second-spectrum",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "var",
@@ -1436,7 +1697,10 @@
    "name": "VAR en el Mundial 2018",
    "desc": "Revisión por video integrada al arbitraje.",
    "ref": "FIFA, Mundial de Rusia 2018",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "jss",
@@ -1451,7 +1715,10 @@
    "name": "Apoyo al juzgamiento en gimnasia (Fujitsu–FIG)",
    "desc": "Láser 3D e IA para revisar dificultad; uso oficial en el Mundial de Stuttgart 2019.",
    "ref": "Fujitsu, nota de prensa 02-10-2019",
-   "link": "https://www.fujitsu.com/global/about/resources/news/press-releases/2019/1002-01.html"
+   "link": "https://www.fujitsu.com/global/about/resources/news/press-releases/2019/1002-01.html",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "omega2024",
@@ -1466,7 +1733,10 @@
    "name": "Visión por computador de OMEGA (París 2024)",
    "desc": "Cámaras con modelos de IA por deporte miden saltos, velocidades y técnica.",
    "ref": "COI, 2024",
-   "link": "https://olympics.com/ioc/news/omega-s-latest-innovations-providing-more-insights-for-olympic-fans-than-ever-before"
+   "link": "https://olympics.com/ioc/news/omega-s-latest-innovations-providing-more-insights-for-olympic-fans-than-ever-before",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "refcam",
@@ -1481,7 +1751,10 @@
    "name": "Cámaras corporales de árbitros (Mundial de Clubes 2025)",
    "desc": "Vista en primera persona del árbitro en las transmisiones; FIFA la califica de éxito y la mejora para 2026.",
    "ref": "FIFA, entrevista a Pierluigi Collina (julio de 2025)",
-   "link": "https://inside.fifa.com/en/news/pierluigi-collina-interview-ref-cam-club-world-cup-2025"
+   "link": "https://inside.fifa.com/en/news/pierluigi-collina-interview-ref-cam-club-world-cup-2025",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "abs2026",
@@ -1496,7 +1769,10 @@
    "name": "Sistema de desafío ABS en la MLB",
    "desc": "Desde 2026 cada equipo puede desafiar dos cantos de bola o strike por partido; cámaras rastrean el lanzamiento.",
    "ref": "MLB, comunicado 23-09-2025",
-   "link": "https://www.mlb.com/press-release/press-release-mlb-announces-abs-challenge-system-coming-to-the-major-leagues-beginning-in-the-2026-season"
+   "link": "https://www.mlb.com/press-release/press-release-mlb-announces-abs-challenge-system-coming-to-the-major-leagues-beginning-in-the-2026-season",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "avatars",
@@ -1511,7 +1787,10 @@
    "name": "Avatares 3D con IA y fuera de juego semiautomático avanzado",
    "desc": "Cada jugador del Mundial 2026 es escaneado en 3D; las alertas de fuera de juego claro llegan directo a los árbitros.",
    "ref": "FIFA, innovaciones del Mundial 2026 (03-06-2026)",
-   "link": "https://inside.fifa.com/en/news/offside-decisions-referee-body-cams-innovation-world-cup-2026"
+   "link": "https://inside.fifa.com/en/news/offside-decisions-referee-body-cams-innovation-world-cup-2026",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "elc2025",
@@ -1526,7 +1805,10 @@
    "name": "Cantado electrónico de líneas en todo el circuito ATP",
    "desc": "Desde 2025 el sistema electrónico reemplaza a los jueces de línea en todos los torneos ATP.",
    "ref": "ATP, anuncio de abril de 2023",
-   "link": "https://www.atptour.com/en/news/electronic-line-calling-release-april-2023"
+   "link": "https://www.atptour.com/en/news/electronic-line-calling-release-april-2023",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "olimpia",
@@ -1541,7 +1823,10 @@
    "name": "Registro de vencedores olímpicos",
    "desc": "Listas de ganadores desde 776 a. C., compiladas siglos después: el primer «dato» deportivo.",
    "ref": "Tradición clásica; fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "inv",
+   "ctx": "com"
   },
   {
    "id": "banister",
@@ -1556,7 +1841,10 @@
    "name": "Modelo fitness-fatiga (Banister)",
    "desc": "El rendimiento como balance entre adaptación y fatiga de las cargas.",
    "ref": "Banister EW et al., 1975",
-   "link": ""
+   "link": "",
+   "mide": "rec",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "james",
@@ -1571,7 +1859,10 @@
    "name": "Sabermetría (Bill James)",
    "desc": "Análisis estadístico del béisbol; precursor de la analítica moderna.",
    "ref": "Baseball Abstract, 1977",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "opta",
@@ -1586,7 +1877,10 @@
    "name": "Datos de eventos de partido (Opta)",
    "desc": "Codificación de cada acción del juego; hoy parte de Stats Perform.",
    "ref": "Stats Perform (Wikipedia)",
-   "link": "https://en.wikipedia.org/wiki/STATS_LLC"
+   "link": "https://en.wikipedia.org/wiki/STATS_LLC",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "foster",
@@ -1601,7 +1895,10 @@
    "name": "Carga interna por sesión, sRPE (Foster)",
    "desc": "Esfuerzo percibido × duración: medida simple de la carga de entrenamiento.",
    "ref": "Foster C et al., J Strength Cond Res 2001",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "moneyball",
@@ -1616,7 +1913,10 @@
    "name": "Moneyball",
    "desc": "Libro de M. Lewis que populariza la analítica en la gestión deportiva.",
    "ref": "Lewis M, 2003",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "tal",
+   "ctx": "com"
   },
   {
    "id": "pixellot",
@@ -1631,7 +1931,10 @@
    "name": "Producción automática de video (Pixellot)",
    "desc": "Cámaras sin operador: redes neuronales siguen el juego y generan resúmenes.",
    "ref": "Pixellot (Wikipedia)",
-   "link": "https://en.wikipedia.org/wiki/Pixellot"
+   "link": "https://en.wikipedia.org/wiki/Pixellot",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "gabbett",
@@ -1646,7 +1949,10 @@
    "name": "Paradoja carga-prevención (Gabbett)",
    "desc": "Relaciona picos de carga aguda:crónica con lesión; debatida después.",
    "ref": "Gabbett TJ. Br J Sports Med 2016;50:273-280",
-   "link": "https://doi.org/10.1136/bjsports-2015-095788"
+   "link": "https://doi.org/10.1136/bjsports-2015-095788",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "veo",
@@ -1661,7 +1967,10 @@
    "name": "Cámara con IA para fútbol amateur (Veo)",
    "desc": "Dos cámaras 4K panorámicas y aprendizaje profundo que sigue la acción.",
    "ref": "TechCrunch, 30-08-2017",
-   "link": "https://techcrunch.com/2017/08/30/veo/"
+   "link": "https://techcrunch.com/2017/08/30/veo/",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "rossi",
@@ -1676,7 +1985,10 @@
    "name": "Predicción de lesiones con GPS y ML (Rossi)",
    "desc": "Árboles de decisión sobre carga GPS para pronosticar lesiones en fútbol profesional.",
    "ref": "Rossi A et al., PLoS One 2018;13:e0201264",
-   "link": "https://doi.org/10.1371/journal.pone.0201264"
+   "link": "https://doi.org/10.1371/journal.pone.0201264",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "tacticai",
@@ -1691,7 +2003,10 @@
    "name": "TacticAI (DeepMind y Liverpool FC)",
    "desc": "Aprendizaje profundo geométrico que analiza y propone tácticas de tiros de esquina.",
    "ref": "Wang Z et al., Nat Commun 2024;15:1906",
-   "link": "https://doi.org/10.1038/s41467-024-45965-x"
+   "link": "https://doi.org/10.1038/s41467-024-45965-x",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "stravaai",
@@ -1706,7 +2021,10 @@
    "name": "Strava Athlete Intelligence",
    "desc": "IA generativa que resume tendencias de ritmo, pulso y esfuerzo de los últimos 30 días.",
    "ref": "Strava, nota de prensa 03-10-2024",
-   "link": "https://prnewswire.com/news-releases/stravas-athlete-intelligence-translates-workout-data-into-simple-and-personalized-insights-302266680.html"
+   "link": "https://prnewswire.com/news-releases/stravas-athlete-intelligence-translates-workout-data-into-simple-and-personalized-insights-302266680.html",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "aipro",
@@ -1721,7 +2039,10 @@
    "name": "Football AI Pro (FIFA y Lenovo)",
    "desc": "Asistente de IA generativa de análisis para las 48 selecciones del Mundial 2026; no se usa durante el juego.",
    "ref": "FIFA, comunicado 07-01-2026",
-   "link": "https://inside.fifa.com/media-releases/lenovo-tech-world-ai-powered-innovations-world-cup-2026"
+   "link": "https://inside.fifa.com/media-releases/lenovo-tech-world-ai-powered-innovations-world-cup-2026",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "leckey",
@@ -1736,7 +2057,10 @@
    "name": "Revisión: ML para riesgo de lesión (Leckey et al.)",
    "desc": "Algunos modelos rinden bien, pero su utilidad clínica sigue limitada.",
    "ref": "Leckey C et al., Br J Sports Med 2025;59:491-500",
-   "link": "https://doi.org/10.1136/bjsports-2024-108576"
+   "link": "https://doi.org/10.1136/bjsports-2024-108576",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "turing",
@@ -2576,7 +2900,10 @@
    "name": "Zapatilla de lona con suela de goma",
    "desc": "Calzado de lona y caucho vulcanizado para playa y deporte; antecesor de la zapatilla moderna.",
    "ref": "Historia del calzado deportivo, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "converse",
@@ -2591,7 +2918,10 @@
    "name": "Converse All Star",
    "desc": "Zapatilla de lona y caucho para baloncesto; el calzado de cancha más vendido del siglo XX.",
    "ref": "Converse, 1917",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "adidas49",
@@ -2606,7 +2936,10 @@
    "name": "Nacen Adidas y Puma",
    "desc": "La separación de los hermanos Dassler crea dos marcas que impulsan el calzado de fútbol y atletismo.",
    "ref": "Adidas, 1949; Puma, 1948",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "onitsuka",
@@ -2621,7 +2954,10 @@
    "name": "Onitsuka Tiger (Asics)",
    "desc": "Calzado japonés de baloncesto y maratón; base de Asics.",
    "ref": "Onitsuka, 1949",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "eva",
@@ -2636,7 +2972,10 @@
    "name": "Mediasuela de EVA",
    "desc": "La espuma de etileno-vinil-acetato aligera y amortigua la zapatilla de correr.",
    "ref": "Historia del calzado de running, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "rudyair",
@@ -2651,7 +2990,10 @@
    "name": "Patente de la cámara de aire (Rudy)",
    "desc": "Plantilla con gas encapsulado que da origen a Nike Air.",
    "ref": "Rudy MF, patente US 4,183,156 (presentada en 1977)",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "gel",
@@ -2666,7 +3008,10 @@
    "name": "Amortiguación GEL (Asics)",
    "desc": "Gel de silicona en el talón para disipar el impacto.",
    "ref": "Asics, 1986",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "pump",
@@ -2681,7 +3026,10 @@
    "name": "Reebok Pump",
    "desc": "Cámara inflable para ajustar la zapatilla al pie.",
    "ref": "Reebok, 1989",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "nikefree",
@@ -2696,7 +3044,10 @@
    "name": "Nike Free",
    "desc": "Zapatilla flexible inspirada en correr descalzo.",
    "ref": "Nike, 2004",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "hoka",
@@ -2711,7 +3062,10 @@
    "name": "Calzado maximalista (Hoka)",
    "desc": "Mediasuelas altas y blandas con geometría de balancín.",
    "ref": "Hoka One One, 2009",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "lieberman2010",
@@ -2726,7 +3080,10 @@
    "name": "Pisada descalza y calzada (Lieberman)",
    "desc": "El apoyo de antepié de los corredores descalzos reduce el pico de impacto.",
    "ref": "Lieberman DE et al., Nature 2010;463:531-535",
-   "link": "https://doi.org/10.1038/nature08723"
+   "link": "https://doi.org/10.1038/nature08723",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "boost",
@@ -2741,7 +3098,10 @@
    "name": "Espuma Boost (Adidas)",
    "desc": "Mediasuela de TPU expandido con alto retorno de energía.",
    "ref": "Adidas, 2013",
-   "link": ""
+   "link": "",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "nigg2015",
@@ -2756,7 +3116,10 @@
    "name": "Calzado y lesión: el filtro de confort",
    "desc": "Cuestiona el control de la pronación y propone el confort y la trayectoria de movimiento preferida.",
    "ref": "Nigg BM et al., Br J Sports Med 2015;49:1290-1294",
-   "link": "https://doi.org/10.1136/bjsports-2015-095054"
+   "link": "https://doi.org/10.1136/bjsports-2015-095054",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "lab"
   },
   {
    "id": "futurecraft",
@@ -2771,7 +3134,10 @@
    "name": "Mediasuela impresa en 3D (Futurecraft 4D)",
    "desc": "Retícula impresa con luz digital que ajusta la amortiguación por zonas.",
    "ref": "Adidas y Carbon, 2017",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "hoogkamer2018",
@@ -2786,7 +3152,10 @@
    "name": "Ahorro energético con zapatillas de placa",
    "desc": "Mide en laboratorio un 4 % menos de costo energético con el prototipo Vaporfly.",
    "ref": "Hoogkamer W et al., Sports Med 2018;48:1009-1019",
-   "link": "https://doi.org/10.1007/s40279-017-0811-2"
+   "link": "https://doi.org/10.1007/s40279-017-0811-2",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "mas"
   },
   {
    "id": "kipchoge159",
@@ -2801,7 +3170,10 @@
    "name": "Maratón en menos de dos horas (INEOS 1:59)",
    "desc": "Kipchoge corre 1:59:40 en Viena con 41 liebres, láser guía y calzado de placa; no es récord oficial.",
    "ref": "World Athletics, 12 de octubre de 2019",
-   "link": "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna"
+   "link": "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "smartinsole",
@@ -2816,7 +3188,10 @@
    "name": "Plantillas con sensores e IA",
    "desc": "Estiman carga, cadencia y técnica de carrera con algoritmos.",
    "ref": "Productos comerciales, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "wa2024",
@@ -2831,7 +3206,10 @@
    "name": "Suela de 20 mm en pista (World Athletics)",
    "desc": "Desde el 1 de noviembre de 2024 toda prueba de pista limita la suela a 20 mm (ruta, 40 mm); prohíbe tecnología de sensores en el calzado.",
    "ref": "World Athletics, reglamento de calzado aprobado en 2021",
-   "link": "https://worldathletics.org/news/press-releases/new-athletic-shoe-regulations-approved-2022"
+   "link": "https://worldathletics.org/news/press-releases/new-athletic-shoe-regulations-approved-2022",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "golfdimples",
@@ -2846,7 +3224,10 @@
    "name": "Patente de la pelota de golf con hoyuelos",
    "desc": "Los hoyuelos reducen la resistencia y aumentan la sustentación.",
    "ref": "Taylor W, patente británica, 1905",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "telstar",
@@ -2861,7 +3242,10 @@
    "name": "Balón Telstar",
    "desc": "Balón de 32 paneles blanco y negro diseñado para verse en televisión.",
    "ref": "Adidas, Mundial 1970",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "esp",
+   "ctx": "com"
   },
   {
    "id": "nocsae",
@@ -2876,7 +3260,10 @@
    "name": "Norma de cascos NOCSAE",
    "desc": "Primera norma de desempeño para cascos de fútbol americano.",
    "ref": "NOCSAE, 1973",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "raquetahead",
@@ -2891,7 +3278,10 @@
    "name": "Raqueta de gran tamaño (Head)",
    "desc": "Howard Head patenta la raqueta de cabeza grande con mayor punto dulce.",
    "ref": "Head H, patente de EE. UU., 1976",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "metalwood",
@@ -2906,7 +3296,10 @@
    "name": "Madera metálica de golf",
    "desc": "Cabeza hueca de acero que aumenta la distancia del golpe.",
    "ref": "TaylorMade, 1979",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "jabalina86",
@@ -2921,7 +3314,10 @@
    "name": "Nueva jabalina (IAAF 1986)",
    "desc": "Se adelanta el centro de gravedad para acortar los lanzamientos y que la jabalina clave de punta.",
    "ref": "IAAF, reglamento 1986",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "aerobars",
@@ -2936,7 +3332,10 @@
    "name": "Manillar aerodinámico en el Tour",
    "desc": "LeMond gana el Tour de 1989 por 8 s con manillar de triatlón y casco aerodinámico.",
    "ref": "Tour de Francia 1989",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "lotus108",
@@ -2951,7 +3350,10 @@
    "name": "Bicicleta monocasco de carbono (Lotus 108)",
    "desc": "Cuadro monocasco aerodinámico; Boardman gana el oro en Barcelona 1992.",
    "ref": "Lotus Engineering, 1992",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "parabolic",
@@ -2966,7 +3368,10 @@
    "name": "Esquí parabólico",
    "desc": "Esquís con cintura marcada que facilitan el giro conducido.",
    "ref": "Elan SCX, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "ucilugano",
@@ -2981,7 +3386,10 @@
    "name": "Carta de Lugano (UCI)",
    "desc": "La UCI limita la forma de las bicicletas para que prime el atleta sobre la máquina.",
    "ref": "UCI, 1996",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "mips",
@@ -2996,7 +3404,10 @@
    "name": "Casco con capa de baja fricción (MIPS)",
    "desc": "Capa interna que reduce la rotación de la cabeza en impactos oblicuos.",
    "ref": "MIPS, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "jabulani",
@@ -3011,7 +3422,10 @@
    "name": "Balón Jabulani",
    "desc": "Balón termosellado de 8 paneles; su vuelo irregular impulsó estudios aerodinámicos.",
    "ref": "Adidas, Mundial 2010",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "smartball",
@@ -3026,7 +3440,10 @@
    "name": "Balón inteligente miCoach",
    "desc": "Balón con sensores que mide velocidad, efecto y trayectoria del disparo.",
    "ref": "Adidas, 2014",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "mondotrack",
@@ -3041,7 +3458,10 @@
    "name": "Pista prefabricada de caucho (Mondo)",
    "desc": "Superficie de atletismo vulcanizada usada en Montreal 1976.",
    "ref": "Mondo, 1976",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "hockeyturf",
@@ -3056,7 +3476,10 @@
    "name": "Hockey olímpico en césped sintético",
    "desc": "Montreal 1976 lleva el hockey al césped artificial y cambia el juego.",
    "ref": "Juegos Olímpicos de Montreal 1976",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "turf3g",
@@ -3071,7 +3494,10 @@
    "name": "Césped artificial de tercera generación",
    "desc": "Fibras largas con relleno de caucho y arena que imitan el césped natural.",
    "ref": "Industria del césped, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "fastskin",
@@ -3086,7 +3512,10 @@
    "name": "Bañador Fastskin",
    "desc": "Tejido inspirado en la piel de tiburón que cubre el cuerpo.",
    "ref": "Speedo, 2000",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "fifaturf",
@@ -3101,7 +3530,10 @@
    "name": "Concepto de calidad FIFA para césped artificial",
    "desc": "Ensayos de rebote, rodadura y tracción para certificar campos sintéticos.",
    "ref": "FIFA Quality Concept, 2001",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "compression",
@@ -3116,7 +3548,10 @@
    "name": "Ropa de compresión deportiva",
    "desc": "Prendas de compresión graduada para rendimiento y recuperación.",
    "ref": "Productos comerciales, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "imp",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "smarttextile",
@@ -3131,7 +3566,10 @@
    "name": "Camiseta con sensores",
    "desc": "Textil con electrodos que registra ECG, respiración y movimiento.",
    "ref": "Hexoskin y otros, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "daguerre",
@@ -3146,7 +3584,10 @@
    "name": "Daguerrotipo",
    "desc": "Primer proceso fotográfico práctico; empieza el registro visual del cuerpo.",
    "ref": "Daguerre, 1839",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "lumiere",
@@ -3161,7 +3602,10 @@
    "name": "Cinematógrafo",
    "desc": "Imágenes en movimiento que permiten estudiar el gesto cuadro a cuadro.",
    "ref": "Hermanos Lumière, 1895",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "edgerton",
@@ -3176,7 +3620,10 @@
    "name": "Estroboscopio electrónico (Edgerton)",
    "desc": "Destellos de microsegundos que congelan el movimiento rápido.",
    "ref": "Edgerton HE, MIT, 1931",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "tv1936",
@@ -3191,7 +3638,10 @@
    "name": "Primeros Juegos televisados",
    "desc": "Berlín 1936 se transmite por televisión en circuito cerrado.",
    "ref": "Juegos Olímpicos de Berlín 1936",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "esp",
+   "ctx": "lab"
   },
   {
    "id": "ampex",
@@ -3206,7 +3656,10 @@
    "name": "Grabadora de video Ampex",
    "desc": "Primera grabadora de video comercial; permite repetir jugadas.",
    "ref": "Ampex VRX-1000, 1956",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "steadicam",
@@ -3221,7 +3674,10 @@
    "name": "Steadicam",
    "desc": "Estabilizador que permite seguir al deportista en movimiento.",
    "ref": "Brown G, 1975",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "highspeed",
@@ -3236,7 +3692,10 @@
    "name": "Cámaras digitales de alta velocidad",
    "desc": "Miles de cuadros por segundo para impactos, lanzamientos y saltos.",
    "ref": "Industria, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "dartfish",
@@ -3251,7 +3710,10 @@
    "name": "Dartfish: análisis de video deportivo",
    "desc": "Superposición y comparación de gestos en video.",
    "ref": "Dartfish, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "gopro",
@@ -3266,7 +3728,10 @@
    "name": "Cámara de acción GoPro",
    "desc": "Cámara pequeña y resistente con el punto de vista del deportista.",
    "ref": "GoPro, 2004",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "drone",
@@ -3281,7 +3746,10 @@
    "name": "Drones con cámara",
    "desc": "Toma aérea estable para táctica y deportes al aire libre.",
    "ref": "DJI Phantom, 2013",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "slowmophone",
@@ -3296,7 +3764,10 @@
    "name": "Cámara lenta en el celular",
    "desc": "Video a 120 cuadros por segundo en un teléfono: el análisis de salto y técnica llega a todos.",
    "ref": "Apple iPhone 5s, 2013",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "bernstein",
@@ -3311,7 +3782,10 @@
    "name": "Ciclografía de Bernstein",
    "desc": "Fotografía de puntos luminosos para estudiar la coordinación motora.",
    "ref": "Bernstein N, década de 1920",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "dlt",
@@ -3326,7 +3800,10 @@
    "name": "Transformación lineal directa (DLT)",
    "desc": "Calibración de cámaras para reconstruir coordenadas 3D desde varias vistas.",
    "ref": "Abdel-Aziz YI, Karara HM, 1971 (reimpr. Photogramm Eng Remote Sens 2015;81:103-107)",
-   "link": "https://doi.org/10.14358/PERS.81.2.103"
+   "link": "https://doi.org/10.14358/PERS.81.2.103",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "motionanalysis",
@@ -3341,7 +3818,10 @@
    "name": "Motion Analysis Corporation",
    "desc": "Captura óptica con video para laboratorios de marcha y deporte.",
    "ref": "Motion Analysis, 1982",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "grood",
@@ -3356,7 +3836,10 @@
    "name": "Sistema de coordenadas articulares (Grood y Suntay)",
    "desc": "Ángulos de rodilla en términos clínicos; base de los estándares de la ISB.",
    "ref": "Grood ES, Suntay WJ, J Biomech Eng 1983;105:136-144",
-   "link": "https://doi.org/10.1115/1.3138397"
+   "link": "https://doi.org/10.1115/1.3138397",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "lab"
   },
   {
    "id": "c3d",
@@ -3371,7 +3854,10 @@
    "name": "Formato C3D",
    "desc": "Archivo estándar para marcadores, fuerzas y señales analógicas.",
    "ref": "Motion Lab Systems, 1987",
-   "link": "https://www.c3d.org"
+   "link": "https://www.c3d.org",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "qualisys",
@@ -3386,7 +3872,10 @@
    "name": "Qualisys",
    "desc": "Cámaras infrarrojas de captura de movimiento; patrón de oro del LCM.",
    "ref": "Qualisys AB, 1989",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "delp1990",
@@ -3401,7 +3890,10 @@
    "name": "Modelo musculoesquelético SIMM (Delp)",
    "desc": "Modelo gráfico de la extremidad inferior; antecesor de OpenSim.",
    "ref": "Delp SL et al., IEEE Trans Biomed Eng 1990;37:757-767",
-   "link": "https://doi.org/10.1109/10.102791"
+   "link": "https://doi.org/10.1109/10.102791",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "davis1991",
@@ -3416,7 +3908,10 @@
    "name": "Protocolo de marcha de Davis",
    "desc": "Técnica de recolección y reducción de datos para la marcha clínica.",
    "ref": "Davis RB et al., Hum Mov Sci 1991;10:575-587",
-   "link": "https://doi.org/10.1016/0167-9457(91)90046-Z"
+   "link": "https://doi.org/10.1016/0167-9457(91)90046-Z",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "lab"
   },
   {
    "id": "cappozzo",
@@ -3431,7 +3926,10 @@
    "name": "Calibración anatómica (CAST)",
    "desc": "Marcadores técnicos y puntos anatómicos calibrados para estimar la pose de cada hueso.",
    "ref": "Cappozzo A et al., Clin Biomech 1995;10:171-178",
-   "link": "https://doi.org/10.1016/0268-0033(95)91394-T"
+   "link": "https://doi.org/10.1016/0268-0033(95)91394-T",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "isb2002",
@@ -3446,7 +3944,10 @@
    "name": "Estándar ISB de ejes articulares (tobillo, cadera, columna)",
    "desc": "La Sociedad Internacional de Biomecánica fija cómo reportar los ángulos articulares.",
    "ref": "Wu G et al., J Biomech 2002;35:543-548",
-   "link": "https://doi.org/10.1016/S0021-9290(01)00222-6"
+   "link": "https://doi.org/10.1016/S0021-9290(01)00222-6",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "isb2005",
@@ -3461,7 +3962,10 @@
    "name": "Estándar ISB (hombro, codo, muñeca y mano)",
    "desc": "Segunda parte del estándar de ejes articulares.",
    "ref": "Wu G et al., J Biomech 2005;38:981-992",
-   "link": "https://doi.org/10.1016/j.jbiomech.2004.05.042"
+   "link": "https://doi.org/10.1016/j.jbiomech.2004.05.042",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "anybody",
@@ -3476,7 +3980,10 @@
    "name": "AnyBody Modeling System",
    "desc": "Simulación musculoesquelética de cuerpo completo para estimar fuerzas musculares.",
    "ref": "Damsgaard M et al., Simul Model Pract Theory 2006;14:1100-1111",
-   "link": "https://doi.org/10.1016/j.simpat.2006.09.001"
+   "link": "https://doi.org/10.1016/j.simpat.2006.09.001",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "smpl",
@@ -3491,7 +3998,10 @@
    "name": "Modelo corporal SMPL",
    "desc": "Modelo paramétrico de forma y pose humana para reconstruir cuerpos en 3D desde video.",
    "ref": "Loper M et al., ACM Trans Graph 2015;34:248",
-   "link": "https://doi.org/10.1145/2816795.2818013"
+   "link": "https://doi.org/10.1145/2816795.2818013",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "kinatrax",
@@ -3506,7 +4016,10 @@
    "name": "Biomecánica sin marcadores en béisbol",
    "desc": "Cámaras en el estadio que calculan la cinemática del lanzador en partido.",
    "ref": "KinaTrax, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "blazepose",
@@ -3521,7 +4034,10 @@
    "name": "MediaPipe BlazePose",
    "desc": "Estimación de pose ligera en tiempo real en el celular.",
    "ref": "Bazarevsky V et al., arXiv 2020",
-   "link": "https://arxiv.org/abs/2006.10204"
+   "link": "https://arxiv.org/abs/2006.10204",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "needham2021",
@@ -3536,7 +4052,10 @@
    "name": "Exactitud de la pose sin marcadores (Needham)",
    "desc": "Compara OpenPose, AlphaPose y DeepLabCut con captura óptica al correr, saltar y caminar.",
    "ref": "Needham L et al., Sci Rep 2021;11:20673",
-   "link": "https://doi.org/10.1038/s41598-021-00212-x"
+   "link": "https://doi.org/10.1038/s41598-021-00212-x",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "pose2sim",
@@ -3551,7 +4070,10 @@
    "name": "Pose2Sim",
    "desc": "Paquete abierto en Python: triangula poses 2D de varias cámaras y calcula cinemática 3D con OpenSim.",
    "ref": "Pagnon D, Domalain M, Reveret L, J Open Source Softw 2022;7:4362",
-   "link": "https://doi.org/10.21105/joss.04362"
+   "link": "https://doi.org/10.21105/joss.04362",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "sportsvlm",
@@ -3566,7 +4088,10 @@
    "name": "Modelos de visión y lenguaje para video deportivo",
    "desc": "Modelos multimodales que describen técnica y jugadas a partir del video.",
    "ref": "Tendencia 2025, aproximada",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "bertec",
@@ -3581,7 +4106,10 @@
    "name": "Bertec",
    "desc": "Plataformas de fuerza y cintas instrumentadas para investigación.",
    "ref": "Bertec, 1987",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "imtp",
@@ -3596,7 +4124,10 @@
    "name": "Tirón isométrico a medio muslo (IMTP)",
    "desc": "Prueba de fuerza máxima isométrica sobre plataforma.",
    "ref": "Haff GG et al., J Strength Cond Res 1997;11:269-272",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "kram1998",
@@ -3611,7 +4142,10 @@
    "name": "Cinta de correr instrumentada (Kram)",
    "desc": "Cinta con plataforma de fuerza que mide las fuerzas de reacción en cada paso.",
    "ref": "Kram R et al., J Appl Physiol 1998;85:764-769",
-   "link": "https://doi.org/10.1152/jappl.1998.85.2.764"
+   "link": "https://doi.org/10.1152/jappl.1998.85.2.764",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "forcedecks",
@@ -3626,7 +4160,10 @@
    "name": "Plataformas dobles portátiles (ForceDecks)",
    "desc": "Plataformas con análisis automático de salto y asimetría para clubes.",
    "ref": "VALD, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "hawkin",
@@ -3641,7 +4178,10 @@
    "name": "Hawkin Dynamics",
    "desc": "Plataformas inalámbricas con análisis en la nube.",
    "ref": "Hawkin Dynamics, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "hill1938",
@@ -3656,7 +4196,10 @@
    "name": "Relación fuerza-velocidad del músculo (Hill)",
    "desc": "Ecuación hiperbólica entre fuerza y velocidad de acortamiento.",
    "ref": "Hill AV, Proc R Soc B 1938;126:136-195",
-   "link": "https://doi.org/10.1098/rspb.1938.0050"
+   "link": "https://doi.org/10.1098/rspb.1938.0050",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "jamar",
@@ -3671,7 +4214,10 @@
    "name": "Dinamómetro de mano Jamar",
    "desc": "Dinamómetro hidráulico de prensión, referencia clínica.",
    "ref": "Bechtol CO, 1954",
-   "link": ""
+   "link": "",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "lab"
   },
   {
    "id": "wingate",
@@ -3686,7 +4232,10 @@
    "name": "Test de Wingate",
    "desc": "Prueba de 30 s en cicloergómetro para potencia anaeróbica.",
    "ref": "Ayalon A, Inbar O, Bar-Or O, 1974",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "winter1979",
@@ -3701,7 +4250,10 @@
    "name": "Biomecánica del movimiento humano (Winter)",
    "desc": "Libro que sistematiza dinámica inversa, energía y filtrado.",
    "ref": "Winter DA, Wiley, 1979",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "concept2",
@@ -3716,7 +4268,10 @@
    "name": "Ergómetro de remo Concept2",
    "desc": "Remoergómetro de volante de aire con monitor de potencia.",
    "ref": "Concept2, 1981",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "biodex",
@@ -3731,7 +4286,10 @@
    "name": "Dinamómetro isocinético Biodex",
    "desc": "Dinamometría isocinética computarizada para evaluación y rehabilitación.",
    "ref": "Biodex, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "lab"
   },
   {
    "id": "tendo",
@@ -3746,7 +4304,10 @@
    "name": "Encoder lineal para pesas (Tendo)",
    "desc": "Transductor de cable que mide la velocidad de la barra.",
    "ref": "Tendo Sports Machines, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "powertap",
@@ -3761,7 +4322,10 @@
    "name": "Buje con potenciómetro (PowerTap)",
    "desc": "Potencia medida en la rueda trasera.",
    "ref": "PowerTap, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "gymaware",
@@ -3776,7 +4340,10 @@
    "name": "GymAware",
    "desc": "Encoder lineal con app para potencia y velocidad en levantamientos.",
    "ref": "Kinetic Performance, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "samozino",
@@ -3791,7 +4358,10 @@
    "name": "Perfil fuerza-velocidad (Samozino)",
    "desc": "Método simple para fuerza, velocidad y potencia en el salto.",
    "ref": "Samozino P et al., J Biomech 2008;41:2940-2945",
-   "link": "https://doi.org/10.1016/j.jbiomech.2008.07.028"
+   "link": "https://doi.org/10.1016/j.jbiomech.2008.07.028",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "badillo2010",
@@ -3806,7 +4376,10 @@
    "name": "La velocidad de la barra dosifica la carga",
    "desc": "La velocidad media predice el porcentaje de 1RM en press de banca.",
    "ref": "González-Badillo JJ, Sánchez-Medina L, Int J Sports Med 2010;31:347-352",
-   "link": "https://doi.org/10.1055/s-0030-1248333"
+   "link": "https://doi.org/10.1055/s-0030-1248333",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "vector",
@@ -3821,7 +4394,10 @@
    "name": "Pedales con potenciómetro (Garmin Vector)",
    "desc": "Potencia de cada pierna en los pedales.",
    "ref": "Garmin, 2012",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "kinvent",
@@ -3836,7 +4412,10 @@
    "name": "Dinamómetros conectados",
    "desc": "Sensores de fuerza portátiles con app para evaluación clínica.",
    "ref": "Kinvent y otros, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "sargent",
@@ -3851,7 +4430,10 @@
    "name": "Test de salto de Sargent",
    "desc": "Salto vertical marcado en la pared como prueba física.",
    "ref": "Sargent DA, Am Phys Educ Rev 1921;26:188-194",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "komibosco",
@@ -3866,7 +4448,10 @@
    "name": "Energía elástica en el salto (Komi y Bosco)",
    "desc": "El contramovimiento mejora el salto por almacenamiento elástico.",
    "ref": "Komi PV, Bosco C, Med Sci Sports 1978;10:261-265",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "linthorne",
@@ -3881,7 +4466,10 @@
    "name": "Salto vertical con plataforma de fuerza (Linthorne)",
    "desc": "Cómo calcular altura, potencia e impulso desde la curva de fuerza.",
    "ref": "Linthorne NP, Am J Phys 2001;69:1198-1204",
-   "link": "https://doi.org/10.1119/1.1397460"
+   "link": "https://doi.org/10.1119/1.1397460",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "optojump",
@@ -3896,7 +4484,10 @@
    "name": "Barras ópticas OptoJump",
    "desc": "Barras LED que miden tiempos de contacto y vuelo.",
    "ref": "Microgate, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "rsi",
@@ -3911,7 +4502,10 @@
    "name": "Índice de fuerza reactiva (RSI)",
    "desc": "Altura de salto entre tiempo de contacto para el ciclo estiramiento-acortamiento.",
    "ref": "Literatura de pliometría, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "harrismat",
@@ -3926,7 +4520,10 @@
    "name": "Alfombra de Harris-Beath",
    "desc": "Alfombra de tinta con relieve que marca zonas de presión en la huella.",
    "ref": "Harris RI, Beath T, 1947",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "chippaux",
@@ -3941,7 +4538,10 @@
    "name": "Índice de Chippaux-Smirak",
    "desc": "Ancho del mediopié entre ancho del antepié en la huella; base de ChakiYupana.",
    "ref": "Chippaux y Smirak, mediados del siglo XX (fecha aproximada)",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "emed",
@@ -3956,7 +4556,10 @@
    "name": "Plataformas y plantillas de presión (emed y pedar)",
    "desc": "Sensores capacitivos de presión plantar en plataforma y dentro del calzado.",
    "ref": "novel GmbH, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "cavanagh87",
@@ -3971,7 +4574,10 @@
    "name": "Índice del arco (Cavanagh y Rodgers)",
    "desc": "Proporción del área del mediopié en la huella para clasificar el arco.",
    "ref": "Cavanagh PR, Rodgers MM, J Biomech 1987;20:547-551",
-   "link": "https://doi.org/10.1016/0021-9290(87)90255-7"
+   "link": "https://doi.org/10.1016/0021-9290(87)90255-7",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "forriol",
@@ -3986,7 +4592,10 @@
    "name": "Huella plantar de 3 a 17 años (Forriol y Pascual)",
    "desc": "Miles de huellas infantiles analizadas con el índice de Chippaux-Smirak.",
    "ref": "Forriol F, Pascual J, Foot Ankle 1990;11:101-104",
-   "link": "https://doi.org/10.1177/107110079001100208"
+   "link": "https://doi.org/10.1177/107110079001100208",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "loadsol",
@@ -4001,7 +4610,10 @@
    "name": "Plantillas de fuerza inalámbricas (loadsol)",
    "desc": "Miden la fuerza normal bajo el pie en tiempo real con el celular.",
    "ref": "novel, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "laennec",
@@ -4016,7 +4628,10 @@
    "name": "Estetoscopio (Laennec)",
    "desc": "Primer instrumento para escuchar corazón y pulmones.",
    "ref": "Laennec RTH, 1816",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "rivarocci",
@@ -4031,7 +4646,10 @@
    "name": "Esfigmomanómetro de Riva-Rocci",
    "desc": "Manguito para medir la presión arterial; Korotkoff añade los ruidos en 1905.",
    "ref": "Riva-Rocci S, 1896",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "karvonen",
@@ -4046,7 +4664,10 @@
    "name": "Frecuencia cardíaca de reserva (Karvonen)",
    "desc": "Fórmula para prescribir la intensidad con la FC de reserva.",
    "ref": "Karvonen MJ et al., Ann Med Exp Biol Fenn 1957;35:307-315",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "conconi",
@@ -4061,7 +4682,10 @@
    "name": "Test de Conconi",
    "desc": "Estima el umbral por la deflexión de la frecuencia cardíaca.",
    "ref": "Conconi F et al., J Appl Physiol 1982;52:869-873",
-   "link": "https://doi.org/10.1152/jappl.1982.52.4.869"
+   "link": "https://doi.org/10.1152/jappl.1982.52.4.869",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "ecgpatch",
@@ -4076,7 +4700,10 @@
    "name": "Parche ECG de varios días",
    "desc": "Parches adhesivos que registran ECG continuo durante días.",
    "ref": "Industria, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "kubios",
@@ -4091,7 +4718,10 @@
    "name": "Kubios HRV",
    "desc": "Software de variabilidad de la frecuencia cardíaca muy usado en deporte.",
    "ref": "Tarvainen MP et al., Comput Methods Programs Biomed 2014;113:210-220",
-   "link": "https://doi.org/10.1016/j.cmpb.2013.07.024"
+   "link": "https://doi.org/10.1016/j.cmpb.2013.07.024",
+   "mide": "rec",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "appleheart",
@@ -4106,7 +4736,10 @@
    "name": "Apple Heart Study",
    "desc": "Más de 400 000 participantes para evaluar la detección de fibrilación auricular con el reloj.",
    "ref": "Perez MV et al., N Engl J Med 2019;381:1909-1917",
-   "link": "https://doi.org/10.1056/NEJMoa1901183"
+   "link": "https://doi.org/10.1056/NEJMoa1901183",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "lavoisier",
@@ -4121,7 +4754,10 @@
    "name": "La respiración como combustión (Lavoisier)",
    "desc": "Oxígeno consumido y calor producido: nace la calorimetría.",
    "ref": "Lavoisier A, 1777",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "haldane",
@@ -4136,7 +4772,10 @@
    "name": "Analizador de gases de Haldane",
    "desc": "Análisis químico de O2 y CO2 en el aire espirado.",
    "ref": "Haldane JS, 1912",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "harvardfatigue",
@@ -4151,7 +4790,10 @@
    "name": "Harvard Fatigue Laboratory",
    "desc": "Estudia ejercicio, altura y calor; forma la fisiología del ejercicio moderna.",
    "ref": "Universidad de Harvard, 1927-1947",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "wasserman64",
@@ -4166,7 +4808,10 @@
    "name": "Umbral anaeróbico (Wasserman)",
    "desc": "Introduce el umbral anaeróbico en la prueba de esfuerzo.",
    "ref": "Wasserman K, McIlroy MB, Am J Cardiol 1964;14:844-852",
-   "link": "https://doi.org/10.1016/0002-9149(64)90012-8"
+   "link": "https://doi.org/10.1016/0002-9149(64)90012-8",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "mader",
@@ -4181,7 +4826,10 @@
    "name": "Umbral de lactato de 4 mmol/L",
    "desc": "Propone 4 mmol/L como referencia para el entrenamiento.",
    "ref": "Mader A et al., 1976",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "vslope",
@@ -4196,7 +4844,10 @@
    "name": "Método V-slope",
    "desc": "Umbral ventilatorio por la pendiente de VCO2 frente a VO2.",
    "ref": "Beaver WL, Wasserman K, Whipp BJ, J Appl Physiol 1986;60:2020-2027",
-   "link": "https://doi.org/10.1152/jappl.1986.60.6.2020"
+   "link": "https://doi.org/10.1152/jappl.1986.60.6.2020",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "bia",
@@ -4211,7 +4862,10 @@
    "name": "Bioimpedancia eléctrica",
    "desc": "Estima agua y masa libre de grasa con una corriente débil.",
    "ref": "Lukaski HC y otros, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "dxa",
@@ -4226,7 +4880,10 @@
    "name": "Densitometría DXA",
    "desc": "Rayos X de doble energía para masa ósea, grasa y magra.",
    "ref": "Hologic, 1987",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "bodpod",
@@ -4241,7 +4898,10 @@
    "name": "Pletismografía por desplazamiento de aire (BOD POD)",
    "desc": "Mide el volumen corporal para estimar la composición.",
    "ref": "Life Measurement, 1995",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "lactatepro",
@@ -4256,7 +4916,10 @@
    "name": "Lactatómetro portátil",
    "desc": "Lactato con una gota de sangre en la pista.",
    "ref": "Arkray Lactate Pro, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "k4",
@@ -4271,7 +4934,10 @@
    "name": "Analizador de gases portátil (K4)",
    "desc": "Ergoespirómetro de mochila para medir VO2 en el campo.",
    "ref": "COSMED, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "cgm",
@@ -4286,7 +4952,10 @@
    "name": "Monitor continuo de glucosa",
    "desc": "Sensor subcutáneo que registra la glucosa de forma continua.",
    "ref": "MiniMed, aprobación FDA 1999",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "coretemp",
@@ -4301,7 +4970,10 @@
    "name": "Temperatura central no invasiva",
    "desc": "Estima la temperatura central con un sensor en el pecho.",
    "ref": "CORE, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "gx2021",
@@ -4316,7 +4988,10 @@
    "name": "Parche de sudor Gx",
    "desc": "Parche de microfluidos de un solo uso; estima tasa de sudoración y pérdida de sodio y se lee con la cámara del celular.",
    "ref": "Gatorade y Epicore Biosystems, 2021",
-   "link": "https://www.cnbc.com/2021/03/01/gatorade-launches-gx-sweat-patch-that-measures-sweat-hydration-levels.html"
+   "link": "https://www.cnbc.com/2021/03/01/gatorade-launches-gx-sweat-patch-that-measures-sweat-hydration-levels.html",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "borgcr10",
@@ -4331,7 +5006,10 @@
    "name": "Escala CR10 de Borg",
    "desc": "Escala de categorías con razón para el esfuerzo percibido.",
    "ref": "Borg GA, Med Sci Sports Exerc 1982;14:377-381",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "hbmass",
@@ -4346,7 +5024,10 @@
    "name": "Masa de hemoglobina por reinhalación de CO",
    "desc": "Método optimizado para medir la masa total de hemoglobina.",
    "ref": "Schmidt W, Prommer N, Eur J Appl Physiol 2005;95:486-495",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "abp",
@@ -4361,7 +5042,10 @@
    "name": "Pasaporte biológico del deportista",
    "desc": "Seguimiento longitudinal de marcadores sanguíneos contra el dopaje.",
    "ref": "Agencia Mundial Antidopaje, 2009",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "nirs",
@@ -4376,7 +5060,10 @@
    "name": "Oxímetro muscular portátil (NIRS)",
    "desc": "Saturación de oxígeno del músculo en tiempo real por infrarrojo cercano.",
    "ref": "Moxy y otros, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "galvani",
@@ -4391,7 +5078,10 @@
    "name": "Electricidad animal (Galvani)",
    "desc": "Los músculos se contraen con estímulos eléctricos.",
    "ref": "Galvani L, 1791",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "duboisreymond",
@@ -4406,7 +5096,10 @@
    "name": "Señal eléctrica de la contracción (Du Bois-Reymond)",
    "desc": "Detecta la actividad eléctrica de una contracción voluntaria.",
    "ref": "Du Bois-Reymond E, 1849",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "adrianbronk",
@@ -4421,7 +5114,10 @@
    "name": "Electrodo de aguja concéntrico (Adrian y Bronk)",
    "desc": "Registra unidades motoras individuales.",
    "ref": "Adrian ED, Bronk DW, J Physiol 1929;67:119-151",
-   "link": "https://doi.org/10.1113/jphysiol.1929.sp002608"
+   "link": "https://doi.org/10.1113/jphysiol.1929.sp002608",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "basmajian",
@@ -4436,7 +5132,10 @@
    "name": "Muscles Alive (Basmajian)",
    "desc": "Libro que funda la electromiografía cinesiológica.",
    "ref": "Basmajian JV, Muscles Alive, 1962",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "kawakami93",
@@ -4451,7 +5150,10 @@
    "name": "Arquitectura muscular por ecografía",
    "desc": "Ángulo de penación y grosor muscular in vivo con ultrasonido.",
    "ref": "Kawakami Y, Abe T, Fukunaga T, J Appl Physiol 1993;74:2740-2744",
-   "link": "https://doi.org/10.1152/jappl.1993.74.6.2740"
+   "link": "https://doi.org/10.1152/jappl.1993.74.6.2740",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "deluca97",
@@ -4466,7 +5168,10 @@
    "name": "La EMG de superficie en biomecánica (De Luca)",
    "desc": "Qué puede y qué no puede decir la EMG de superficie.",
    "ref": "De Luca CJ, J Appl Biomech 1997;13:135-163",
-   "link": "https://doi.org/10.1123/jab.13.2.135"
+   "link": "https://doi.org/10.1123/jab.13.2.135",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "tmg",
@@ -4481,7 +5186,10 @@
    "name": "Tensiomiografía (TMG)",
    "desc": "Desplazamiento radial del músculo ante un estímulo eléctrico.",
    "ref": "TMG, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "seniam",
@@ -4496,7 +5204,10 @@
    "name": "Recomendaciones SENIAM de EMG de superficie",
    "desc": "Normas europeas de sensores y ubicación de electrodos de EMG.",
    "ref": "Hermens HJ et al., J Electromyogr Kinesiol 2000;10:361-374",
-   "link": "https://doi.org/10.1016/S1050-6411(00)00027-4"
+   "link": "https://doi.org/10.1016/S1050-6411(00)00027-4",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "wirelessemg",
@@ -4511,7 +5222,10 @@
    "name": "EMG inalámbrica con IMU integrada",
    "desc": "Sensores de EMG con inerciales para campo y laboratorio.",
    "ref": "Delsys Trigno y otros, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "myoton",
@@ -4526,7 +5240,10 @@
    "name": "Miotonometría (MyotonPRO)",
    "desc": "Tono, rigidez y elasticidad muscular con un toque mecánico.",
    "ref": "Myoton AS, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "hdemg",
@@ -4541,7 +5258,10 @@
    "name": "EMG de alta densidad",
    "desc": "Matrices de electrodos que separan la actividad de unidades motoras.",
    "ref": "Literatura de neurofisiología, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "perrelet",
@@ -4556,7 +5276,10 @@
    "name": "Podómetro mecánico",
    "desc": "Relojeros del siglo XVIII construyen podómetros de péndulo.",
    "ref": "Perrelet AL, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "caltrac",
@@ -4571,7 +5294,10 @@
    "name": "Acelerómetro Caltrac",
    "desc": "Uno de los primeros contadores de actividad comerciales.",
    "ref": "Caltrac, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "csa7164",
@@ -4586,7 +5312,10 @@
    "name": "Acelerómetro de investigación (ActiGraph 7164)",
    "desc": "Monitor de actividad de los grandes estudios epidemiológicos.",
    "ref": "Computer Science and Applications, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "troiano",
@@ -4601,7 +5330,10 @@
    "name": "Actividad física medida con acelerómetro (NHANES)",
    "desc": "Menos del 5 % de los adultos cumple las recomendaciones medidas objetivamente.",
    "ref": "Troiano RP et al., Med Sci Sports Exerc 2008;40:181-188",
-   "link": "https://doi.org/10.1249/mss.0b013e31815a51b3"
+   "link": "https://doi.org/10.1249/mss.0b013e31815a51b3",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "gt3x",
@@ -4616,7 +5348,10 @@
    "name": "ActiGraph GT3X",
    "desc": "Acelerómetro triaxial de investigación.",
    "ref": "ActiGraph, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "ggir",
@@ -4631,7 +5366,10 @@
    "name": "Acelerometría cruda de muñeca (van Hees)",
    "desc": "Separa gravedad y movimiento; base del paquete GGIR.",
    "ref": "van Hees VT et al., PLoS One 2013;8:e61691",
-   "link": "https://doi.org/10.1371/journal.pone.0061691"
+   "link": "https://doi.org/10.1371/journal.pone.0061691",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "ukbiobank",
@@ -4646,7 +5384,10 @@
    "name": "Acelerometría en UK Biobank",
    "desc": "Más de 100 000 personas con acelerómetro de muñeca durante una semana.",
    "ref": "Doherty A et al., PLoS One 2017;12:e0169649",
-   "link": "https://doi.org/10.1371/journal.pone.0169649"
+   "link": "https://doi.org/10.1371/journal.pone.0169649",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "who2020",
@@ -4661,7 +5402,10 @@
    "name": "Directrices de la OMS sobre actividad física 2020",
    "desc": "Recomendaciones de actividad física y sedentarismo para todas las edades.",
    "ref": "Bull FC et al., Br J Sports Med 2020;54:1451-1462",
-   "link": "https://doi.org/10.1136/bjsports-2020-102955"
+   "link": "https://doi.org/10.1136/bjsports-2020-102955",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "paluch2022",
@@ -4676,7 +5420,10 @@
    "name": "Pasos diarios y mortalidad",
    "desc": "Metaanálisis: más pasos por día, menor mortalidad, hasta un plateau según la edad.",
    "ref": "Paluch AE et al., Lancet Public Health 2022;7:e219-e228",
-   "link": "https://doi.org/10.1016/S2468-2667(21)00302-9"
+   "link": "https://doi.org/10.1016/S2468-2667(21)00302-9",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "foucault",
@@ -4691,7 +5438,10 @@
    "name": "Giroscopio (Foucault)",
    "desc": "Demuestra la rotación terrestre; antecesor de los giroscopios.",
    "ref": "Foucault L, 1852",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "memsgyro",
@@ -4706,7 +5456,10 @@
    "name": "Giroscopio MEMS",
    "desc": "Giroscopios de silicio que hacen posible la IMU de bajo costo.",
    "ref": "Draper Laboratory, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "aminian2002",
@@ -4721,7 +5474,10 @@
    "name": "Marcha con giroscopios (Aminian)",
    "desc": "Parámetros espaciotemporales de la marcha con giroscopios en la pierna.",
    "ref": "Aminian K et al., J Biomech 2002;35:689-699",
-   "link": "https://doi.org/10.1016/S0021-9290(02)00008-8"
+   "link": "https://doi.org/10.1016/S0021-9290(02)00008-8",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "opal",
@@ -4736,7 +5492,10 @@
    "name": "Sensores APDM Opal",
    "desc": "IMU sincronizadas para marcha y equilibrio clínico.",
    "ref": "APDM, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "awinda",
@@ -4751,7 +5510,10 @@
    "name": "Xsens MTw Awinda",
    "desc": "IMU inalámbricas sincronizadas para captura de movimiento.",
    "ref": "Xsens, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "movesense",
@@ -4766,7 +5528,10 @@
    "name": "Movesense",
    "desc": "Sensor abierto con IMU y ECG programable.",
    "ref": "Movesense, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "bluetrident",
@@ -4781,7 +5546,10 @@
    "name": "IMU de alto rango para impactos",
    "desc": "Acelerómetro de alta g para impactos deportivos.",
    "ref": "Vicon Blue Trident, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "jawbone",
@@ -4796,7 +5564,10 @@
    "name": "Jawbone UP",
    "desc": "Pulsera de actividad y sueño de consumo masivo.",
    "ref": "Jawbone, 2011",
-   "link": ""
+   "link": "",
+   "mide": "rec",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "healthkit",
@@ -4811,7 +5582,10 @@
    "name": "Apple HealthKit",
    "desc": "Centraliza datos de salud y ejercicio en el teléfono.",
    "ref": "Apple, 2014",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "zwift",
@@ -4826,7 +5600,10 @@
    "name": "Zwift",
    "desc": "Ciclismo virtual con rodillo inteligente y potencia en línea.",
    "ref": "Zwift, 2014",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "peloton",
@@ -4841,7 +5618,10 @@
    "name": "Peloton",
    "desc": "Bicicleta conectada con clases en vivo y métricas.",
    "ref": "Peloton, 2014",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "oura",
@@ -4856,7 +5636,10 @@
    "name": "Anillo Oura",
    "desc": "Anillo con temperatura, pulso y movimiento para sueño y recuperación.",
    "ref": "Oura, 2015",
-   "link": ""
+   "link": "",
+   "mide": "rec",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "whoopstrap",
@@ -4871,7 +5654,10 @@
    "name": "Banda WHOOP",
    "desc": "Banda sin pantalla que estima esfuerzo y recuperación con VFC.",
    "ref": "WHOOP, 2015",
-   "link": ""
+   "link": "",
+   "mide": "rec",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "pokemongo",
@@ -4886,7 +5672,10 @@
    "name": "Pokémon GO",
    "desc": "Juego de realidad aumentada que hizo caminar a millones de personas.",
    "ref": "Niantic, 2016",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "polarh10",
@@ -4901,7 +5690,10 @@
    "name": "Banda de pecho Polar H10",
    "desc": "Banda ECG con Bluetooth usada como referencia de frecuencia cardíaca.",
    "ref": "Polar, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "googlefitbit",
@@ -4916,7 +5708,10 @@
    "name": "Google compra Fitbit",
    "desc": "Los datos de actividad pasan a un gigante tecnológico; debate sobre privacidad.",
    "ref": "Google, 2021",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "smartring",
@@ -4931,7 +5726,10 @@
    "name": "Anillos inteligentes con resúmenes por IA",
    "desc": "Varias marcas lanzan anillos con sensores y asistentes.",
    "ref": "Mercado 2024, aproximado",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "airpods3",
@@ -4946,7 +5744,10 @@
    "name": "Auriculares con frecuencia cardíaca (AirPods Pro 3)",
    "desc": "Sensores de pulso en el oído que miden la FC durante el entrenamiento.",
    "ref": "Apple, 2025",
-   "link": "https://support.apple.com/guide/airpods/dev1b40fb47d"
+   "link": "https://support.apple.com/guide/airpods/dev1b40fb47d",
+   "mide": "int",
+   "prop": "pob",
+   "ctx": "mas"
   },
   {
    "id": "stockholm1912",
@@ -4961,7 +5762,10 @@
    "name": "Cronometraje eléctrico en Estocolmo 1912",
    "desc": "Primeros Juegos con cronometraje eléctrico semiautomático y foto en la meta.",
    "ref": "Juegos Olímpicos de Estocolmo 1912",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "heuer1916",
@@ -4976,7 +5780,10 @@
    "name": "Cronógrafo de centésimas (Heuer Mikrograph)",
    "desc": "Primer cronómetro mecánico con precisión de 1/100 s.",
    "ref": "Heuer, 1916",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "kirby1932",
@@ -4991,7 +5798,10 @@
    "name": "Cámara de llegada Kirby",
    "desc": "Cámara de cine con cronómetro integrado en la meta de Los Ángeles 1932.",
    "ref": "Juegos Olímpicos de Los Ángeles 1932",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "touchpad",
@@ -5006,7 +5816,10 @@
    "name": "Placas de toque en natación",
    "desc": "El toque del nadador detiene el cronómetro.",
    "ref": "Omega, Juegos Panamericanos 1967",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "iaaf1977",
@@ -5021,7 +5834,10 @@
    "name": "Cronometraje automático obligatorio para récords",
    "desc": "La IAAF exige tiempos electrónicos para récords en pruebas cortas.",
    "ref": "IAAF, 1977",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "falsestart",
@@ -5036,7 +5852,10 @@
    "name": "Detección electrónica de salida falsa",
    "desc": "Sensores en los tacos que miden el tiempo de reacción.",
    "ref": "Industria del cronometraje, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "transit",
@@ -5051,7 +5870,10 @@
    "name": "Sistema satelital Transit",
    "desc": "Primer sistema de navegación por satélite.",
    "ref": "Marina de EE. UU., 1964",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "navstar",
@@ -5066,7 +5888,10 @@
    "name": "Primer satélite GPS",
    "desc": "Lanzamiento del primer satélite NAVSTAR.",
    "ref": "Departamento de Defensa de EE. UU., 1978",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "gpsfoc",
@@ -5081,7 +5906,10 @@
    "name": "GPS plenamente operativo",
    "desc": "La constelación alcanza su capacidad operativa completa.",
    "ref": "Departamento de Defensa de EE. UU., 1995",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "glonass",
@@ -5096,7 +5924,10 @@
    "name": "GLONASS con cobertura global",
    "desc": "La constelación rusa vuelve a cubrir todo el planeta.",
    "ref": "Rusia, 2011",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "lps",
@@ -5111,7 +5942,10 @@
    "name": "Posicionamiento local por radio (LPS/UWB)",
    "desc": "Antenas en el estadio que ubican a los jugadores con alta frecuencia.",
    "ref": "Kinexon y otros, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "epts2015",
@@ -5126,7 +5960,10 @@
    "name": "La IFAB permite el seguimiento electrónico en partidos (EPTS)",
    "desc": "En marzo de 2015 se aprueban en principio los dispositivos de seguimiento y FIFA recibe el mandato de crear un estándar.",
    "ref": "FIFA, 26 de abril de 2016",
-   "link": "https://inside.fifa.com/news/epts-workshop-hosted-in-london-2782963"
+   "link": "https://inside.fifa.com/news/epts-workshop-hosted-in-london-2782963",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "galileo",
@@ -5141,7 +5978,10 @@
    "name": "Galileo inicia servicios",
    "desc": "El sistema europeo de navegación empieza a operar.",
    "ref": "Unión Europea, 2016",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "scott2016",
@@ -5156,7 +5996,10 @@
    "name": "Validez de los GPS deportivos",
    "desc": "Revisión de validez y confiabilidad de los GPS en deportes de equipo.",
    "ref": "Scott MTU et al., J Strength Cond Res 2016;30:1470-1490",
-   "link": "https://doi.org/10.1519/JSC.0000000000001221"
+   "link": "https://doi.org/10.1519/JSC.0000000000001221",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "eptsqp",
@@ -5171,7 +6014,10 @@
    "name": "Programa de calidad FIFA para EPTS",
    "desc": "Certifica la seguridad de los wearables (2017) y, desde 2019, la exactitud de sistemas ópticos y wearables frente a Vicon.",
    "ref": "FIFA, 2017-2019",
-   "link": "https://inside.fifa.com/technical/football-technology/standards/epts/epts-testing-process"
+   "link": "https://inside.fifa.com/technical/football-technology/standards/epts/epts-testing-process",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "radargun",
@@ -5186,7 +6032,10 @@
    "name": "Pistola de radar",
    "desc": "Mide la velocidad del lanzamiento o del saque.",
    "ref": "Industria, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "cyclops",
@@ -5201,7 +6050,10 @@
    "name": "Cyclops en Wimbledon",
    "desc": "Haz infrarrojo que avisa cuando el saque cae fuera.",
    "ref": "Wimbledon, 1980",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "nflreplay",
@@ -5216,7 +6068,10 @@
    "name": "Repetición para arbitrar en la NFL",
    "desc": "Primera revisión de jugadas con video para arbitraje.",
    "ref": "NFL, 1986",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "amisco",
@@ -5231,7 +6086,10 @@
    "name": "Amisco: tracking óptico en fútbol",
    "desc": "Cámaras para seguir a todos los jugadores.",
    "ref": "Amisco, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "tmo",
@@ -5246,7 +6104,10 @@
    "name": "Árbitro de video en rugby (TMO)",
    "desc": "Revisión televisiva de ensayos.",
    "ref": "Rugby, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "trackman",
@@ -5261,7 +6122,10 @@
    "name": "TrackMan: radar Doppler",
    "desc": "Velocidad, giro y trayectoria de la pelota en golf y béisbol.",
    "ref": "TrackMan, 2003",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "pitchfx",
@@ -5276,7 +6140,10 @@
    "name": "PITCHf/x",
    "desc": "Primer seguimiento automático de lanzamientos (postemporada 2006; todos los estadios en 2008).",
    "ref": "MLB",
-   "link": "https://www.mlb.com/glossary/miscellaneous/pitch-tracking-era"
+   "link": "https://www.mlb.com/glossary/miscellaneous/pitch-tracking-era",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "drs",
@@ -5291,7 +6158,10 @@
    "name": "Revisión de decisiones en críquet (DRS)",
    "desc": "Hawk-Eye y sonido para revisar decisiones arbitrales.",
    "ref": "ICC, 2008",
-   "link": ""
+   "link": "",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "glt2012",
@@ -5306,7 +6176,10 @@
    "name": "La IFAB aprueba la tecnología de línea de gol",
    "desc": "El 5 de julio de 2012 entra en las Reglas de Juego, con certificación de los sistemas.",
    "ref": "IFAB, 2012",
-   "link": "https://inside.fifa.com/innovation/world-cup-2022/goal-line-technology"
+   "link": "https://inside.fifa.com/innovation/world-cup-2022/goal-line-technology",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "hawkeyemlb",
@@ -5321,7 +6194,10 @@
    "name": "Hawk-Eye en Statcast (MLB)",
    "desc": "Doce cámaras por estadio siguen pelota, jugadores y esqueletos; el bate desde 2023.",
    "ref": "MLB, 2020",
-   "link": "https://www.mlb.com/news/2020-statcast-update-includes-pose-tracking-capabilities"
+   "link": "https://www.mlb.com/news/2020-statcast-update-includes-pose-tracking-capabilities",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "trimp",
@@ -5336,7 +6212,10 @@
    "name": "TRIMP por zonas",
    "desc": "Carga de entrenamiento con zonas de frecuencia cardíaca.",
    "ref": "Edwards S, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "tss",
@@ -5351,7 +6230,10 @@
    "name": "Training Stress Score",
    "desc": "Carga en ciclismo con potencia normalizada.",
    "ref": "Coggan A, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "fuller2006",
@@ -5366,7 +6248,10 @@
    "name": "Consenso de vigilancia de lesiones en fútbol",
    "desc": "Definiciones y métodos para registrar lesiones.",
    "ref": "Fuller CW et al., Br J Sports Med 2006;40:193-201",
-   "link": "https://doi.org/10.1136/bjsm.2005.025270"
+   "link": "https://doi.org/10.1136/bjsm.2005.025270",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "meeuwisse",
@@ -5381,7 +6266,10 @@
    "name": "Modelo dinámico de la lesión deportiva",
    "desc": "La lesión como proceso recursivo de adaptación y exposición.",
    "ref": "Meeuwisse WH et al., Clin J Sport Med 2007;17:215-219",
-   "link": "https://doi.org/10.1097/JSM.0b013e3180592a48"
+   "link": "https://doi.org/10.1097/JSM.0b013e3180592a48",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "hulin2014",
@@ -5396,7 +6284,10 @@
    "name": "Razón de carga aguda:crónica (Hulin)",
    "desc": "Los picos de carga semanal frente a la media de 4 semanas se asocian con más lesiones en lanzadores de críquet.",
    "ref": "Hulin BT et al., Br J Sports Med 2014;48:708-712",
-   "link": "https://doi.org/10.1136/bjsports-2013-092524"
+   "link": "https://doi.org/10.1136/bjsports-2013-092524",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "bahr2016",
@@ -5411,7 +6302,10 @@
    "name": "Por qué las pruebas de cribado no predicen lesiones",
    "desc": "Límites estadísticos de predecir lesiones con pruebas.",
    "ref": "Bahr R, Br J Sports Med 2016;50:776-780",
-   "link": "https://doi.org/10.1136/bjsports-2016-096256"
+   "link": "https://doi.org/10.1136/bjsports-2016-096256",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "ioc2016",
@@ -5426,7 +6320,10 @@
    "name": "Consenso del COI sobre carga y lesión",
    "desc": "Cómo la carga se relaciona con lesión y enfermedad.",
    "ref": "Soligard T et al., Br J Sports Med 2016;50:1030-1041",
-   "link": "https://doi.org/10.1136/bjsports-2016-096581"
+   "link": "https://doi.org/10.1136/bjsports-2016-096581",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "ioc2020",
@@ -5441,7 +6338,10 @@
    "name": "Consenso del COI de vigilancia epidemiológica",
    "desc": "Métodos para registrar lesiones y enfermedades (STROBE-SIIS).",
    "ref": "Bahr R et al., Br J Sports Med 2020;54:372-389",
-   "link": "https://doi.org/10.1136/bjsports-2019-101969"
+   "link": "https://doi.org/10.1136/bjsports-2019-101969",
+   "mide": "sal",
+   "prop": "sal",
+   "ctx": "cam"
   },
   {
    "id": "chadwick",
@@ -5456,7 +6356,10 @@
    "name": "Box score de Chadwick",
    "desc": "Henry Chadwick crea la planilla estadística del béisbol.",
    "ref": "Chadwick H, 1859",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "inv",
+   "ctx": "com"
   },
   {
    "id": "reep",
@@ -5471,7 +6374,10 @@
    "name": "Análisis de pases (Reep y Benjamin)",
    "desc": "Primer análisis estadístico de secuencias de pases en fútbol.",
    "ref": "Reep C, Benjamin B, J R Stat Soc A 1968;131:581-585",
-   "link": "https://doi.org/10.2307/2343726"
+   "link": "https://doi.org/10.2307/2343726",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "sabr",
@@ -5486,7 +6392,10 @@
    "name": "Sociedad de Investigación del Béisbol (SABR)",
    "desc": "Origen del término sabermetría.",
    "ref": "SABR, 1971",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "elo",
@@ -5501,7 +6410,10 @@
    "name": "Sistema Elo",
    "desc": "Clasificación por resultados esperados; hoy en fútbol y tenis.",
    "ref": "Elo AE, 1978",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "wyscout",
@@ -5516,7 +6428,10 @@
    "name": "Wyscout",
    "desc": "Plataforma de video y eventos para scouting.",
    "ref": "Wyscout, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "tal",
+   "ctx": "com"
   },
   {
    "id": "xg",
@@ -5531,7 +6446,10 @@
    "name": "Goles esperados (xG)",
    "desc": "Probabilidad de gol de cada remate según posición y contexto.",
    "ref": "Analítica de fútbol, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "pitchcontrol",
@@ -5546,7 +6464,10 @@
    "name": "Control del espacio (pitch control)",
    "desc": "Probabilidad de controlar cada zona del campo con datos de tracking.",
    "ref": "Spearman W, MIT Sloan 2018",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "bigdatabowl",
@@ -5561,7 +6482,10 @@
    "name": "NFL Big Data Bowl",
    "desc": "Concurso abierto con datos de tracking de la NFL.",
    "ref": "NFL, 2019",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "statsbomb360",
@@ -5576,7 +6500,10 @@
    "name": "StatsBomb 360",
    "desc": "Eventos con la posición de todos los jugadores visibles.",
    "ref": "StatsBomb, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "com"
   },
   {
    "id": "visicalc",
@@ -5591,7 +6518,10 @@
    "name": "VisiCalc",
    "desc": "Primera hoja de cálculo para computadora personal.",
    "ref": "Bricklin D, Frankston B, 1979",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "excel",
@@ -5606,7 +6536,10 @@
    "name": "Microsoft Excel",
    "desc": "La hoja de cálculo más usada para registrar cargas y pruebas.",
    "ref": "Microsoft, 1985",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "sportscode",
@@ -5621,7 +6554,10 @@
    "name": "SportsCode",
    "desc": "Codificación de eventos sobre el video del partido.",
    "ref": "Sportstec, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "hudl",
@@ -5636,7 +6572,10 @@
    "name": "Hudl",
    "desc": "Video y análisis para equipos.",
    "ref": "Hudl, 2006",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "smartabase",
@@ -5651,7 +6590,10 @@
    "name": "Sistemas de gestión de deportistas",
    "desc": "Bases de datos de carga, bienestar y salud del equipo.",
    "ref": "Smartabase y otros, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "rec",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "shiny",
@@ -5666,7 +6608,10 @@
    "name": "Tableros con R Shiny",
    "desc": "Reportes web interactivos desde R.",
    "ref": "RStudio, fecha aproximada",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "jupyter",
@@ -5681,7 +6626,10 @@
    "name": "Project Jupyter",
    "desc": "Cuadernos interactivos para análisis reproducible.",
    "ref": "Project Jupyter, 2014",
-   "link": ""
+   "link": "",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "helsinki",
@@ -5696,7 +6644,10 @@
    "name": "Declaración de Helsinki",
    "desc": "Principios éticos para investigar con seres humanos.",
    "ref": "Asociación Médica Mundial, 1964",
-   "link": ""
+   "link": "",
+   "mide": "gob",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "wada",
@@ -5711,7 +6662,10 @@
    "name": "Agencia Mundial Antidopaje",
    "desc": "Código mundial y sistemas de datos antidopaje.",
    "ref": "AMA, 1999",
-   "link": ""
+   "link": "",
+   "mide": "gob",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "ley29733",
@@ -5726,7 +6680,10 @@
    "name": "Ley peruana de protección de datos personales",
    "desc": "Ley 29733: los datos de salud del deportista exigen consentimiento.",
    "ref": "Ley N.° 29733, Perú, 2011",
-   "link": ""
+   "link": "",
+   "mide": "gob",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "osf",
@@ -5741,7 +6698,10 @@
    "name": "Open Science Framework",
    "desc": "Preregistrar y compartir datos y materiales.",
    "ref": "Center for Open Science, 2013",
-   "link": ""
+   "link": "",
+   "mide": "gob",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "fair2016",
@@ -5756,7 +6716,10 @@
    "name": "Principios FAIR",
    "desc": "Datos encontrables, accesibles, interoperables y reutilizables.",
    "ref": "Wilkinson MD et al., Sci Data 2016;3:160018",
-   "link": "https://doi.org/10.1038/sdata.2016.18"
+   "link": "https://doi.org/10.1038/sdata.2016.18",
+   "mide": "gob",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "gdpr",
@@ -5771,7 +6734,10 @@
    "name": "Reglamento General de Protección de Datos (UE)",
    "desc": "Datos biométricos y de salud como categoría especial.",
    "ref": "Reglamento (UE) 2016/679, aplicable desde 2018",
-   "link": ""
+   "link": "",
+   "mide": "gob",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "euclides",
@@ -7421,7 +8387,10 @@
    "name": "Hombre de Vitruvio (Leonardo da Vinci)",
    "desc": "Proporciones del cuerpo humano dibujadas con geometría: antecedente de la antropometría y del modelado corporal.",
    "ref": "Leonardo da Vinci, c. 1490, Gallerie dell'Accademia, Venecia",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "leonardo1510",
@@ -7436,7 +8405,10 @@
    "name": "Manuscrito anatómico A (Leonardo da Vinci)",
    "desc": "En 1510-1511 Leonardo describe huesos y músculos con detalle mecánico: palancas, poleas y rotaciones del brazo. Precursor poco reconocido de la biomecánica.",
    "ref": "Clayton M, Philo R. Leonardo da Vinci: The Mechanics of Man. Royal Collection Trust; Springer Biol Theory 2022",
-   "link": "https://link.springer.com/article/10.1007/s13752-022-00421-1"
+   "link": "https://link.springer.com/article/10.1007/s13752-022-00421-1",
+   "mide": "fue",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "animac",
@@ -7451,7 +8423,10 @@
    "name": "Traje con potenciómetros (ANIMAC, Harrison)",
    "desc": "Lee Harrison viste a un actor con potenciómetros y anima figuras en tiempo real en una pantalla: primer equipo de captura de movimiento.",
    "ref": "Historia de la captura de movimiento; Ohio State, Computer Graphics and Computer Animation",
-   "link": "https://ohiostate.pressbooks.pub/graphicshistory/?p=80"
+   "link": "https://ohiostate.pressbooks.pub/graphicshistory/?p=80",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "elgon",
@@ -7466,7 +8441,10 @@
    "name": "Electrogoniómetro de potenciómetro (Karpovich)",
    "desc": "Dos brazos fijados a los segmentos y un potenciómetro en la articulación registran el ángulo de forma continua.",
    "ref": "Karpovich PV et al., patente US 3,020,639 (1962)",
-   "link": "https://patents.google.com/patent/US3020639A/en"
+   "link": "https://patents.google.com/patent/US3020639A/en",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "gollnick1964",
@@ -7481,7 +8459,10 @@
    "name": "Electrogoniometría de la locomoción y gestos deportivos",
    "desc": "Primeros registros continuos de ángulos articulares al caminar, correr y en gestos atléticos.",
    "ref": "Gollnick PD, Karpovich PV, Res Q 1964;35:357-369",
-   "link": "https://doi.org/10.1080/10671188.1964.10613325"
+   "link": "https://doi.org/10.1080/10671188.1964.10613325",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   },
   {
    "id": "gypsy",
@@ -7496,7 +8477,10 @@
    "name": "Exoesqueleto mecánico de captura (Gypsy)",
    "desc": "Traje con un par de potenciómetros en cada articulación; portátil, sin cámaras, usado en animación e investigación.",
    "ref": "Animazoo, fecha aproximada",
-   "link": "https://www.soundonsound.com/reviews/sonalog-gypsy-midi"
+   "link": "https://www.soundonsound.com/reviews/sonalog-gypsy-midi",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "gypsygyro",
@@ -7511,7 +8495,10 @@
    "name": "Gypsy Gyro: primer traje de captura inercial",
    "desc": "Reemplaza potenciómetros por giroscopios: el primer sistema de captura de movimiento inercial.",
    "ref": "Animazoo, 2004",
-   "link": "https://digitalproduction.com/2007/08/07/siggraph-2007-animazoo-praesentiert-neues-igs-190.md"
+   "link": "https://digitalproduction.com/2007/08/07/siggraph-2007-animazoo-praesentiert-neues-igs-190.md",
+   "mide": "ext",
+   "prop": "ren",
+   "ctx": "cam"
   },
   {
    "id": "skillspector",
@@ -7526,7 +8513,10 @@
    "name": "SkillSpector",
    "desc": "Programa gratuito de análisis de video en 2D y 3D, con superposición de videos y gráficos del centro de gravedad.",
    "ref": "Video4coach, fecha aproximada",
-   "link": "https://www.softpedia.com/get/Multimedia/Video/Other-VIDEO-Tools/SkillSpector.shtml"
+   "link": "https://www.softpedia.com/get/Multimedia/Video/Other-VIDEO-Tools/SkillSpector.shtml",
+   "mide": "mov",
+   "prop": "ren",
+   "ctx": "lab"
   },
   {
    "id": "viault1889",
@@ -7541,7 +8531,10 @@
    "name": "Viault en Morococha (4540 m)",
    "desc": "El médico francés François Gilbert Viault subió a Morococha y permaneció mes y medio: registró el aumento de glóbulos rojos en la altura, primer hallazgo de laboratorio de la aclimatación, hecho en los Andes peruanos.",
    "ref": "Pamo Reyna O. Daniel Vergara Lope y Thomas Holmes Ravenhill: dos figuras olvidadas de la fisiología de altura. Rev Med Hered 2005;16:208-217",
-   "link": "https://www.redalyc.org/pdf/3380/338029547008.pdf"
+   "link": "https://www.redalyc.org/pdf/3380/338029547008.pdf",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "vergara1890",
@@ -7556,7 +8549,10 @@
    "name": "Vergara Lope: fisiología de la altura en México",
    "desc": "En 1890 el médico mexicano Daniel Vergara Lope refutó, con experimentos en el Instituto Médico Nacional, la teoría de la anoxihemia de Jourdanet: pionero latinoamericano de la fisiología del hombre en la altura.",
    "ref": "Pamo Reyna O. Daniel Vergara Lope y Thomas Holmes Ravenhill: dos figuras olvidadas de la fisiología de altura. Rev Med Hered 2005;16:208-217",
-   "link": "https://www.redalyc.org/pdf/3380/338029547008.pdf"
+   "link": "https://www.redalyc.org/pdf/3380/338029547008.pdf",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "barcroft1923",
@@ -7571,7 +8567,10 @@
    "name": "Expedición de Barcroft a Cerro de Pasco",
    "desc": "La expedición inglesa de Joseph Barcroft (1921-1922) estudió en Cerro de Pasco los efectos de la altura y concluyó que la vida a esa altitud disminuía las capacidades del hombre. Sus conclusiones sorprendieron en Lima y motivaron la respuesta peruana.",
    "ref": "Barcroft J, et al. Observations upon the effect of high altitude on the physiological processes of the human body, carried out in the Peruvian Andes, chiefly at Cerro de Pasco. Phil Trans R Soc Lond B 1923;211:351",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "oroya1927",
@@ -7586,7 +8585,10 @@
    "name": "Expedición peruana a La Oroya (Monge y Hurtado)",
    "desc": "En abril de 1927 Carlos Monge, Alberto Hurtado y otros médicos y estudiantes de San Marcos midieron en La Oroya, Ticlio y Morococha los efectos de la altura: demostraron la gran capacidad física de los nativos adaptados y refutaron a Barcroft. Fue la primera expedición científica peruana a los Andes.",
    "ref": "Guerra-García R. La investigación sobre biomedicina de altura. Acta Herediana 2019;62(1)",
-   "link": "https://revistas.upch.edu.pe/index.php/AH/article/download/3622/4018/10286"
+   "link": "https://revistas.upch.edu.pe/index.php/AH/article/download/3622/4018/10286",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "monge1928",
@@ -7601,7 +8603,10 @@
    "name": "La enfermedad de los Andes (Carlos Monge Medrano)",
    "desc": "Monge describió en 1925 el primer caso de mal de montaña crónico (policitemia en un paciente de Cerro de Pasco) y en 1928 publicó con sus colaboradores «La enfermedad de los Andes». Nace la biología andina: el hombre de altura como organismo adaptado, no disminuido.",
    "ref": "Monge Medrano C, et al. La enfermedad de los Andes. Lima; 1928. Véase Proaño A, Ruiz EF. Rev Peru Med Exp Salud Publica 2014;31(2):393-401",
-   "link": "https://www.redalyc.org/pdf/363/36331718034.pdf"
+   "link": "https://www.redalyc.org/pdf/363/36331718034.pdf",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "hurtado1928",
@@ -7616,7 +8621,10 @@
    "name": "Tórax, capacidad vital y metabolismo en la altura (Hurtado)",
    "desc": "Alberto Hurtado, recién llegado de Harvard, midió el volumen del tórax, la capacidad vital y el metabolismo basal de los nativos de altura: comienzo de décadas de fisiología andina bajo su dirección.",
    "ref": "Hurtado A. Algunas observaciones sobre el volumen del tórax, la capacidad vital y el metabolismo básico en la altura. An Fac Med Lima 1928;11:266-295",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "cervelli1931",
@@ -7631,7 +8639,10 @@
    "name": "Respuesta cardiovascular al esfuerzo en la altura (Cervelli)",
    "desc": "Tesis de Miguel Cervelli en la Facultad de Medicina de San Marcos sobre cómo responden el corazón y la circulación al ejercicio en las altiplanicies andinas: temprano estudio peruano de la fisiología del esfuerzo.",
    "ref": "Cervelli M. La respuesta cardio-vascular al esfuerzo en las altiplanicies andinas [tesis de bachiller]. Lima: Facultad de Medicina; 1931",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "iba1934",
@@ -7646,7 +8657,10 @@
    "name": "Instituto de Biología Andina (San Marcos)",
    "desc": "Monge propuso en 1931 a la Universidad de San Marcos crear el Instituto Nacional de Biología Andina y lo dirigió desde 1934. Con su laboratorio de Morococha (4540 m) el Perú se volvió un centro internacional de investigación de la altura.",
    "ref": "Cueto M. Andean biology in Peru: scientific styles on the periphery. Isis 1989",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "iia1961",
@@ -7661,7 +8675,10 @@
    "name": "Instituto de Investigaciones de la Altura (UPCH)",
    "desc": "Fundado por Alberto Hurtado y colaboradores junto con la Universidad Peruana Cayetano Heredia; empezó con ocho laboratorios de respiración, cardiología, hematología, endocrinología y otras áreas.",
    "ref": "Gonzales Arimborgo C. El Instituto de Investigaciones de la Altura. Acta Herediana (UPCH)",
-   "link": "https://revistas.upch.edu.pe/index.php/AH/article/download/6668/6237/28875"
+   "link": "https://revistas.upch.edu.pe/index.php/AH/article/download/6668/6237/28875",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "hurtado1964",
@@ -7676,7 +8693,10 @@
    "name": "El hombre residente en la altura (Hurtado, Handbook of Physiology)",
    "desc": "Capítulo de Hurtado en el Handbook of Physiology de la American Physiological Society: la síntesis de referencia mundial sobre la adaptación del nativo andino.",
    "ref": "Hurtado A. Animals in high altitudes: resident man. En: Dill DB, Adolph EF, Wilber CG, eds. Handbook of Physiology, sección 4. Washington: American Physiological Society; 1964",
-   "link": ""
+   "link": "",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "mexico1968alt",
@@ -7691,7 +8711,10 @@
    "name": "México 1968: la altitud como laboratorio",
    "desc": "Los Juegos de México se disputaron a unos 2240 m. La sede motivó estudios previos, como el de la Asociación Olímpica Británica en la ciudad en 1965, y puso el entrenamiento en altura en el centro de las ciencias del deporte: hubo 26 récords olímpicos y mundiales de atletismo, pero solo uno en pruebas de pista de más de 800 m.",
    "ref": "Comité Olímpico Internacional. A testing ground for sports science (olympics.com)",
-   "link": "https://olympics.com/ioc/news/a-testing-ground-for-sports-science"
+   "link": "https://olympics.com/ioc/news/a-testing-ground-for-sports-science",
+   "mide": "int",
+   "prop": "com",
+   "ctx": "com"
   },
   {
    "id": "frisancho1973",
@@ -7706,7 +8729,10 @@
    "name": "Capacidad aeróbica y adaptación durante el desarrollo (Frisancho, Velásquez y otros)",
    "desc": "Midieron la capacidad aeróbica de peruanos en la altura: quienes se aclimataron durante el crecimiento alcanzaron valores de nativos de altura; los aclimatados de adultos, no. Una pregunta clave para el talento deportivo andino.",
    "ref": "Frisancho AR, Martinez C, Velasquez T, et al. Influence of developmental adaptation on aerobic capacity at high altitude. J Appl Physiol 1973;34(2):176-180",
-   "link": "https://doi.org/10.1152/jappl.1973.34.2.176"
+   "link": "https://doi.org/10.1152/jappl.1973.34.2.176",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "kiyamu2015",
@@ -7721,7 +8747,10 @@
    "name": "VO2pico de quechuas peruanos y adaptación del desarrollo",
    "desc": "Midieron el VO2pico de quechuas peruanos nacidos al nivel del mar o en la altura para poner a prueba la hipótesis de la adaptación del desarrollo: la fisiología andina con ergoespirometría moderna.",
    "ref": "Kiyamu M, Rivera-Chira M, Brutsaert TD. Aerobic capacity of Peruvian Quechua: a test of the developmental adaptation hypothesis. Am J Phys Anthropol 2015;156(3)",
-   "link": "https://doi.org/10.1002/ajpa.22655"
+   "link": "https://doi.org/10.1002/ajpa.22655",
+   "mide": "int",
+   "prop": "inv",
+   "ctx": "cam"
   },
   {
    "id": "lcmupc",
@@ -7736,7 +8765,10 @@
    "name": "Laboratorio de Ciencias del Movimiento (LCM, UPC)",
    "desc": "Laboratorio de la UPC (campus Villa, Lima) con captura de movimiento Qualisys, plataformas de fuerza AMTI y sensores inerciales. Valora deportistas, forma a estudiantes de Terapia Física y Ciencias del Deporte, e investiga y desarrolla tecnología; su OpenLab abre el laboratorio a las preguntas de los estudiantes. Punto de llegada de la ruta: de la mecánica de Villarreal y la fisiología andina a la evaluación del movimiento hoy.",
    "ref": "Información del coordinador del LCM, UPC (2026)",
-   "link": ""
+   "link": "",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "lab"
   }
  ],
  "pulpos": [
@@ -14112,6 +15144,140 @@
   "kiyamu2015",
   "lcmupc"
  ],
+ "grupos": {
+  "mide": [
+   {
+    "id": "imp",
+    "name": "Implementos y materiales",
+    "color": "#ffb27a",
+    "q": "No miden: equipan al deportista y al escenario"
+   },
+   {
+    "id": "mov",
+    "name": "Movimiento y técnica",
+    "color": "#7fd3ff",
+    "q": "Cómo se mueve: posiciones, ángulos y velocidades"
+   },
+   {
+    "id": "fue",
+    "name": "Fuerza, potencia y función neuromuscular",
+    "color": "#ffd166",
+    "q": "Qué fuerza produce y cómo se activa el músculo"
+   },
+   {
+    "id": "ext",
+    "name": "Carga externa",
+    "color": "#8dffb1",
+    "q": "Lo que hace: distancia, velocidad, aceleraciones, impactos"
+   },
+   {
+    "id": "int",
+    "name": "Carga interna y fisiología",
+    "color": "#ff8fa3",
+    "q": "Cómo responde su cuerpo: corazón, gases, lactato, esfuerzo"
+   },
+   {
+    "id": "res",
+    "name": "Marca y resultado",
+    "color": "#e0e0ff",
+    "q": "El resultado que se registra: tiempo, distancia, puntos"
+   },
+   {
+    "id": "tac",
+    "name": "Juego y táctica",
+    "color": "#b9a2ff",
+    "q": "Qué pasa en el partido: posiciones, acciones y decisiones"
+   },
+   {
+    "id": "sal",
+    "name": "Salud y lesión",
+    "color": "#9fffe6",
+    "q": "Riesgo, diagnóstico, prevención y retorno"
+   },
+   {
+    "id": "rec",
+    "name": "Recuperación y bienestar",
+    "color": "#c8f0ff",
+    "q": "Sueño, variabilidad cardíaca, fatiga y bienestar"
+   },
+   {
+    "id": "gob",
+    "name": "Normas, ética y datos",
+    "color": "#d0d0d0",
+    "q": "Reglas, gobierno de datos y ciencia abierta"
+   }
+  ],
+  "prop": [
+   {
+    "id": "ren",
+    "name": "Rendimiento y entrenamiento",
+    "color": "#ffd166",
+    "q": "Evaluar y mejorar al deportista"
+   },
+   {
+    "id": "sal",
+    "name": "Salud, prevención y retorno",
+    "color": "#9fffe6",
+    "q": "Cuidar al deportista y volver tras una lesión"
+   },
+   {
+    "id": "com",
+    "name": "Competición y arbitraje",
+    "color": "#ff8fa3",
+    "q": "Medir y juzgar la competición con justicia"
+   },
+   {
+    "id": "tal",
+    "name": "Talento y scouting",
+    "color": "#b9a2ff",
+    "q": "Detectar y reclutar talento"
+   },
+   {
+    "id": "esp",
+    "name": "Espectáculo y medios",
+    "color": "#7fd3ff",
+    "q": "Mostrar el deporte al público"
+   },
+   {
+    "id": "pob",
+    "name": "Actividad física de la población",
+    "color": "#8dffb1",
+    "q": "Que la gente se mueva más y mejor"
+   },
+   {
+    "id": "inv",
+    "name": "Investigación y método",
+    "color": "#e0e0ff",
+    "q": "Producir conocimiento y métodos de medición"
+   }
+  ],
+  "ctx": [
+   {
+    "id": "lab",
+    "name": "Laboratorio",
+    "color": "#7fd3ff",
+    "q": "Condiciones controladas y equipos de referencia"
+   },
+   {
+    "id": "cam",
+    "name": "Campo y entrenamiento",
+    "color": "#8dffb1",
+    "q": "Donde el deportista entrena todos los días"
+   },
+   {
+    "id": "com",
+    "name": "Competición",
+    "color": "#ff8fa3",
+    "q": "El escenario oficial, con reglas y público"
+   },
+   {
+    "id": "mas",
+    "name": "Uso masivo",
+    "color": "#ffd166",
+    "q": "Productos para millones de personas"
+   }
+  ]
+ },
  "evid": [
   {
    "id": "acsm1978",

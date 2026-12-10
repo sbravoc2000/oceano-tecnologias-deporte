@@ -714,6 +714,10 @@ def build():
     for (s, d, k, note) in EXTRA:
         assert s in ids and d in ids, (s, d)
         edges.append(dict(src=s, dst=d, kind=k, note=note))
+    from clasificacion import clasificar as _clas, GRUPOS as _GR
+    for n in nodes:
+        if n['area'] not in ('se', 'el', 'ia'):
+            n.update(_clas(n))
     from habilitantes import generar as _hab
     edges += _hab(nodes, edges, ids)
     ev_of = {n['id']: n['ev'] for n in nodes} | {p['id']: p['ev'] for p in pulpos}
@@ -723,7 +727,8 @@ def build():
     frontier = ['trionda', 'avatars', 'aipro', 'abs2026', 'refcam', 'apphtn', 'stelo', 'ioc_trust']
     for f in frontier:
         assert f in ids, f
-    return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier, seasons=SEASONS, mocap=MOCAP, andes=ANDES, evid=[dict(id=e[0], year=e[1], tema=e[2], tipo=e[3], ev=e[4], short=e[5], name=e[6], avance=e[7], ref=e[8], link=e[9], techs=e[10]) for e in EVID])
+    return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier, seasons=SEASONS, mocap=MOCAP, andes=ANDES, grupos={k: [dict(id=g[0], name=g[1], color=g[2], q=g[3]) for g in v] for k, v in _GR.items()},
+                evid=[dict(id=e[0], year=e[1], tema=e[2], tipo=e[3], ev=e[4], short=e[5], name=e[6], avance=e[7], ref=e[8], link=e[9], techs=e[10]) for e in EVID])
 
 
 if __name__ == '__main__':

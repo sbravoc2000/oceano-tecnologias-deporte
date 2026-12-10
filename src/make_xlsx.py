@@ -67,6 +67,7 @@ lines = [
     ('Nodos · cada tecnología (los pulpos aparecen con área «Convergencia (pulpo)»).', False),
     ('Conexiones · lista de aristas origen → destino.', False),
     ('IA por área · conteos con fórmulas que se recalculan si editas o agregas nodos.', False),
+    ('Clasificaciones · cada tecnología del deporte clasificada por qué mide, para qué sirve y dónde se usa (propuesta por reglas, para revisar).', False),
     ('Evidencia en el deporte · las escamas de la serpiente marina: posicionamientos, consensos y metaanálisis sobre lo que avanza en el deporte, con las tecnologías que lo aplican o lo miden.', False),
     ('', False),
     ('Cómo ampliar la base', True),
@@ -152,6 +153,14 @@ ws.cell(row=note, column=1, value='Nota: los conteos dependen de los hitos curad
 ws.cell(row=note, column=1).alignment = Alignment(wrap_text=True, vertical='top')
 ws.merge_cells(start_row=note, start_column=1, end_row=note, end_column=7)
 ws.row_dimensions[note].height = 48
+
+# ---------- Clasificaciones
+ws = wb.create_sheet('Clasificaciones')
+G = {k: {g['id']: g['name'] for g in v} for k, v in d['grupos'].items()}
+crows = [[n['id'], n['name'], n['year'], A[n['area']]['name'], G['mide'][n['mide']], G['prop'][n['prop']], G['ctx'][n['ctx']]]
+         for n in sorted((n for n in d['nodes'] if 'mide' in n), key=lambda n: (n['area'], n['year']))]
+table(ws, ['ID', 'Tecnología', 'Año', 'Área (tipo de tecnología)', 'Qué mide', 'Para qué sirve', 'Dónde se usa'],
+      crows, [14, 44, 8, 26, 34, 32, 22])
 
 # ---------- Evidencia en el deporte
 ws = wb.create_sheet('Evidencia en el deporte')

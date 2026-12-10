@@ -51,6 +51,16 @@ inventos.sort(key=lambda i: i.get('creado', ''), reverse=True)
 with open('inventos/index.json', 'w', encoding='utf-8') as f:
     json.dump(inventos, f, ensure_ascii=False, indent=1)
 
+# Clasificaciones alternativas para revisión humana
+import csv as _csv  # noqa: E402
+_G = {k: {g['id']: g['name'] for g in v} for k, v in datos['grupos'].items()}
+_AN = {a['id']: a['name'] for a in datos['areas']}
+with open('datos/clasificaciones.csv', 'w', newline='', encoding='utf-8') as f:
+    w = _csv.writer(f)
+    w.writerow(['id', 'tecnologia', 'anio', 'area', 'que_mide', 'para_que_sirve', 'donde_se_usa'])
+    for n in sorted((n for n in datos['nodes'] if 'mide' in n), key=lambda n: (n['area'], n['year'])):
+        w.writerow([n['id'], n['name'], n['year'], _AN[n['area']], _G['mide'][n['mide']], _G['prop'][n['prop']], _G['ctx'][n['ctx']]])
+
 # Conexiones «Habilita» para revisión humana
 import csv  # noqa: E402
 _N = {n['id']: n for n in datos['nodes']}

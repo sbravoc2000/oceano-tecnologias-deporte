@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 6.10.0 · 2026-12-09
+
+- El anillo de medusas se lee como el recorrido del deportista: cada medusa lleva su número (1 equipamiento, 2 imagen y cinemática, 3 cinética y fuerza, 4 fisiología, 5 wearables, 6 tracking, tiempo y arbitraje, 7 datos y analítica), flechas en el sentido del recorrido y una pregunta guía en el catálogo y en el tour (¿con qué compite?, ¿cómo se mueve?, ¿qué fuerza produce?…).
+- Selector «Ordenar por» con cuatro vistas: tipo de tecnología (las medusas), qué mide (10 constructos: implementos, movimiento, fuerza, carga externa, carga interna, marca, juego y táctica, salud, recuperación, normas), para qué sirve (7 propósitos) y dónde se usa (laboratorio, campo, competición, uso masivo). Al cambiar de vista, las tecnologías viajan a su nuevo grupo y cada grupo muestra cuántas tiene. Enlace directo: `#vista=mide`, `#vista=prop` o `#vista=ctx`.
+- Cada ficha muestra su clasificación en las tres vistas. Las 344 tecnologías del deporte se clasificaron por reglas (área, linaje y palabras clave) con ajustes a mano; la tabla queda en `datos/clasificaciones.csv` y en la hoja «Clasificaciones» del Excel para revisión.
+
 ## 6.9.0 · 2026-12-09
 
 - Serpiente de la evidencia actualizada con los consensos y posicionamientos más recientes, verificados en diciembre de 2026 (13 nuevos, de 39 a 52 documentos; 21 con fuente A):
