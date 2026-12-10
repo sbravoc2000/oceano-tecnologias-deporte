@@ -14169,7 +14169,7 @@
    "ev": "A",
    "short": "ACSM 2009",
    "name": "ACSM: modelos de progresión en el entrenamiento de fuerza (2009)",
-   "avance": "Recomendaciones de carga, volumen, frecuencia, descansos y periodización según el objetivo y el nivel; reemplaza al de 2002.",
+   "avance": "Recomendaciones de carga, volumen, frecuencia, descansos y periodización según el objetivo y el nivel; reemplaza al de 2002. Reemplazado en 2026 por el nuevo posicionamiento del ACSM.",
    "ref": "American College of Sports Medicine. Med Sci Sports Exerc 2009;41(3):687-708",
    "link": "https://doi.org/10.1249/MSS.0b013e3181915670",
    "techs": [
@@ -14514,7 +14514,7 @@
    "year": 2015,
    "tema": "Resistencia",
    "tipo": "Consenso",
-   "ev": "B",
+   "ev": "A",
    "short": "Aclimatación al calor",
    "name": "Consenso sobre ejercicio y competencia en el calor",
    "avance": "La aclimatación al calor de 1 a 2 semanas mejora el rendimiento y reduce el riesgo.",
@@ -14743,6 +14743,228 @@
     "rossi",
     "xgboost",
     "catapult"
+   ]
+  },
+  {
+   "id": "acsm2026",
+   "year": 2026,
+   "tema": "Fuerza",
+   "tipo": "Posicionamiento",
+   "ev": "A",
+   "short": "ACSM 2026",
+   "name": "ACSM: prescripción del entrenamiento de fuerza (2026)",
+   "avance": "Primera actualización desde 2009, basada en 137 revisiones sistemáticas con más de 30 000 participantes: lo que más mejora la fuerza, la hipertrofia, la potencia y la función es pasar de no entrenar a entrenar con regularidad. La fuerza mejora más con cargas de 80 % de 1RM o más, recorrido completo, 2-3 series al inicio de la sesión y 2 o más sesiones por semana; la hipertrofia, con 10 o más series semanales y sobrecarga excéntrica. Individualizar para sostener la adherencia pesa más que el detalle de la prescripción.",
+   "ref": "Currier BS, et al. American College of Sports Medicine position stand. Resistance training prescription for muscle function, hypertrophy, and physical performance in healthy adults: an overview of reviews. Med Sci Sports Exerc 2026;58(4):851-872",
+   "link": "https://doi.org/10.1249/MSS.0000000000003897",
+   "techs": [
+    "tendo",
+    "gymaware",
+    "biodex",
+    "jamar",
+    "imtp"
+   ]
+  },
+  {
+   "id": "dabbs2026",
+   "year": 2026,
+   "tema": "Fuerza",
+   "tipo": "Posicionamiento",
+   "ev": "A",
+   "short": "NSCA mujeres 2026",
+   "name": "NSCA: fuerza y acondicionamiento de deportistas mujeres (2026)",
+   "avance": "Actualiza en dos partes la postura original de 1989: desarrollo a lo largo de la vida, lesiones y salud (parte I) y adaptaciones y diseño de programas (parte II). Los principios del entrenamiento son los mismos, pero hay que considerar las diferencias biológicas y las brechas de acceso de las deportistas.",
+   "ref": "Dabbs NC, et al. National Strength and Conditioning Association position statement on strength and conditioning of female athletes. Part I: lifespan, injury, and health considerations. J Strength Cond Res 2026;40(8):875-894",
+   "link": "",
+   "techs": [
+    "gymaware",
+    "amti"
+   ]
+  },
+  {
+   "id": "comfort2023",
+   "year": 2023,
+   "tema": "Potencia y salto",
+   "tipo": "Posicionamiento",
+   "ev": "A",
+   "short": "NSCA halterofilia",
+   "name": "NSCA: halterofilia para el rendimiento deportivo",
+   "avance": "Los ejercicios de halterofilia y sus derivados producen las mayores fuerzas, tasas de desarrollo de la fuerza y potencias, y mejoran más estas cualidades que el entrenamiento de fuerza general, con transferencia al salto y al sprint, siempre que se programen de forma secuencial y con buena técnica.",
+   "ref": "Comfort P, et al. National Strength and Conditioning Association position statement on weightlifting for sports performance. J Strength Cond Res 2023;37(6):1163-1190",
+   "link": "https://doi.org/10.1519/JSC.0000000000004476",
+   "techs": [
+    "gymaware",
+    "tendo",
+    "amti"
+   ]
+  },
+  {
+   "id": "jukic2023",
+   "year": 2023,
+   "tema": "Velocidad (VBT)",
+   "tipo": "Metaanálisis",
+   "ev": "A",
+   "short": "Umbrales de pérdida",
+   "name": "Umbrales de pérdida de velocidad: efectos agudos y crónicos",
+   "avance": "La pérdida de velocidad en la serie se relaciona de forma graduada con el volumen, la fatiga y el esfuerzo percibido. Casi no cambia las ganancias de fuerza; una pérdida mayor puede favorecer la hipertrofia y una baja o moderada favorece el salto, el sprint y la velocidad con cargas submáximas.",
+   "ref": "Jukic I, et al. The acute and chronic effects of implementing velocity loss thresholds during resistance training: a systematic review, meta-analysis, and critical evaluation of the literature. Sports Med 2023;53(1):177-214",
+   "link": "https://doi.org/10.1007/s40279-022-01754-4",
+   "techs": [
+    "tendo",
+    "gymaware",
+    "vbtapp"
+   ]
+  },
+  {
+   "id": "myrvang2024",
+   "year": 2024,
+   "tema": "Sprint",
+   "tipo": "Metaanálisis",
+   "ev": "A",
+   "short": "Sprint resistido 2024",
+   "name": "Sprint resistido y asistido: aceleración y velocidad máxima",
+   "avance": "En 21 estudios, el sprint resistido tuvo un efecto moderado en el tiempo de 10 m; el asistido mejoró de forma moderada el tiempo de contacto, la frecuencia de paso y los tiempos de 10 y 20 m.",
+   "ref": "Myrvang S, van den Tillaar R. The longitudinal effects of resisted and assisted sprint training on sprint kinematics, acceleration, and maximum velocity: a systematic review and meta-analysis. Sports Med Open 2024;10:110",
+   "link": "https://doi.org/10.1186/s40798-024-00777-7",
+   "techs": [
+    "optojump",
+    "falsestart",
+    "radargun"
+   ]
+  },
+  {
+   "id": "bishop2025",
+   "year": 2025,
+   "tema": "Resistencia",
+   "tipo": "Consenso",
+   "ev": "A",
+   "short": "Intensidad ACSM-ESSA",
+   "name": "ACSM y ESSA: terminología de la intensidad del ejercicio (2025)",
+   "avance": "Propone un lenguaje común para salud pública, ciencias del ejercicio y deporte: cinco intensidades (muy baja, baja, moderada, alta y muy alta) con cinco descriptores del esfuerzo percibido (muy fácil, fácil, algo duro, duro y muy duro).",
+   "ref": "Bishop DJ, et al. Physical activity and exercise intensity terminology: a joint ACSM expert statement and ESSA consensus statement. Med Sci Sports Exerc 2025;57(11):2599-2613; también en J Sci Med Sport 2025;28(12)",
+   "link": "https://doi.org/10.1016/j.jsams.2024.11.004",
+   "techs": [
+    "borg",
+    "borgcr10",
+    "karvonen",
+    "polarh10",
+    "k4",
+    "lactatepro"
+   ]
+  },
+  {
+   "id": "racinais2023",
+   "year": 2023,
+   "tema": "Resistencia",
+   "tipo": "Consenso",
+   "ev": "A",
+   "short": "COI calor 2023",
+   "name": "COI: recomendaciones para eventos deportivos en el calor",
+   "avance": "Los organizadores deben monitorear y comunicar el estrés térmico, ofrecer hielo, hidratación, sombra y zonas de enfriamiento; las federaciones, usar una escala de riesgo de 1 a 5; y los deportistas, aclimatarse, hidratarse y adaptar el calentamiento y la ropa.",
+   "ref": "Racinais S, et al. IOC consensus statement on recommendations and regulations for sport events in the heat. Br J Sports Med 2023;57(1):8-25",
+   "link": "https://doi.org/10.1136/bjsports-2022-105942",
+   "techs": [
+    "coretemp",
+    "gx2021"
+   ]
+  },
+  {
+   "id": "crossley2025",
+   "year": 2025,
+   "tema": "Prevención y retorno",
+   "tipo": "Consenso",
+   "ev": "A",
+   "short": "COI FAIR 2025",
+   "name": "COI: prevención de lesiones en mujeres y niñas deportistas (FAIR)",
+   "avance": "Primer consenso de su tipo: recomienda calentamientos neuromusculares obligatorios de al menos 10 minutos dos veces por semana en todos los deportes y edades, sancionar el contacto ilegal en la cabeza y el cuerpo, y atender las necesidades de las deportistas en todo el sistema deportivo.",
+   "ref": "Crossley KM, et al. Female, woman and/or girl Athlete Injury pRevention (FAIR): International Olympic Committee consensus. Br J Sports Med 2025;59(22):1546-1559",
+   "link": "",
+   "techs": [
+    "fuller2006",
+    "nordbord"
+   ]
+  },
+  {
+   "id": "cholp2025",
+   "year": 2025,
+   "tema": "Prevención y retorno",
+   "tipo": "Metaanálisis",
+   "ev": "A",
+   "short": "Volumen del nórdico",
+   "name": "Volumen del ejercicio nórdico y arquitectura de los isquiotibiales",
+   "avance": "En futbolistas, tanto el volumen bajo como el alto de ejercicio nórdico mejoran la fuerza excéntrica, pero el volumen alto mejora más la longitud de los fascículos y el grosor muscular.",
+   "ref": "Cholp J, Zemková E. Effect of high vs. low volume of the nordic hamstring curl on hamstring muscle architecture and eccentric strength in soccer players: a systematic review and meta-analysis. Front Physiol 2025;16:1631205",
+   "link": "https://doi.org/10.3389/fphys.2025.1631205",
+   "techs": [
+    "nordbord",
+    "kawakami93"
+   ]
+  },
+  {
+   "id": "bangsbo2025",
+   "year": 2025,
+   "tema": "Monitoreo y recuperación",
+   "tipo": "Consenso",
+   "ev": "A",
+   "short": "Rendimiento de élite 2025",
+   "name": "Consenso para optimizar el rendimiento del atleta de élite",
+   "avance": "Conferencia internacional de noviembre de 2024 con 29 científicos: entrenamiento individualizado y específico del deporte, entrenamiento concurrente, atención al ciclo menstrual y al estado hormonal de las deportistas, y tecnologías emergentes como sensores portátiles y multiómica que aún requieren validación.",
+   "ref": "Bangsbo J, et al. Consensus statements—optimizing performance of the elite athlete. Scand J Med Sci Sports 2025;35(8):e70112",
+   "link": "https://doi.org/10.1111/sms.70112",
+   "techs": [
+    "catapult",
+    "polarh10",
+    "oura",
+    "whoopstrap"
+   ]
+  },
+  {
+   "id": "reardon2026",
+   "year": 2026,
+   "tema": "Salud mental",
+   "tipo": "Consenso",
+   "ev": "A",
+   "short": "COI salud mental 2026",
+   "name": "COI: salud mental de deportistas de élite (2026)",
+   "avance": "Actualiza el consenso de 2019 con 31 expertos y 27 áreas prioritarias: tamizaje rutinario y seguimiento regular de la salud mental en momentos predefinidos y tras eventos importantes, con acción coordinada de organizaciones, entrenadores y equipos de apoyo.",
+   "ref": "Reardon CL, et al. Mental health in elite athletes: International Olympic Committee consensus statement (2026). Br J Sports Med 2026;60(15):1083-1130",
+   "link": "",
+   "techs": [
+    "oura",
+    "whoopstrap"
+   ]
+  },
+  {
+   "id": "lindskog2026",
+   "year": 2026,
+   "tema": "IA aplicada",
+   "tipo": "Revisión de alcance",
+   "ev": "A",
+   "short": "Madurez de la IA 2026",
+   "name": "IA y aprendizaje automático en medicina del deporte: madurez clínica",
+   "avance": "Con una búsqueda de febrero de 2026: los modelos de IA en lesión, diagnóstico, rehabilitación y decisiones clínicas suelen rendir bien dentro de su propia muestra, pero la mayoría sigue en una etapa temprana de desarrollo.",
+   "ref": "Lindskog J, et al. Artificial intelligence and machine learning in sports medicine: mapping clinical tasks and assessing clinical maturity—a scoping review. BMC Med Inform Decis Mak 2026;26:212",
+   "link": "https://doi.org/10.1186/s12911-026-03615-w",
+   "techs": [
+    "rossi",
+    "xgboost",
+    "catapult"
+   ]
+  },
+  {
+   "id": "acsmgetp2025",
+   "year": 2025,
+   "tema": "Resistencia",
+   "tipo": "Guía",
+   "ev": "B",
+   "short": "Guías ACSM 12.ª ed.",
+   "name": "Guías del ACSM para pruebas de esfuerzo y prescripción, 12.ª edición",
+   "avance": "Manual de referencia del ACSM para evaluar y prescribir ejercicio; la 12.ª edición (2025) acompaña a los posicionamientos recientes.",
+   "ref": "Ozemek C, Bonikowske A, Christle J, Gallo P, eds. ACSM’s Guidelines for Exercise Testing and Prescription. 12th ed. Wolters Kluwer; 2025",
+   "link": "",
+   "techs": [
+    "karvonen",
+    "borgcr10",
+    "k4"
    ]
   }
  ]

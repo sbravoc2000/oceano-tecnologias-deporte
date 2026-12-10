@@ -1,5 +1,18 @@
 # Historial de versiones
 
+## 6.9.0 · 2026-12-09
+
+- Serpiente de la evidencia actualizada con los consensos y posicionamientos más recientes, verificados en diciembre de 2026 (13 nuevos, de 39 a 52 documentos; 21 con fuente A):
+  - ACSM 2026: prescripción del entrenamiento de fuerza (Med Sci Sports Exerc 2026;58(4):851-872), primera actualización desde 2009; el de 2009 queda marcado como reemplazado.
+  - NSCA: deportistas mujeres (2026) y halterofilia para el rendimiento (2023).
+  - ACSM y ESSA: terminología de la intensidad (2025) y Guías ACSM, 12.ª edición (2025).
+  - COI: eventos en el calor (2023), prevención de lesiones en mujeres y niñas, FAIR (2025), y salud mental de deportistas de élite (2026).
+  - Consenso para optimizar el rendimiento de élite (2025).
+  - Metaanálisis recientes: umbrales de pérdida de velocidad (2023), sprint resistido y asistido (2024) y volumen del ejercicio nórdico (2025).
+  - Madurez clínica de la IA en medicina del deporte (revisión de alcance, 2026).
+- Nuevo tema «Salud mental». El consenso de calor de 2015 pasa a fuente verificada (A).
+- La conexión de la evidencia se ve mejor: hilos más visibles, que se encienden al tocar la escama o cualquiera de sus tecnologías, y la escama hace aparecer sus tecnologías aunque la capa las oculte.
+
 ## 6.8.0 · 2026-12-09
 
 - Nueva relación «Habilita» (se apoya en / habilita a): une cada tecnología del deporte con la tecnología base que la hace posible, sea un sensor (MEMS, galgas, piezorresistivos, CMOS), electrónica (microprocesador, BLE, baterías), una señal o un método matemático (Nyquist, Kalman, FFT, Butterworth) o la IA (redes convolucionales, Transformer, aprendizaje automático). Son 162 conexiones (incluidas las revisadas a mano) generadas por reglas de componente, solo con habilitantes anteriores a la tecnología, como máximo 4 por nodo, con descartes revisados a mano (por ejemplo, el calzado con cámara de aire o la Kinect, que no usaba redes convolucionales). La lista completa queda en `datos/conexiones_habilitantes.csv` para revisión.

@@ -518,7 +518,7 @@ const DOL=(()=>{const g=new THREE.Group(),C=new THREE.Color('#9cc9ea');
   g.add(body,belly,snout,dorsal,tail,pecL,pecR,e1,e2,glow(C,14,.4));g.visible=false;scene.add(g);
   return{g,tail,pos:V(0,30,60),prev:V(0,30,60),lb:null}})();
 // serpiente de la evidencia: posicionamientos, consensos y metaanálisis sobre lo que hace avanzar al deporte
-const TEMAC={'Fuerza':'#ffd166','Velocidad (VBT)':'#ff9f6b','Potencia y salto':'#ffb3d1','Sprint':'#ff7a7a','Resistencia':'#7fe0ff','Prevención y retorno':'#8dffb1','Nutrición y salud':'#d0ff7a','Monitoreo y recuperación':'#b9a2ff','IA aplicada':'#e0c8ff'};
+const TEMAC={'Fuerza':'#ffd166','Velocidad (VBT)':'#ff9f6b','Potencia y salto':'#ffb3d1','Sprint':'#ff7a7a','Resistencia':'#7fe0ff','Prevención y retorno':'#8dffb1','Nutrición y salud':'#d0ff7a','Monitoreo y recuperación':'#b9a2ff','IA aplicada':'#e0c8ff','Salud mental':'#ffc6e8'};
 const EVD=(DATA.evid||[]).map(e=>Object.assign({},e,{kind:'e',by:yOf(e.year),pos:V(0,0,0),col:new THREE.Color(TEMAC[e.tema]||'#ffe1a0'),shown:false}));
 const EVBY={};EVD.forEach(e=>EVBY[e.id]=e);
 const SER=(()=>{const RS=96,yT=Math.min(...EVD.map(e=>e.by),-60)-12,NS=420,C=new THREE.Color('#2fd6a8');
@@ -1148,7 +1148,7 @@ function frame(now){
   camera.position.set(tgt.x+dist*Math.sin(pol)*Math.cos(az),tgt.y+dist*Math.cos(pol),tgt.z+dist*Math.sin(pol)*Math.sin(az));camera.lookAt(tgt);
   const bellY=surfY+10;
   let maxL=1;for(const p of PEARLS)if(p.lvl>maxL)maxL=p.lvl;const pBase=bellY+22,aoAlt=pBase+(maxL-1)*5+9,coAlt=aoAlt+14;
-  if(sel!==SELP){SELP=sel;SELN=new Set(sel&&adj[sel.id]?adj[sel.id].map(c=>c.o):[])}
+  {const sk=sel||selEv;if(sk!==SELP){SELP=sk;SELN=new Set(sel?(adj[sel.id]||[]).map(c=>c.o):selEv?selEv.techs:[])}}
   for(const n of N){const a=A[n.area],sw=a.core?[0,0]:sway(n.by,bellY,a.ph+n.strand*1.7,T);n.pos.set(n.bx+sw[0],n.by,n.bz+sw[1]);
     n.vis=n.year<=curYear&&a.on;n.shown=n.vis&&typeOn[n.type]&&evOn[n.ev]&&(L('menores')||n.peso>=3||n===sel||SELN.has(n.id));const dim=iaMode&&!n.ai;
     n.mesh.visible=n.shown;n.glow.visible=n.shown&&!dim;n.mesh.position.copy(n.pos);n.glow.position.copy(n.pos);n.mesh.rotation.set(T*.3,T*.4+n.bx,0);
@@ -1253,8 +1253,8 @@ function frame(now){
    place(SER.lb,lv.set(SER.headPos.x,SER.headPos.y+5,SER.headPos.z),SON,'',98);
    for(const e of EVD){const on=SON&&e.year<=curYear;e.shown=on;e.m.visible=on;e.gl.visible=on;
      if(on){e.pos.copy(SER.P(e.by,T,2.2));e.m.position.copy(e.pos);e.gl.position.copy(e.pos);e.m.rotation.y=T*.7}
-     const hl=selEv===e;
-     for(const t of e.th){const n=byId[t.id],vis=on&&n&&n.shown;t.line.visible=!!vis;if(!vis)continue;t.line.material.opacity=hl?.95:.14;
+     const hl=selEv===e||(!!sel&&e.techs.includes(sel.id));
+     for(const t of e.th){const n=byId[t.id],vis=on&&n&&n.shown;t.line.visible=!!vis;if(!vis)continue;t.line.material.opacity=hl?.95:.24;
        const c=new THREE.QuadraticBezierCurve3(e.pos.clone(),V((e.pos.x+n.pos.x)*.45,(e.pos.y+n.pos.y)/2+5,(e.pos.z+n.pos.z)*.45),n.pos.clone());setPts(t.line,c.getPoints(19))}
      place(e.lb,lv.set(e.pos.x,e.pos.y+2.6,e.pos.z),on,'',hl?99:57)}}
   // delfín guía
@@ -1272,6 +1272,7 @@ function frame(now){
     place(p.lb,lv.set(p.pos.x,p.pos.y+3.4,p.pos.z),L('cima'),'',p.au?64:72)}
   const sp=snowG.attributes.position;for(let i=0;i<SN;i++){let y=sp.getY(i)+dt*.6*MOT;if(y>25)y=-185;sp.setY(i,y)}sp.needsUpdate=true;
   if(sel){ring.position.copy(sel.pos);ring.visible=!!sel.shown;ring.material.rotation=T*.6}
+  else if(selEv&&selEv.shown){ring.position.copy(selEv.pos);ring.visible=true;ring.material.rotation=T*.6}
   const sx=Math.sin(az),cz=-Math.cos(az);
   for(const a of AREAS){if(a.core){const y=bellY-5-a.hk*8,an=y*HW+a.hph;place(a.lb,lv.set(Math.cos(an)*HR,y,Math.sin(an)*HR),a.on,'t',96)}else place(a.lb,lv.set(a.cx,bellY+a.br+2,a.cz),a.on,'',90)}
   for(const p of P)place(p.lb,lv.set(p.pos.x,p.pos.y+3.4,p.pos.z),p.shown,'',60);
