@@ -678,9 +678,9 @@ for _a in AREAS:
     _a['strands'] = _a['strands'] + _v6.NEW_STRANDS.get(_a['id'], [])
     if _a['id'] in _v6.CORE:
         _a['core'] = True
-N += _v6.N + _v6.N7 + _v6.N8
+N += _v6.N + _v6.N7 + _v6.N8 + _v6.N9
 P += _v6.P
-EXTRA += _v6.E + _v6.E7 + _v6.E8
+EXTRA += _v6.E + _v6.E7 + _v6.E8 + _v6.E9
 MOCAP = _v6.MOCAP
 ANDES = _v6.ANDES
 EVID = _v6.EVID
@@ -724,7 +724,7 @@ def build():
     order = {'A': 0, 'B': 1, 'C': 2}
     for e in edges:  # evidencia de una conexión = la más débil de sus extremos
         e['ev'] = max(ev_of[e['src']], ev_of[e['dst']], key=lambda v: order[v])
-    frontier = ['trionda', 'avatars', 'aipro', 'abs2026', 'refcam', 'apphtn', 'stelo', 'ioc_trust']
+    frontier = ['gpt63astra', 'trionda', 'avatars', 'aipro', 'abs2026', 'refcam', 'fpvdrone', 'ioc_trust']
     for f in frontier:
         assert f in ids, f
     return dict(areas=AREAS, types=TYPES, nodes=nodes, pulpos=pulpos, edges=edges, frontier=frontier, seasons=SEASONS, mocap=MOCAP, andes=ANDES, grupos={k: [dict(id=g[0], name=g[1], color=g[2], q=g[3]) for g in v] for k, v in _GR.items()},

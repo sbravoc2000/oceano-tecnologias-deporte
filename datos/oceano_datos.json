@@ -8769,6 +8769,258 @@
    "mide": "mov",
    "prop": "inv",
    "ctx": "lab"
+  },
+  {
+   "id": "wavelight",
+   "year": 2020,
+   "approx": 0,
+   "area": "tr",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Luces de ritmo Wavelight",
+   "desc": "Hilera de LED en el borde interior de la pista que avanza al ritmo programado. Debuta en la Liga de Diamante en 2020 y ese año Cheptegei bate con ella los récords de 5000 y 10 000 m; en 2025 se usa por primera vez en un campeonato (Europeo bajo techo, Apeldoorn).",
+   "ref": "World Athletics, reportaje del 10 de junio de 2020",
+   "link": "https://worldathletics.org/news/feature/wavelight-technology-athletics",
+   "mide": "res",
+   "prop": "ren",
+   "ctx": "com"
+  },
+  {
+   "id": "scanovision",
+   "year": 2024,
+   "approx": 0,
+   "area": "tr",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Foto-finish de 40 000 imágenes por segundo (Omega)",
+   "desc": "La cámara Scan'O'Vision Ultimate debuta en París 2024 (su antecesora, Myria, registraba 10 000 por segundo) y decide la final de 100 m, ganada por Lyles por cinco milésimas. Los tacos de salida registran el tiempo de reacción.",
+   "ref": "COI y Omega, julio de 2024",
+   "link": "https://olympics.com/ioc/news/omega-s-latest-innovations-providing-more-insights-for-olympic-fans-than-ever-before",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
+  },
+  {
+   "id": "takeoffzone",
+   "year": 2025,
+   "approx": 0,
+   "area": "eq",
+   "strand": 2,
+   "type": "n",
+   "peso": 1,
+   "ev": "A",
+   "ai": 0,
+   "name": "Zona de batida de 40 cm (prueba de World Athletics)",
+   "desc": "En 2025 se prueba en salto largo una zona de 40 cm en lugar de la tabla, con la marca medida por cámaras desde el punto real de batida, para evitar los nulos (cerca de un tercio de los saltos del Mundial 2023). En diciembre de 2025 World Athletics la suspende por el rechazo de los atletas.",
+   "ref": "World Athletics, 21 de febrero de 2025; Athletics Weekly, 3 de diciembre de 2025",
+   "link": "https://worldathletics.org/news/press-releases/world-athletics-innovation-test-events-dusseldorf-berlin",
+   "mide": "res",
+   "prop": "com",
+   "ctx": "com"
+  },
+  {
+   "id": "tdkjavelin",
+   "year": 2025,
+   "approx": 0,
+   "area": "wb",
+   "strand": 1,
+   "type": "pr",
+   "peso": 1,
+   "ev": "A",
+   "ai": 0,
+   "name": "Jabalina con sensores (TDK y World Athletics)",
+   "desc": "Prototipo presentado en el Mundial de Tokio 2025: sensores que registran el ángulo de salida, la velocidad, la rotación, la altura y la trayectoria de la jabalina en vuelo, para el público y para el análisis técnico.",
+   "ref": "World Athletics, comunicado del 10 de septiembre de 2025",
+   "link": "https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/press-releases/tdk-javelin-throw-visualisation-project",
+   "mide": "imp",
+   "prop": "esp",
+   "ctx": "com"
+  },
+  {
+   "id": "wapv2025",
+   "year": 2025,
+   "approx": 0,
+   "area": "im",
+   "strand": 2,
+   "type": "h",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "Biomecánica sin marcadores en el Mundial de Tokio 2025",
+   "desc": "Cada salto con garrocha se grabó con cuatro cámaras de alta velocidad y se reconstruyó en 3D con un modelo de pose de IA entrenado en atletismo (Simi); las estadísticas salían unos 4 s después del salto, incluido el récord de 6,30 m de Duplantis.",
+   "ref": "Universidad de Gloucestershire y Simi, septiembre de 2025",
+   "link": "https://www.glos.ac.uk/content/capturing-world-class-performances-biomechanics-research-at-the-world-athletics-championships/",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "com"
+  },
+  {
+   "id": "bissas2026",
+   "year": 2026,
+   "approx": 0,
+   "area": "im",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "Validación del mocap sin marcadores en garrocha de competencia",
+   "desc": "Frente a la digitalización manual (8 garrochistas del Mundial bajo techo 2024, 4 cámaras a 100 Hz), el sistema Simi Nemo tuvo un sesgo medio de 0,3 % y un error aleatorio de 3,8 % en variables espaciales y del centro de masa.",
+   "ref": "Bissas A, Cronin NJ. PLoS One 2026;21(3):e0329987",
+   "link": "https://doi.org/10.1371/journal.pone.0329987",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "com"
+  },
+  {
+   "id": "cronin2024",
+   "year": 2024,
+   "approx": 0,
+   "area": "im",
+   "strand": 2,
+   "type": "p",
+   "peso": 1,
+   "ev": "A",
+   "ai": 1,
+   "name": "OpenPose en salto largo de competencia",
+   "desc": "En la batida del Mundial 2017, OpenPose mostró un acuerdo pobre con la digitalización manual (ICC medio de 0,17): los modelos genéricos de pose aún no reemplazan el análisis manual en competencia.",
+   "ref": "Cronin NJ et al. Front Sports Act Living 2024;5:1298003",
+   "link": "https://doi.org/10.3389/fspor.2023.1298003",
+   "mide": "mov",
+   "prop": "inv",
+   "ctx": "com"
+  },
+  {
+   "id": "russomanno2022",
+   "year": 2022,
+   "approx": 0,
+   "area": "tr",
+   "strand": 2,
+   "type": "p",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "Seguimiento de jugadores con un dron",
+   "desc": "Una sola cámara en un dron (entre 27 y 85 m de altura) detecta a los jugadores: la distancia total difirió entre 2,4 % y 2,8 % de los sistemas GPS o de radio, con ICC de consistencia de 0,998. Alternativa de bajo costo a los sistemas fijos.",
+   "ref": "Russomanno TG et al. Front Physiol 2022;13:850512",
+   "link": "https://doi.org/10.3389/fphys.2022.850512",
+   "mide": "tac",
+   "prop": "ren",
+   "ctx": "cam"
+  },
+  {
+   "id": "fpvdrone",
+   "year": 2026,
+   "approx": 0,
+   "area": "im",
+   "strand": 0,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 0,
+   "name": "Drones FPV en la transmisión olímpica",
+   "desc": "En Milano Cortina 2026 la OBS usa 25 drones, 15 de ellos de vista en primera persona (FPV), que siguen a los deportistas a gran velocidad; ya se habían usado en el ciclismo de montaña de París 2024.",
+   "ref": "Olympic Broadcasting Services y COI, febrero de 2026",
+   "link": "https://www.olympics.com/ioc/news/innovative-broadcast-coverage-bringing-fans-closer-to-action-than-ever-before-at-milano-cortina-2026",
+   "mide": "mov",
+   "prop": "esp",
+   "ctx": "com"
+  },
+  {
+   "id": "claude4",
+   "year": 2025,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 1,
+   "ev": "B",
+   "ai": 1,
+   "name": "Claude 4 (Opus 4 y Sonnet 4)",
+   "desc": "Modelos de Anthropic orientados a programación y a agentes que trabajan varias horas con herramientas.",
+   "ref": "Anthropic, mayo de 2025",
+   "link": ""
+  },
+  {
+   "id": "gpt5",
+   "year": 2025,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "B",
+   "ai": 1,
+   "name": "GPT-5",
+   "desc": "Modelo de OpenAI que decide cuánto razonar según la tarea.",
+   "ref": "OpenAI, agosto de 2025",
+   "link": ""
+  },
+  {
+   "id": "gemini3",
+   "year": 2025,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "Gemini 3 Pro",
+   "desc": "Modelo de razonamiento de Google con entrada nativa de texto, imagen, audio y video y contexto de un millón de tokens.",
+   "ref": "Google DeepMind, 18 de noviembre de 2025",
+   "link": "https://en.wikipedia.org/wiki/Gemini_(language_model)"
+  },
+  {
+   "id": "fable5",
+   "year": 2026,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 3,
+   "ev": "A",
+   "ai": 1,
+   "name": "Claude Fable 5 y 5.2 (clase Mythos)",
+   "desc": "Primer modelo de clase Mythos para uso general (9 de junio de 2026), con salvaguardas en ciberseguridad y biología. La versión 5.2 (9 de noviembre de 2026) es más rápida y mejora en código, razonamiento y visión; sostiene trabajos técnicos de varias horas.",
+   "ref": "Anthropic, junio y noviembre de 2026",
+   "link": "https://www.anthropic.com/claude/fable"
+  },
+  {
+   "id": "gemini4",
+   "year": 2026,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 2,
+   "ev": "A",
+   "ai": 1,
+   "name": "Gemini 4 (Carbon, Hydrogen y Neon)",
+   "desc": "Nueva familia de Google publicada entre el 10 y el 18 de noviembre de 2026.",
+   "ref": "Google DeepMind, noviembre de 2026",
+   "link": "https://en.wikipedia.org/wiki/Gemini_(language_model)"
+  },
+  {
+   "id": "gpt63astra",
+   "year": 2026,
+   "approx": 0,
+   "area": "ia",
+   "strand": 2,
+   "type": "pr",
+   "peso": 3,
+   "ev": "A",
+   "ai": 1,
+   "name": "GPT-6.3 Astra",
+   "desc": "Modelo de OpenAI del 11 de diciembre de 2026, sucesor de GPT-6 Astra (septiembre de 2026): percibe audio y movimiento en video directamente y puede trabajar en modo persistente más de un día. Abre la revisión automática de videos de técnica deportiva.",
+   "ref": "OpenAI, 11 de diciembre de 2026",
+   "link": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
   }
  ],
  "pulpos": [
@@ -9539,6 +9791,13 @@
    "ev": "C"
   },
   {
+   "src": "smarttextile",
+   "dst": "takeoffzone",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Superficies, indumentaria y reglas",
+   "ev": "C"
+  },
+  {
    "src": "daguerre",
    "dst": "muybridge",
    "kind": "Evolución",
@@ -9632,6 +9891,13 @@
   {
    "src": "drone",
    "dst": "slowmophone",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Foto y video",
+   "ev": "B"
+  },
+  {
+   "src": "slowmophone",
+   "dst": "fpvdrone",
    "kind": "Evolución",
    "note": "Mismo linaje: Foto y video",
    "ev": "B"
@@ -9834,10 +10100,31 @@
   },
   {
    "src": "pose2sim",
+   "dst": "cronin2024",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "A"
+  },
+  {
+   "src": "cronin2024",
    "dst": "sportsvlm",
    "kind": "Evolución",
    "note": "Mismo linaje: Visión artificial sin marcadores",
    "ev": "C"
+  },
+  {
+   "src": "sportsvlm",
+   "dst": "wapv2025",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "C"
+  },
+  {
+   "src": "wapv2025",
+   "dst": "bissas2026",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Visión artificial sin marcadores",
+   "ev": "A"
   },
   {
    "src": "arquimedes",
@@ -10673,6 +10960,13 @@
    "ev": "C"
   },
   {
+   "src": "bluetrident",
+   "dst": "tdkjavelin",
+   "kind": "Evolución",
+   "note": "Mismo linaje: MEMS e IMU",
+   "ev": "C"
+  },
+  {
    "src": "nikeipod",
    "dst": "iphone",
    "kind": "Evolución",
@@ -10834,6 +11128,20 @@
    "ev": "C"
   },
   {
+   "src": "champion",
+   "dst": "wavelight",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Cronometraje",
+   "ev": "B"
+  },
+  {
+   "src": "wavelight",
+   "dst": "scanovision",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Cronometraje",
+   "ev": "A"
+  },
+  {
    "src": "radargun",
    "dst": "cyclops",
    "kind": "Evolución",
@@ -10947,6 +11255,13 @@
   },
   {
    "src": "hawkeyemlb",
+   "dst": "russomanno2022",
+   "kind": "Evolución",
+   "note": "Mismo linaje: Tracking óptico y arbitraje",
+   "ev": "A"
+  },
+  {
+   "src": "russomanno2022",
    "dst": "omega2024",
    "kind": "Evolución",
    "note": "Mismo linaje: Tracking óptico y arbitraje",
@@ -11682,10 +11997,52 @@
   },
   {
    "src": "agents25",
-   "dst": "ioc_trust",
+   "dst": "claude4",
    "kind": "Evolución",
    "note": "Mismo linaje: IA generativa y gobernanza",
    "ev": "C"
+  },
+  {
+   "src": "claude4",
+   "dst": "gpt5",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "gpt5",
+   "dst": "gemini3",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "B"
+  },
+  {
+   "src": "gemini3",
+   "dst": "ioc_trust",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "A"
+  },
+  {
+   "src": "ioc_trust",
+   "dst": "fable5",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "A"
+  },
+  {
+   "src": "fable5",
+   "dst": "gemini4",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "A"
+  },
+  {
+   "src": "gemini4",
+   "dst": "gpt63astra",
+   "kind": "Evolución",
+   "note": "Mismo linaje: IA generativa y gobernanza",
+   "ev": "A"
   },
   {
    "src": "euclides",
@@ -13907,6 +14264,174 @@
    "ev": "B"
   },
   {
+   "src": "kipchoge159",
+   "dst": "wavelight",
+   "kind": "Transferencia",
+   "note": "Del láser guía de Viena a las luces de ritmo en pista",
+   "ev": "A"
+  },
+  {
+   "src": "led",
+   "dst": "wavelight",
+   "kind": "Habilita",
+   "note": "Iluminación LED programable",
+   "ev": "B"
+  },
+  {
+   "src": "photofinish",
+   "dst": "scanovision",
+   "kind": "Evolución",
+   "note": "De la foto en la meta a 40 000 imágenes por segundo",
+   "ev": "B"
+  },
+  {
+   "src": "falsestart",
+   "dst": "scanovision",
+   "kind": "Convergencia",
+   "note": "Tacos que miden el tiempo de reacción",
+   "ev": "C"
+  },
+  {
+   "src": "takeoffzone",
+   "dst": "wapv2025",
+   "kind": "Convergencia",
+   "note": "Cámaras que miden el punto real de batida",
+   "ev": "A"
+  },
+  {
+   "src": "jabalina86",
+   "dst": "tdkjavelin",
+   "kind": "Evolución",
+   "note": "La jabalina ahora informa su vuelo",
+   "ev": "B"
+  },
+  {
+   "src": "openpose",
+   "dst": "cronin2024",
+   "kind": "Evolución",
+   "note": "Modelo genérico de pose probado en competencia",
+   "ev": "B"
+  },
+  {
+   "src": "cronin2024",
+   "dst": "bissas2026",
+   "kind": "Evolución",
+   "note": "De un modelo genérico a uno entrenado en atletismo",
+   "ev": "A"
+  },
+  {
+   "src": "wapv2025",
+   "dst": "bissas2026",
+   "kind": "Convergencia",
+   "note": "Mismo sistema validado en competencia",
+   "ev": "A"
+  },
+  {
+   "src": "drone",
+   "dst": "russomanno2022",
+   "kind": "Transferencia",
+   "note": "La toma aérea se vuelve seguimiento de jugadores",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "russomanno2022",
+   "kind": "Impulso IA",
+   "note": "Detección de jugadores en video",
+   "ev": "B"
+  },
+  {
+   "src": "drone",
+   "dst": "fpvdrone",
+   "kind": "Evolución",
+   "note": "Del dron que flota al que persigue al deportista",
+   "ev": "B"
+  },
+  {
+   "src": "gpt4",
+   "dst": "gpt5",
+   "kind": "Evolución",
+   "note": "Modelos de lenguaje de OpenAI",
+   "ev": "B"
+  },
+  {
+   "src": "gpt5",
+   "dst": "gpt63astra",
+   "kind": "Evolución",
+   "note": "Hacia la comprensión directa de audio y video",
+   "ev": "B"
+  },
+  {
+   "src": "claude1",
+   "dst": "claude4",
+   "kind": "Evolución",
+   "note": "Modelos de Anthropic",
+   "ev": "B"
+  },
+  {
+   "src": "claude4",
+   "dst": "fable5",
+   "kind": "Evolución",
+   "note": "Hacia la clase Mythos",
+   "ev": "B"
+  },
+  {
+   "src": "gemini",
+   "dst": "gemini3",
+   "kind": "Evolución",
+   "note": "Modelos multimodales de Google",
+   "ev": "B"
+  },
+  {
+   "src": "gemini3",
+   "dst": "gemini4",
+   "kind": "Evolución",
+   "note": "Modelos multimodales de Google",
+   "ev": "A"
+  },
+  {
+   "src": "reasoning",
+   "dst": "gpt5",
+   "kind": "Evolución",
+   "note": "Razonamiento integrado",
+   "ev": "B"
+  },
+  {
+   "src": "agents25",
+   "dst": "fable5",
+   "kind": "Evolución",
+   "note": "Agentes que trabajan horas",
+   "ev": "C"
+  },
+  {
+   "src": "mcp",
+   "dst": "fable5",
+   "kind": "Habilita",
+   "note": "Conexión con datos y herramientas",
+   "ev": "B"
+  },
+  {
+   "src": "gpt63astra",
+   "dst": "dartfish",
+   "kind": "Impulso IA",
+   "note": "Revisión de video de técnica con un modelo que entiende el movimiento",
+   "ev": "C"
+  },
+  {
+   "src": "gpt63astra",
+   "dst": "fpvdrone",
+   "kind": "Impulso IA",
+   "note": "Video aéreo interpretable por IA",
+   "ev": "A"
+  },
+  {
+   "src": "gemini3",
+   "dst": "hudl",
+   "kind": "Impulso IA",
+   "note": "Video de partidos interpretado por modelos multimodales",
+   "ev": "B"
+  },
+  {
    "src": "adxl",
    "dst": "trionda",
    "kind": "Habilita",
@@ -15046,16 +15571,100 @@
    "kind": "Habilita",
    "note": "Tecnología habilitante: Sensor de imagen CMOS",
    "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "scanovision",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "takeoffzone",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "wapv2025",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cnn89",
+   "dst": "wapv2025",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "wapv2025",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "resnet",
+   "dst": "wapv2025",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes profundas para visión",
+   "ev": "B"
+  },
+  {
+   "src": "nyquist",
+   "dst": "bissas2026",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Frecuencia de muestreo",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "bissas2026",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
+  },
+  {
+   "src": "cnn89",
+   "dst": "bissas2026",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Redes convolucionales",
+   "ev": "B"
+  },
+  {
+   "src": "yolo",
+   "dst": "bissas2026",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Detección en tiempo real",
+   "ev": "B"
+  },
+  {
+   "src": "gps",
+   "dst": "russomanno2022",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Posicionamiento satelital",
+   "ev": "B"
+  },
+  {
+   "src": "cmos",
+   "dst": "russomanno2022",
+   "kind": "Habilita",
+   "note": "Tecnología habilitante: Sensor de imagen CMOS",
+   "ev": "B"
   }
  ],
  "frontier": [
+  "gpt63astra",
   "trionda",
   "avatars",
   "aipro",
   "abs2026",
   "refcam",
-  "apphtn",
-  "stelo",
+  "fpvdrone",
   "ioc_trust"
  ],
  "seasons": [

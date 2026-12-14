@@ -48,6 +48,15 @@ AJUSTES = {
     'lcmupc': {'mide': 'mov', 'prop': 'inv', 'ctx': 'lab'},
     'mexico1968alt': {'mide': 'int', 'prop': 'com', 'ctx': 'com'},
     'dassler': {'ctx': 'com'},
+    'wavelight': {'mide': 'res', 'prop': 'ren', 'ctx': 'com'},
+    'scanovision': {'mide': 'res', 'prop': 'com', 'ctx': 'com'},
+    'takeoffzone': {'mide': 'res', 'prop': 'com', 'ctx': 'com'},
+    'tdkjavelin': {'mide': 'imp', 'prop': 'esp', 'ctx': 'com'},
+    'wapv2025': {'mide': 'mov', 'prop': 'inv', 'ctx': 'com'},
+    'bissas2026': {'mide': 'mov', 'prop': 'inv', 'ctx': 'com'},
+    'cronin2024': {'mide': 'mov', 'prop': 'inv', 'ctx': 'com'},
+    'russomanno2022': {'mide': 'tac', 'prop': 'ren', 'ctx': 'cam'},
+    'fpvdrone': {'mide': 'mov', 'prop': 'esp', 'ctx': 'com'},
 }
 for _i in ('viault1889', 'vergara1890', 'barcroft1923', 'oroya1927', 'monge1928', 'hurtado1928', 'cervelli1931',
            'iba1934', 'iia1961', 'hurtado1964', 'frisancho1973', 'kiyamu2015'):

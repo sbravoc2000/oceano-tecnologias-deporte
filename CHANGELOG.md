@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 6.13.0 · 2026-12-14
+
+- Pulpo recolector: un pulpo coral junto a la cima recoge las perlas (consigna, PUL) y los cristales (autómata, AUT) uno por uno y los ordena en cuatro repisas que miran siempre a la cámara: avanzar a piloto, madurar, vigilar y archivar o fusionar. Así se reduce el ruido de tantas invenciones: arriba queda lo que vale la pena probar.
+- Evaluación de cartera de 0 a 100 con siete criterios de pesos ajustables: madurez tecnológica (TRL 1 a 9, Mankins 1995), madurez de los componentes, evidencia, impacto deportivo, viabilidad (costo y acceso), novedad y riesgo. Con recursos limitados (Cooper 1990), pasan a piloto las 3 mejores (60 puntos o más y evidencia de 0,55 o más), se maduran las 6 siguientes y se proponen fusionar las duplicadas. Panel «Recolector» con lista por decisión, barras por criterio, pesos, exportación CSV y un radar de las tecnologías reales recientes; cada ficha muestra su puesto, su TRL y el siguiente paso. Al pasar el puntero sobre una perla aparece su puntaje. Enlace `#recolector`.
+- Nuevas tecnologías verificadas (15; de 508 a 523, y de 842 a 893 conexiones). Atletismo: luces de ritmo Wavelight (2020), foto-finish de 40 000 imágenes por segundo de París 2024, zona de batida de 40 cm probada y suspendida en 2025, jabalina con sensores de TDK (Tokio 2025), biomecánica sin marcadores en el Mundial de Tokio 2025 y su validación en garrocha (Bissas y Cronin, 2026), y OpenPose en salto largo (Cronin et al., 2024). Video y drones: seguimiento de jugadores con un dron (Russomanno et al., 2022) y drones FPV en Milano Cortina 2026. Modelos de IA: Claude 4, GPT-5, Gemini 3 Pro (2025), Claude Fable 5 y 5.2, Gemini 4 y GPT-6.3 Astra (2026), este último con comprensión directa de audio y video.
+- El pulpo de la frontera siembra ahora GPT-6.3 Astra y los drones FPV.
+
 ## 6.12.0 · 2026-12-10
 
 - Al tocar una escama ahora siempre se abre su ficha. El radio de selección crece con el tamaño aparente de la escama, así que funciona también de cerca, y se elige la escama más cercana al toque.
