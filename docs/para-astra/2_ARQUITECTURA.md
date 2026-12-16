@@ -80,6 +80,12 @@
 24. Enlaces directos.
 25. Funcionamiento sin internet.
 
+## Ampliación de la versión 7.0 (lo que se espera)
+
+- `src/data_v7.py` con `N10` (nodos nuevos), `E10` (conexiones nuevas) y `EVID7` (evidencia nueva), con el mismo formato que `data_v6.py`; `src/data.py` los suma como hace con `N9` y `E9`.
+- `datos/verificacion_v7.csv` con una fila por nodo nuevo, y `datos/doi_check_v7.csv` con la comprobación de Crossref.
+- Con unos 1600 nodos, las escenas deben usar instancias (`InstancedMesh`) y niveles de detalle; las etiquetas, un presupuesto por máscara.
+
 ## Comandos
 
 ```

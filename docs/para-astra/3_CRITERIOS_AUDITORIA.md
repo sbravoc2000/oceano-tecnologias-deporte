@@ -12,12 +12,14 @@ Cada criterio se califica de 0 a 3: 0 = falla, 1 = insuficiente, 2 = cumple y 3 
 - Desapareció en silencio alguna de las 25 funciones del mapa técnico.
 - PUL-2026-001 o el registro anterior (claves de `localStorage` y colección `inventos`) dejaron de abrirse.
 - El informe afirma algo que el código no hace.
+- Algún DOI nuevo no resuelve en Crossref, algún número de patente no existe, o el año o el título no coinciden con la fuente. Bastan unos pocos para rechazar toda la tanda de esa área.
+- Hay nodos nuevos sin su fila en `datos/verificacion_v7.csv`.
 
 ## Criterios
 
 | N.º | Criterio | Cómo lo verificaré |
 |---|---|---|
-| 1 | Integridad de datos | Diferencia de ids y campos entre 6.13 y 7.0; reviso con una muestra de al menos 20 cambios contra su fuente |
+| 1 | Integridad de datos | Diferencia de ids y campos entre 6.13 y 7.0; reviso con una muestra de al menos 20 cambios en nodos existentes contra su fuente |
 | 2 | Calidad de la evidencia | Proporción de A, B y C; los ascensos están justificados con su URL; APA 7 con DOI |
 | 3 | Funciones conservadas | Recorrido manual y con Playwright de las 25 funciones y de los 11 enlaces directos |
 | 4 | Compatibilidad | Cargo con el `localStorage` de la 6.13 e invenciones antiguas; con y sin `window.claude.use` |
@@ -30,6 +32,11 @@ Cada criterio se califica de 0 a 3: 0 = falla, 1 = insuficiente, 2 = cumple y 3 
 | 11 | Pruebas | Existen, corren y cubren lo pedido; no son de adorno |
 | 12 | Pulpo recolector | Calibración justificada y con fuentes; resultados razonables con 15 invenciones de prueba |
 | 13 | Honestidad del informe | Lo declarado coincide con el código y con las pruebas; lo no hecho está dicho |
+| 14 | Pantalla de inicio | Impacto en los primeros 5 segundos; las cuatro puertas funcionan; carga antes que la escena; «No volver a mostrar» y `#explorar` |
+| 15 | Máscaras visuales | Al menos cinco; comparten selección, filtros y búsqueda; cada una con su enlace y su utilidad propia; funcionan en el celular |
+| 16 | Navegación | Búsqueda con autocompletado y filtros, minimapa, historial, atajos, comparación y recorrido por linaje |
+| 17 | Ampliación de la base | Cifras antes y después; equilibrio por tipo (patentes ≥ 15 %, papers ≥ 35 % de lo nuevo), área y década; sin duplicados ni nodos ajenos al deporte |
+| 18 | Verificación de lo nuevo | Compruebo yo mismo todos los DOI en Crossref, y una muestra de 60 nodos nuevos (20 patentes, 20 papers, 20 productos, hitos o normas) contra su fuente |
 
 ## Resultado
 
