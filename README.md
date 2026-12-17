@@ -1,8 +1,8 @@
 # Océano de tecnologías del deporte
 
-**Versión 8.1.1** · Sergio David Bravo Cucci · Laboratorio de Ciencias del Movimiento, UPC, Lima
+**Versión 8.1.2** · Sergio David Bravo Cucci · Laboratorio de Ciencias del Movimiento, UPC, Lima
 
-Este atlas reúne **1 570 tecnologías, 150 documentos de evidencia, 22 convergencias y 2 069 conexiones**. La profundidad representa el tiempo. Cada medusa es un área del deporte y cada tentáculo reúne un linaje.
+Este atlas reúne **1 587 tecnologías, 150 documentos de evidencia, 22 convergencias y 2 093 conexiones**. La profundidad representa el tiempo. Cada medusa es un área del deporte y cada tentáculo reúne un linaje.
 
 Abre `index.html` en un navegador moderno. La aplicación incluye sus datos, modelos, tipografías e ilustraciones. Puedes empezar sin cuenta, servidor ni conexión. Visitar una publicación externa o usar la integración opcional con Claude sí requiere acceso a internet.
 
@@ -121,17 +121,19 @@ A, B y C miden la **verificación de la fuente**. No califican la eficacia ni la
 
 Las fichas de los 830 artículos añadidos en 7.0 con texto de plantilla muestran desde 8.1.1 su **título original**, tal como figura en PubMed y Crossref, junto con su autor y su año; cuando la plantilla planteaba una pregunta, se conserva como *pregunta para el aula*. Esas fichas no resumen los resultados del artículo: para conocerlos hay que leerlo. En las conexiones de una misma serie, la ficha dice «Mismo año en la serie» cuando los dos registros son del mismo año, porque ese orden no indica cuál antecede al otro.
 
+La edición 8.1.2 añade 17 registros que se verificaron uno por uno y se enlazan con 24 conexiones con nota. Son 11 artículos clásicos y uno de validación, entre ellos el test de 12 minutos de Cooper, el test de ida y vuelta de Léger y los trabajos de Margaria y Cavagna sobre el costo y la mecánica de la carrera. También son seis productos de otras marcas: Catapult, Wahoo, Garmin, Stryd, Abbott y KINEXON. Los artículos se enlazan por DOI y los productos, por la página del fabricante. Están registrados en [verificacion_v8.csv](datos/verificacion_v8.csv).
+
 | Verificación | Tecnologías |
 |---|---:|
-| A · fuente primaria o institucional consultada | 302 |
-| B · fuente referenciada, incluida la verificación bibliográfica por metadatos | 1 192 |
+| A · fuente primaria o institucional consultada | 308 |
+| B · fuente referenciada, incluida la verificación bibliográfica por metadatos | 1 203 |
 | C · fecha o atribución aproximada | 76 |
 
 ## Invenciones y registro
 
 Los pulpos generan **hipótesis de diseño**. Antes de plantear un uso clínico o comercial hay que investigar antecedentes, comprobar la seguridad y validar el prototipo. Los niveles TRL y el orden del recolector orientan la discusión.
 
-El autómata combina ocho entradas y admite hasta 20 altas diarias. El pulpo con consigna reúne evidencia, IA y sistema, con hasta doce aportes. Sin Claude hay un motor local por palabras clave. El recolector ordena las propuestas en cuatro repisas y permite ajustar siete pesos o exportar la cartera.
+El autómata combina ocho entradas y admite hasta 20 altas diarias. El pulpo con consigna reúne evidencia, IA y sistema, con hasta doce aportes. Sin Claude hay un motor local por palabras clave. El recolector ordena las propuestas en cuatro repisas y permite ajustar siete pesos o exportar la cartera. Desde 8.1.2 el autómata elige el nodo de partida y los de relleno con una mezcla fija por tipo, parecida a la de la base 6.13: 48 % productos, 30 % artículos, 12 % normas, 6 % patentes y 4 % hitos. Así los 830 artículos de 7.0 no desplazan a las tecnologías. El radar del recolector muestra solo productos, hitos y normas.
 
 Cada perfil conserva su propio registro local. Al cambiar de navegador, carpeta u origen, exporta el JSON para conservar la copia. Cuando el artefacto ofrece la colección `inventos`, la página la sincroniza. El registro integrado en esta edición contiene una ficha.
 
@@ -179,7 +181,7 @@ Las pruebas de vídeo local de `medicion81.py` utilizan FFmpeg cuando está inst
 - `src/js/fauna.js` genera la anatomía, los materiales y el movimiento. La presentación de los modelos se controla en `src/galeria.html`, `src/js/galeria.js` y `src/css/galeria.css`.
 - `vendor/` conserva Three.js r128, qrcode-generator y las tipografías locales. El proceso de construcción integra estos recursos y las invenciones en el HTML.
 - Genera el JSON y el Excel con `build.py`. Si colocas una exportación de registro en `inventos/` y vuelves a construir, se incorporarán fichas al repositorio. Revisa la privacidad de los datos antes de difundirlos.
-- Consulta el [informe de la entrega](docs/informe-astra-v7.md), la [verificación de las altas](datos/verificacion_v7.csv), el [cotejo de DOI](datos/doi_check_v7.csv) y las [patentes B1](datos/patentes_v7.csv).
+- Consulta el [informe de la entrega](docs/informe-astra-v7.md), la [verificación de las altas](datos/verificacion_v7.csv) y de las de 8.1.2 ([verificacion_v8.csv](datos/verificacion_v8.csv)), el [cotejo de DOI](datos/doi_check_v7.csv) y las [patentes B1](datos/patentes_v7.csv).
 
 ## Marco conceptual
 
@@ -200,7 +202,7 @@ Las referencias de cada tecnología están en las fuentes de datos, en las ficha
 
 ## Cómo citar
 
-Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 8.1.1) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
+Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 8.1.2) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
 
 Ver también `CITATION.cff`.
 

@@ -1,4 +1,4 @@
-// Una geometría dinámica por textura, incluso en las capas con 1 570 fichas.
+// Una geometría dinámica por textura, incluso en las capas con 1 587 fichas.
 function crearLoteLuz(textura) {
   const geometria = new THREE.BufferGeometry();
   const buffer = (k) =>

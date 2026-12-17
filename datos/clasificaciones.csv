@@ -11,11 +11,16 @@ hill1938,Relación fuerza-velocidad del músculo (Hill),1938,Cinética y fuerza,
 harrismat,Alfombra de Harris-Beath,1947,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
 jamar,Dinamómetro de mano Jamar,1954,Cinética y fuerza,Salud y lesión,"Salud, prevención y retorno",Laboratorio
 chippaux,Índice de Chippaux-Smirak,1956,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+cavagna1964,Trabajo mecánico en la carrera (Cavagna),1964,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+margaria1966,Prueba de potencia en escalera (Margaria),1966,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 hislop,Concepto isocinético (Hislop y Perrine),1967,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+cavagna1968,Trabajo positivo tras el estiramiento (Cavagna),1968,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 kistler,Plataforma piezoeléctrica comercial (Kistler),1969,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
+cavagna1971,Mecánica de la salida en el esprint (Cavagna),1971,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 nicol,Matriz capacitiva de presión (Nicol y Hennig),1973,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 wingate,Test de Wingate,1974,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 amti,Plataforma con galgas extensiométricas (AMTI),1976,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
+cavagna1977,Eficiencia al caminar y correr (Cavagna y Kaneko),1977,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 komibosco,Energía elástica en el salto (Komi y Bosco),1978,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 winter1979,Biomecánica del movimiento humano (Winter),1979,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 concept2,Ergómetro de remo Concept2,1981,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
@@ -60,6 +65,7 @@ pm21741243,Plantillas de presión en artrosis de rodilla,2011,Cinética y fuerza
 pm20621547,Amplitud de movimiento del hombro con dinamómetro,2011,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 vector,Pedales con potenciómetro (Garmin Vector),2012,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
 pm22433255,Carga plantar en marcha descalza sobre terreno llano,2012,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+kickr2012,Rodillo inteligente con potencia (Wahoo KICKR),2012,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
 nordbord,Dispositivo nórdico de isquiotibiales,2013,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 pm23992631,Posturoestabilometría entre sesiones,2013,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 pm23454044,Comparación de plataformas plantares,2013,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
@@ -627,18 +633,22 @@ pm15395021,Flujo sanguíneo de la pantorrilla durante ejercicio rítmico,1949,Fi
 pm18149038,Flujo renal en ejercicio con estrés térmico,1949,Fisiología,Recuperación y bienestar,Investigación y método,Laboratorio
 pm17777136,Recuento de plaquetas tras ejercicio intenso breve,1949,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm14776724,Consumo de oxígeno y medida de fatiga durante la recuperación,1950,Fisiología,Recuperación y bienestar,Investigación y método,Laboratorio
+ryhming1953,Test de escalón de Harvard modificado (Ryhming),1953,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 karvonen,Frecuencia cardíaca de reserva (Karvonen),1957,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm13485362,Frecuencia cardíaca durante el ejercicio,1957,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm13639244,Curva de respuesta del gasto cardíaco al esfuerzo,1959,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 holter,Monitor Holter,1961,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 iia1961,Instituto de Investigaciones de la Altura (UPCH),1961,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 basmajian,Muscles Alive (Basmajian),1962,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+margaria1963,Costo energético de la carrera (Margaria),1963,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 wasserman64,Umbral anaeróbico (Wasserman),1964,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 hurtado1964,"El hombre residente en la altura (Hurtado, Handbook of Physiology)",1964,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 pm5864465,Actividad de brazo y hombro al caminar con párkinson,1965,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+bergstrom1966,Biopsia y glucógeno muscular (Bergström y Hultman),1966,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 pm6047957,Consumo máximo de oxígeno en deportistas,1967,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 mexico1968alt,México 1968: la altitud como laboratorio,1968,Fisiología,Carga interna y fisiología,Competición y arbitraje,Competición
 pm5664082,Electromiografía y filmación de la pierna y el pie al caminar,1968,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+cooper1968,Test de 12 minutos (Cooper),1968,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm4886342,Gasto cardíaco sistémico en ejercicio con comunicación interauricular,1969,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 borg,Escala de esfuerzo percibido (Borg),1970,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm5428895,Volumen sistólico estimado a partir de hemoglobina y pulso,1970,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
@@ -674,6 +684,7 @@ polar,Pulsómetro inalámbrico (Polar Sport Tester PE 2000),1982,Fisiología,Car
 conconi,Test de Conconi,1982,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 borgcr10,Escala CR10 de Borg,1982,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm7119953,Respuestas al ergómetro en población infantil,1982,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+leger1982,Test de ida y vuelta de 20 m (Léger y Lambert),1982,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 pm6629602,Predicción de la capacidad aeróbica en escolares canadienses,1983,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm6826191,Velocidad de marcha y actividad muscular de la pantorrilla,1983,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 pm6483507,"Crecimiento, pulso y consumo de oxígeno en esfuerzo progresivo infantil",1984,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
@@ -761,6 +772,7 @@ pm30059543,Protocolo progresivo y determinación del umbral de lactato,2018,Fisi
 pm29284165,Umbral de lactato en ejercicio de fuerza,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm29541332,Umbrales no invasivos frente al de lactato,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm29262307,Escala OMNI en ejercicio de fuerza con bandas elásticas,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+perezsuarez2018,Exactitud del analizador portátil COSMED K5,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 appleheart,Apple Heart Study,2019,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm29961156,Saturación de hemoglobina en músculo esquelético por espectroscopia,2019,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm31712437,Capacidad aeróbica y gen EGLN1 en quechuas del Perú,2019,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
@@ -771,6 +783,7 @@ coretemp,Temperatura central no invasiva,2020,Fisiología,Carga interna y fisiol
 pm32234365,Saturación muscular por NIRS durante ejercicio y recuperación,2020,Fisiología,Recuperación y bienestar,Investigación y método,Laboratorio
 pm32850275,NIRS del vasto lateral en ciclismo incremental,2020,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm31960629,Predictores ópticos del rendimiento de resistencia ciclista,2020,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+libresense2020,Biosensor de glucosa para deportistas (Abbott Libre Sense),2020,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
 gx2021,Parche de sudor Gx,2021,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Campo y entrenamiento
 pm34555237,Seguimiento del hematocrito con entrenamiento aeróbico en altura,2021,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 pm34286367,Cadencia elegida e historial de pedaleo,2021,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
@@ -960,6 +973,7 @@ hawkchallenge,Desafío con Hawk-Eye en tenis,2006,"Tracking, tiempo y arbitraje"
 pitchfx,PITCHf/x,2006,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 ep1984082,Contacto con el balón,2006,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 pm16686548,Técnicas de salida y tiempo en diez metros,2006,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+catapult2006,Wearable GPS para deportes de equipo (Catapult minimaxX),2006,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 drs,Revisión de decisiones en críquet (DRS),2008,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 pm18978613,Cronometraje manual frente al electrónico en velocidad,2008,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 pm20859825,Distancia recorrida en deportes colectivos de campo,2010,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
@@ -1024,6 +1038,7 @@ pm31623521,Flexión de cadera con IMU como indicador de esprint,2020,"Tracking, 
 pm32155220,Seguimiento óptico TRACAB en fútbol,2020,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 pm31855927,Desplazamiento en competición mediante posicionamiento local,2020,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 pm31607228,Prueba de esprint curvo para futbolistas,2020,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+kinexon2020,Seguimiento por radio de banda ultraancha (KINEXON),2020,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 pm34535734,Integración de video y GPS para cuantificar aceleraciones y frenadas,2021,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 pm33707995,GPS económico en desplazamientos de fútbol,2021,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 pm34168690,Sensor inercial en el pie frente al GPS en fútbol,2021,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
@@ -1092,6 +1107,7 @@ awinda,Xsens MTw Awinda,2013,Wearables e inerciales,Carga externa,Rendimiento y 
 pm23668759,Podómetro SC-StepMX en cinta,2013,Wearables e inerciales,Carga externa,Actividad física de la población,Laboratorio
 pm24102811,Registro de actividad con ActiGraph GT3X,2013,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 pm23512533,Acelerómetro TracmorD en preescolares,2013,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+fr620,Dinámica de carrera en el reloj (Garmin Forerunner 620),2013,Wearables e inerciales,Recuperación y bienestar,Actividad física de la población,Uso masivo
 healthkit,Apple HealthKit,2014,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 zwift,Zwift,2014,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 peloton,Peloton,2014,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
@@ -1102,6 +1118,7 @@ whoopstrap,Banda WHOOP,2015,Wearables e inerciales,Recuperación y bienestar,Act
 pm26288333,Sensores de tobillo para actividad en adolescentes,2015,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 pm25881662,Seguimiento con Android frente a ActiGraph,2015,Wearables e inerciales,Carga externa,Actividad física de la población,Laboratorio
 pm25196466,"Picos de aceleración de tronco al caminar, trotar y correr",2015,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+stryd2015,Potenciómetro para correr (Stryd),2015,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
 pokemongo,Pokémon GO,2016,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 doc7_1,Apple Watch Series 2 en piscina,2016,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 pm27600404,Registro infantil en laboratorio y comunidad,2016,Wearables e inerciales,Carga externa,Actividad física de la población,Laboratorio

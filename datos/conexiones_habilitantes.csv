@@ -120,6 +120,7 @@ ccd,Sensor de imagen CCD,1969,prozone,Tracking óptico de partidos (Prozone),199
 ccd,Sensor de imagen CCD,1969,amisco,Amisco: tracking óptico en fútbol,1998,Tecnología habilitante: Sensor de imagen CCD
 cmos,Sensor de imagen CMOS de píxel activo,1993,hawkeye,Hawk-Eye,2001,Tecnología habilitante: Sensor de imagen CMOS
 cmos,Sensor de imagen CMOS de píxel activo,1993,tmo,Árbitro de video en rugby (TMO),2001,Tecnología habilitante: Sensor de imagen CMOS
+navstar,Primer satélite GPS,1978,catapult2006,Wearable GPS para deportes de equipo (Catapult minimaxX),2006,El GPS permite medir distancia y velocidad de los jugadores en el campo
 cmos,Sensor de imagen CMOS de píxel activo,1993,sportvu,SportVU en todas las arenas de la NBA,2013,Tecnología habilitante: Sensor de imagen CMOS
 shroutfleiss,Correlación intraclase (Shrout y Fleiss),1979,scott2016,Validez de los GPS deportivos,2016,Tecnología habilitante: Correlación intraclase
 blandaltman,Límites de acuerdo de Bland-Altman,1986,scott2016,Validez de los GPS deportivos,2016,Tecnología habilitante: Límites de acuerdo
@@ -154,6 +155,7 @@ madgwick,Filtro de orientación de Madgwick,2011,awinda,Xsens MTw Awinda,2013,Te
 kalman,Filtro de Kalman,1960,awinda,Xsens MTw Awinda,2013,Tecnología habilitante: Fusión y filtrado de sensores
 ble,Bluetooth de bajo consumo (4.0),2010,awinda,Xsens MTw Awinda,2013,Tecnología habilitante: Conexión inalámbrica de bajo consumo
 liion,Batería de ion de litio,1991,awinda,Xsens MTw Awinda,2013,Tecnología habilitante: Batería recargable
+kickr2012,Rodillo inteligente con potencia (Wahoo KICKR),2012,zwift,Zwift,2014,Un rodillo con resistencia controlada por app hace posible el ciclismo virtual
 aws,Computación en la nube (AWS),2006,zwift,Zwift,2014,Tecnología habilitante: Computación en la nube
 www,World Wide Web,1991,zwift,Zwift,2014,Tecnología habilitante: World Wide Web
 micro,Microprocesador Intel 4004,1971,peloton,Peloton,2014,Tecnología habilitante: Microprocesador

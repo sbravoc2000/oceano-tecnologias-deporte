@@ -21,7 +21,7 @@ with sync_playwright() as pw:
   p.goto(destino.as_uri())
  p.evaluate("document.fonts.ready")
  p.screenshot(path=ROOT/'capturas'/'81-portada.png',full_page=True)
- assert '8.1.1' in p.inner_text('#inicio')
+ assert '8.1.2' in p.inner_text('#inicio')
  p.click('#directo81')
  p.click('#l-brief .primary')
  p.click('[data-etapa81="2"]')

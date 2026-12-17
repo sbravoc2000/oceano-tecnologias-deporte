@@ -32,7 +32,7 @@ const zonas81 = [
     preg:
       '¿Qué métodos de vídeo permiten medir el tiempo de reacción en ' + menos81.deporte.toLowerCase() + '?',
     texto:
-      'Se buscaron palabras de diez deportes en los nombres, referencias y descripciones de 1 570 registros. Una ficha puede aparecer en varias disciplinas. El orden mide la cobertura de esta colección.',
+      'Se buscaron palabras de diez deportes en los nombres, referencias y descripciones de 1 587 registros. Una ficha puede aparecer en varias disciplinas. El orden mide la cobertura de esta colección.',
     filas: menos81.items,
     campo: 'carrera',
   },
@@ -79,7 +79,7 @@ const zonas81 = [
     texto:
       'Solo ' +
       territorial81.length +
-      ' de 1 570 fichas indican un país. Puede ser el del titular de una patente. El filtro usa nombres de países latinoamericanos registrados. El resultado no mide la producción científica regional.',
+      ' de 1 587 fichas indican un país. Puede ser el del titular de una patente. El filtro usa nombres de países latinoamericanos registrados. El resultado no mide la producción científica regional.',
     filas: latinos81,
     campo: 'salto',
   },

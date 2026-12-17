@@ -79,3 +79,14 @@ Se eligieron al azar (semilla 20261217) 20 artículos, 20 patentes, 20 productos
   - «Inventar con el pulpo» genera tres alternativas, y el expediente se descarga.
   - El menú del celular funciona y no hay errores de consola.
 - axe-core: 0 infracciones en 5 vistas.
+
+## Seguimiento en 8.1.2
+
+| Pendiente | Resultado |
+|---|---|
+| Productos nuevos solo de Apple y Google | Se añaden seis productos de Catapult, Wahoo, Garmin, Stryd, Abbott y KINEXON, cada uno con la fuente del fabricante. |
+| Pocas altas anteriores a 1990 (7,5 %) | Se añaden diez artículos de 1953 a 1982 con DOI, conectados con nodos existentes como Hill, Wingate, Komi y Bosco y Harvard Fatigue Laboratory. |
+| Calibración del recolector | El autómata usa una mezcla fija por tipo. Los nodos de partida pasan del 65 % al 32 % de artículos, y el radar muestra solo productos, hitos y normas. |
+| Licencia de los datos | Queda pendiente la decisión del autor. |
+
+Las fuentes de las 17 altas están en `datos/verificacion_v8.csv`. Ninguna se pudo cotejar en PubMed desde este entorno. Los DOI se confirmaron con los registros de las revistas y las listas de referencias de PMC.

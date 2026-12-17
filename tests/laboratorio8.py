@@ -37,7 +37,8 @@ with sync_playwright() as pw:
     p=iniciar(b,1440,900,'#lab=conversar')
     assert p.is_visible('#l-chattext')
     rep=p.evaluate('window.__labChecks()')
-    assert rep==dict(total=1592,fallos=[]),rep
+    _d=json.loads((Path(__file__).resolve().parents[1]/'datos/oceano_datos.json').read_text(encoding='utf-8'))
+    assert rep==dict(total=len(_d['nodes'])+len(_d['pulpos']),fallos=[]),rep
     check('Renderizado de 1 592 fichas del laboratorio')
     assert 'No encontré' in pregunta('zzxyzzxq')
     click('[data-newchat]')

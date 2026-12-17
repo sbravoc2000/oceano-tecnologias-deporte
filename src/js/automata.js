@@ -65,6 +65,17 @@ function wpick(a, w) {
   return a[a.length - 1];
 }
 const evW = (n) => (n.ev === 'A' ? 1.6 : n.ev === 'B' ? 1 : 0.45);
+// Mezcla por tipo de nodo. Desde 8.1 hay muchos más artículos y patentes que productos;
+// sin esta mezcla el autómata elegiría casi solo artículos (66 % del peso) y pocas tecnologías.
+// Las proporciones reproducen la base 6.13 y reservan un lugar pequeño a las patentes.
+const TMIX = { pr: 0.48, p: 0.3, n: 0.12, pt: 0.06, h: 0.04 };
+function wpickT(a, w) {
+  const g = {};
+  for (const x of a) (g[x.type] ||= []).push(x);
+  const ks = Object.keys(g);
+  if (!ks.length) return undefined;
+  return wpick(g[wpick(ks, (t) => TMIX[t] ?? 0.04)], w);
+}
 const supObj = (inv) => {
   const p = PMAP.get(inv.codigo || inv.id);
   return p
@@ -104,7 +115,7 @@ function autoChoose() {
       if (x && !has(x) && set.length < 8) set.push(x);
     };
   const ring = N.filter((n) => !A[n.area].core && n.year >= 2012);
-  const seed = wpick(ring, (n) => n.peso * evW(n) * (1 + (n.year - 2012) / 5));
+  const seed = wpickT(ring, (n) => n.peso * evW(n) * (1 + (n.year - 2012) / 5));
   add(seed);
   if (INV.length && Math.random() < 0.45) {
     const sups = INV.slice(0, 30).map(supObj).filter(Boolean);
@@ -142,7 +153,7 @@ function autoChoose() {
   let guard = 0;
   while (set.length < 8 && guard++ < 40) {
     const pool = N.filter((n) => !A[n.area].core && n.year >= 2005 && !has(n) && !areas().has(n.area));
-    add(pool.length ? wpick(pool, (x) => x.peso * evW(x)) : rnd(N.filter((x) => !has(x) && x.year >= 2000)));
+    add(pool.length ? wpickT(pool, (x) => x.peso * evW(x)) : rnd(N.filter((x) => !has(x) && x.year >= 2000)));
   }
   return { seed, set };
 }

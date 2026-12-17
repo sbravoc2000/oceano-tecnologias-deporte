@@ -48,7 +48,7 @@ ws = wb.active
 ws.title = 'Léeme'
 lines = [
     ('Océano de tecnologías del deporte: base de datos de nodos y conexiones', True),
-    (f"Versión 8.1.1 · diciembre de 2026 · {len(d['nodes'])} tecnologías, {len(d['pulpos'])} convergencias, {len(d['edges'])} relaciones y {len(d['evid'])} documentos.", False),
+    (f"Versión 8.1.2 · diciembre de 2026 · {len(d['nodes'])} tecnologías, {len(d['pulpos'])} convergencias, {len(d['edges'])} relaciones y {len(d['evid'])} documentos.", False),
     ('', False),
     ('Verificación de la fuente · la eficacia científica se evalúa por separado', True),
     ('A · Fuente primaria o institucional consultada. Las nuevas patentes se ordenan por primera prioridad y se enlazan a su publicación europea B1.', False),

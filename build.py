@@ -58,6 +58,11 @@ with open('datos/verificacion_v7.csv','w',encoding='utf-8-sig',newline='') as re
     writer = _csv.writer(reg)
     writer.writerow(['id','tipo','nombre','anio','fuente_url','doi_o_patente','verificado_el','como_se_verifico'])
     writer.writerows(VERIFICACION)
+from data_v8 import VERIFICACION8
+with open('datos/verificacion_v8.csv','w',encoding='utf-8-sig',newline='') as reg:
+    writer = _csv.writer(reg)
+    writer.writerow(['id','tipo','nombre','anio','fuente_url','doi_o_patente','verificado_el','como_se_verifico'])
+    writer.writerows(VERIFICACION8)
   # noqa: E402
 _G = {k: {g['id']: g['name'] for g in v} for k, v in datos['grupos'].items()}
 _AN = {a['id']: a['name'] for a in datos['areas']}

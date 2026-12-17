@@ -688,6 +688,9 @@ ORIGINALES = {n[0] for n in N}
 N += _v7.N10
 EXTRA += _v7.E10
 EVID = _v6.EVID + _v7.EVID7
+import data_v8 as _v8
+N += _v8.N11
+EXTRA += _v8.E11
 
 
 def build():

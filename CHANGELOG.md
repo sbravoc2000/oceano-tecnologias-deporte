@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 8.1.2 · 2026-12-17
+
+Pendientes de la [auditoría 8.1](docs/auditoria-claude-8.1.md).
+
+- **Marcas.** Los 17 productos nuevos de 8.1 eran de Apple y Google. Se añaden seis de otras marcas, cada uno con la fuente del fabricante: Catapult minimaxX (2006), Wahoo KICKR (2012), Garmin Forerunner 620 con dinámica de carrera (2013), Stryd (2015), Abbott Libre Sense (2020) y KINEXON (c. 2020).
+- **Periodo 1850-1990.** Se añaden diez artículos clásicos con DOI: Ryhming (1953), Margaria (1963 y 1966), Cavagna (1964, 1968, 1971 y 1977), Bergström y Hultman (1966), Cooper (1968) y Léger y Lambert (1982). También se añade la validación del analizador portátil COSMED K5 (2018).
+- **Conexiones.** Hay 24 conexiones nuevas con nota. Por ejemplo, Cavagna (1968) aparece antes de Komi y Bosco, Margaria (1966) antes de Wingate, Cooper antes de Léger, el GPS habilita a Catapult y el KICKR habilita a Zwift.
+- **Recolector.** En 8.1, el 65 % de los nodos de partida del autómata eran artículos. Con la mezcla fija por tipo, el 44 % son productos y el 32 % artículos (400 simulaciones). En los conjuntos completos, los productos pasan del 22 % al 33 %. El radar «tecnologías reales recientes» ya no incluye artículos de 2026.
+- **Pruebas.** `validar_datos.py` exige la fila de `datos/verificacion_v8.csv`, el DOI o la fuente del fabricante y que no se repitan DOI. `laboratorio8.py` calcula el total de fichas a partir de los datos.
+
 ## 8.1.1 · 2026-12-17
 
 Correcciones tras la [auditoría de Claude](docs/auditoria-claude-8.1.md), sin bloqueantes y con 60 de 60 registros de la muestra coincidentes con su fuente.

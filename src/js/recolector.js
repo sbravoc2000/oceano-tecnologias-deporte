@@ -150,7 +150,12 @@ function radarRows() {
       n: 'regla o norma',
     },
     TRX = { tdkjavelin: '6 a 7 (prototipo)', takeoffzone: 'prueba suspendida' };
-  return N.filter((n) => (n.year >= 2024 && !A[n.area].core) || (n.area === 'ia' && n.year >= 2025))
+  // Solo tecnologías en uso (productos, hitos y normas): desde 8.1 los artículos recientes llenaban el radar.
+  return N.filter(
+    (n) =>
+      ['pr', 'h', 'n'].includes(n.type) &&
+      ((n.year >= 2024 && !A[n.area].core) || (n.area === 'ia' && n.year >= 2025)),
+  )
     .sort((a, b) => b.year - a.year || (b.ev < a.ev ? 1 : -1) || b.peso - a.peso)
     .slice(0, 24)
     .map(
@@ -180,7 +185,7 @@ function showRec() {
    <li><b>Riesgo:</b> riesgos declarados, nodos de evidencia C y uso de datos personales o de salud; resta puntos.</li>
    <li><b>Decisión:</b> como en una cartera con recursos limitados, pasan a piloto solo las 3 mejores con 60 puntos o más y evidencia de 0,55 o más; las 6 siguientes con 50 o más se maduran; el resto se vigila; se archivan las de menos de 40 y se proponen fusionar las duplicadas. Sigue la idea de etapas y compuertas de Cooper.</li></ul>
    <p class="note2">Mankins JC. Technology readiness levels: a white paper. NASA; 1995. · Cooper RG. Stage-gate systems: a new tool for managing new products. Bus Horiz. 1990;33(3):44-54. <a href="https://doi.org/10.1016/0007-6813(90)90040-I" target="_blank" rel="noopener">https://doi.org/10.1016/0007-6813(90)90040-I</a></p></details>
-  <details class="sec"><summary><b>Radar: tecnologías reales recientes</b></summary><p class="note2">Lo que ya existe, del más nuevo al más antiguo, incluido lo nuevo de atletismo, video y drones, y los modelos de IA de 2025 y 2026. TRL estimado según el tipo de nodo (orientativo).</p><table class="rad"><tr><th>Tecnología</th><th>Año</th><th>TRL</th><th>Ev.</th></tr>${radarRows()}</table></details>`;
+  <details class="sec"><summary><b>Radar: tecnologías reales recientes</b></summary><p class="note2">Productos, hitos y normas que ya existen, del más nuevo al más antiguo, incluido lo nuevo de atletismo, video y drones, y los modelos de IA de 2025 y 2026. Los artículos y patentes quedan fuera: validan o proponen, no están en uso. TRL estimado según el tipo de nodo (orientativo).</p><table class="rad"><tr><th>Tecnología</th><th>Año</th><th>TRL</th><th>Ev.</th></tr>${radarRows()}</table></details>`;
   $('#rectog').onclick = () => setRec(!RCL.on);
   $('#recnow').onclick = () => {
     for (const p of PEARLS) p.col = false;

@@ -157,9 +157,9 @@ function responder(q) {
   ) {
     body.push(
       t(
-        'El atlas relaciona 1 570 tecnologías, 22 convergencias y 150 documentos a través de 2 069 conexiones. Puedo buscar una ficha, comparar dos métodos o convertir una pregunta en un proyecto. ¿Qué quieres medir?',
+        'El atlas relaciona 1 587 tecnologías, 22 convergencias y 150 documentos a través de 2 093 conexiones. Puedo buscar una ficha, comparar dos métodos o convertir una pregunta en un proyecto. ¿Qué quieres medir?',
         'I can search 1,570 technologies and compare methods. What would you like to measure?',
-        'Posso buscar 1 570 tecnologias e comparar métodos. O que quer medir?',
+        'Posso buscar 1 587 tecnologias e comparar métodos. O que quer medir?',
       ),
     );
     return respuesta();
@@ -574,7 +574,7 @@ function responder(q) {
 function sala() {
   return `<div class="l-chat"><aside class="l-portrait"><div class="lheroimg"></div><div><span class="meta">${t('Conversación local', 'Local conversation', 'Conversa local')}</span><h2 id="l-tit">${t('Pregúntale al océano', 'Ask the ocean', 'Pergunte ao oceano')}</h2><p>${t('Consulta las fichas, compara métodos y convierte una idea en proyecto.', 'Explore records, compare methods and turn an idea into a project.', 'Consulte fichas, compare métodos e transforme uma ideia em projeto.')}</p></div></aside>
  <section class="chatmain">
- <div class="l-row split"><span class="meta">1 570 · ${t('tecnologías', 'technologies', 'tecnologias')} &nbsp; / &nbsp; 150 · ${t('documentos', 'documents', 'documentos')}</span><button class="plain8" data-newchat>${t('Nueva conversación', 'New chat', 'Nova conversa')}</button></div>
+ <div class="l-row split"><span class="meta">1 587 · ${t('tecnologías', 'technologies', 'tecnologias')} &nbsp; / &nbsp; 150 · ${t('documentos', 'documents', 'documentos')}</span><button class="plain8" data-newchat>${t('Nueva conversación', 'New chat', 'Nova conversa')}</button></div>
  <p class="nota8">${t('Búsqueda guiada sin conexión. Usa palabras clave y reglas locales. Solo recuerda esta sesión.', 'Offline guided search with keyword rules. Session memory only.', 'Busca guiada offline com regras e palavras-chave. Memória apenas nesta sessão.')}</p>
  <div class="l-turns" tabindex="0" role="log" aria-label="${t('Conversación', 'Conversation', 'Conversa')}">${
    hilo.length

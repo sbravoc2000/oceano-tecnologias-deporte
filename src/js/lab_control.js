@@ -13,7 +13,7 @@ function render8(scroll) {
   const last = root.scrollTop;
   panel.innerHTML =
     [explora, ficha8, conectar, diseno, validar, sala, archivos][paso]() +
-    `<footer><span>OCÉANO &nbsp; / &nbsp; 8.1.1 &nbsp; · &nbsp; Sergio David Bravo Cucci</span><span>${traducir()}</span></footer>`;
+    `<footer><span>OCÉANO &nbsp; / &nbsp; 8.1.2 &nbsp; · &nbsp; Sergio David Bravo Cucci</span><span>${traducir()}</span></footer>`;
   for (const img of panel.querySelectorAll('.lheroimg')) img.append($('#l-photo').content.cloneNode(true));
   activarMedicion81();
   const docBox = panel.querySelector('.l-turns');

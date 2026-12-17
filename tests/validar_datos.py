@@ -9,6 +9,7 @@ root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/'src'))
 from data import build
 from data_v7 import N10, BIB, EVID7, PATENTES
+from data_v8 import N11
 
 def digest(n):
     return hashlib.sha256(json.dumps(n,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
@@ -45,18 +46,33 @@ def verificar(area=None):
         for k in ['src','dst']:exigir(e[k] in nodos or e[k] in otros,e)
         exigir(e['src']!=e['dst'] and e['note'].strip() and e['ev']in 'ABC',e)
     nuevos=set(nodos)-set(base['nodes'])
-    exigir(nuevos=={n[0]for n in N10},'Ids nuevos no trazados')
+    ids8={n[0]for n in N11}
+    exigir(nuevos=={n[0]for n in N10}|ids8 and not ids8&{n[0]for n in N10},'Ids nuevos no trazados')
     with (root/'datos/verificacion_v7.csv').open(encoding='utf-8-sig',newline='') as f:
         rows=list(csv.DictReader(f))
-    exigir(len(rows)==len(nuevos) and {r['id'] for r in rows}==nuevos,'Faltan verificaciones o están duplicadas')
+    with (root/'datos/verificacion_v8.csv').open(encoding='utf-8-sig',newline='') as f:
+        rows8=list(csv.DictReader(f))
+    exigir(len(rows)==len(nuevos-ids8) and {r['id'] for r in rows}==nuevos-ids8,'Faltan verificaciones o están duplicadas')
+    exigir(len(rows8)==len(ids8) and {r['id'] for r in rows8}==ids8,'Faltan verificaciones 8.1.2 o están duplicadas')
     idsDoi={n[0] for n in BIB}
     exigir(len(idsDoi)==len(BIB)==len(set(n[1].casefold() for n in BIB)),'DOI duplicado')
-    exigir(idsDoi=={i for i in nuevos if nodos[i]['type']=='p'}|{e[0]for e in EVID7},'Cobertura incompleta de DOI')
+    exigir(idsDoi=={i for i in nuevos-ids8 if nodos[i]['type']=='p'}|{e[0]for e in EVID7},'Cobertura incompleta de DOI')
     for i,doi,titulo,anio,_,url in BIB:
         exigir(elementos[i]['year']==anio and elementos[i]['link'].lower()=='https://doi.org/'+doi.lower() and titulo and url.startswith('https://pubmed.ncbi.nlm.nih.gov/'),i)
     previos={elementos[i]['link'].lower()for k in clases for i in base[k]}
     nombres=set()
-    for r in rows:
+    # 8.1.2: sin PubMed disponible, los artículos se trazan por DOI y los productos por la página del fabricante.
+    dois7={n[1].casefold() for n in BIB}
+    for r in rows8:
+        i=r['id'];n=nodos[i]
+        exigir(r['tipo']==n['type'] and r['nombre']==n['name'] and int(r['anio'])==n['year'] and r['fuente_url']==n['link'] and n['link'].startswith('https://') and r['como_se_verifico'] and date.fromisoformat(r['verificado_el']) and n['desc'].strip(),i)
+        exigir(n['type'] in ('p','pr'),i)
+        if n['type']=='p':
+            doi=r['doi_o_patente']
+            exigir(n['ev']=='B' and n['link'].lower()=='https://doi.org/'+doi.lower() and doi.casefold() not in dois7 and n['link'].lower() not in previos,i)
+        else:
+            exigir(n['ev']=='A' and not r['doi_o_patente'],i)
+    for r in rows+rows8:
         i=r['id'];n=nodos[i]
         if area and n['area']!=area:continue
         exigir(n['name'].casefold() not in nombres and n['desc'].strip(),i)
@@ -72,6 +88,7 @@ def verificar(area=None):
         print(f"OK · {len(nodos)} tecnologías, {len(otros)} convergencias, {len(d['edges'])} conexiones con nota y {len(d['evid'])} documentos")
         print('6.13 ·',sum(len(base[k]) for k in clases),'registros conservados sin cambios')
         print('7.0 ·',len(rows),'registros verificados,',len(PATENTES),'patentes y',len(idsDoi),'DOI únicos')
+        print('8.1.2 ·',len(rows8),'registros verificados por DOI o fuente del fabricante')
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--area')
