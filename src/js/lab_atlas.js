@@ -239,7 +239,7 @@ function ficha8() {
  </div>
  <aside>${search8('ficha', t('Cambiar tecnología', 'Change technology', 'Trocar tecnologia'), ficha)}<div class="l-row"><button class="primary" data-seed="${ficha}">${t('Diseñar con esta ficha', 'Use as design input', 'Usar no projeto')} →</button>${go(2, names()[2])}</div>
  ${perfil81(n)}<h4>${t('Validación y fiabilidad', 'Validity and reliability', 'Validade e confiabilidade')}</h4><p class="nota8">${mostrarFuente()}</p>
- <details open><summary>${t('Documentos temáticos', 'Related documents', 'Documentos temáticos')} · ${vinc.length}</summary><ul class="l-ref">${vinc.map(ref).join('') || '—'}</ul></details>
+ <details open><summary>${t('Documentos temáticos', 'Related documents', 'Documentos temáticos')} · ${vinc.length}</summary><ul class="l-ref">${vinc.map(ref).join('') || '<li>—</li>'}</ul></details>
  <details><summary>${t('Lecturas para comprobar el método', 'Methods to investigate', 'Leituras metodológicas')}</summary><p class="nota8">${t('Artículos conectados o del mismo linaje. Comprueba si estudiaron este equipo y población.', 'Linked or same-lineage papers. Check device and population.', 'Artigos ligados ou da mesma linhagem. Confira o equipamento e população.')}</p>${lista(unique(fuentes).slice(0, 5))}</details>
  <h4>${t('Posibles alternativas', 'Possible alternatives', 'Possíveis alternativas')}</h4><p class="nota8">${t('Pistas para reducir costes. Pueden medir variables distintas.', 'Cost-saving leads. They may measure different outcomes.', 'Opções para reduzir custos. Podem medir variáveis diferentes.')}</p>${lista(frugal)}
  <h4>${t('Evolución y relaciones', 'History and links', 'Evolução e relações')} · ${otros.length}</h4>${lista(ordenada(otros), 4)}</aside></div>`

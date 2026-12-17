@@ -340,7 +340,7 @@ function resultados() {
 const barraExport = () =>
   `<div class="l-row exp8"><button class="primary" data-save>${t('Guardar proyecto', 'Save project', 'Salvar projeto')}</button><button class="ghost" data-file="md">${t('Expediente', 'Dossier', 'Dossiê')} ↓</button><button class="ghost" data-file="html">${t('Versión imprimible', 'Print version', 'Versão para imprimir')} ↓</button><button class="ghost" data-file="json">JSON ↓</button>${go(4, names()[4])}</div>`;
 const biblio = (tit, ns) =>
-  `<details><summary>${tit} · ${ns.length}</summary><ul class="l-ref">${ns.map(ref).join('') || t('No se encontraron coincidencias.', 'No matches found.', 'Nenhuma correspondência.')}</ul></details>`;
+  `<details><summary>${tit} · ${ns.length}</summary><ul class="l-ref">${ns.map(ref).join('') || '<li>' + t('No se encontraron coincidencias.', 'No matches found.', 'Nenhuma correspondência.') + '</li>'}</ul></details>`;
 function revision() {
   if (!proyecto.proyecto)
     return `<div class="lblock"><h3>${t('Empieza por una pregunta', 'Start with a question', 'Comece por uma pergunta')}</h3>${go(3, names()[3], 'primary')}</div>`;

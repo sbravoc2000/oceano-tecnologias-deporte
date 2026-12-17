@@ -109,7 +109,7 @@ const CAT = (() => {
     const x = BY[id];
     if (!x) return;
     const con = (ADJ[id] || [])
-        .map(([o, k, d, note]) => [KL[k][d], BY[o], note])
+        .map(([o, k, d, note]) => [klab(k, d, x, BY[o]), BY[o], note])
         .filter((c) => c[1])
         .sort((a, b) => a[1].year - b[1].year),
       evs = EV.filter((e) => e.techs.includes(id));

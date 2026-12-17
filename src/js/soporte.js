@@ -14,6 +14,8 @@ const KL = {
   Regulación: ['Responde a', 'Provoca la norma'],
   Habilita: ['Se apoya en', 'Habilita a'],
 };
+// Una conexión «Evolución» entre registros del mismo año solo ordena una serie: no indica quién antecede a quién.
+const klab = (k, d, a, b) => (k === 'Evolución' && a && b && a.year === b.year ? 'Mismo año en la serie' : KL[k][d]);
 
 let cambioEntrada;
 if (!GLOK || !window.THREE) {

@@ -38,7 +38,7 @@ def inicio(b):
     assert pg.locator('[data-elegir]').count()==5
     assert pg.evaluate("!window.__OC && !document.querySelector('#tank canvas')")
     pg.locator('#citar').click()
-    texto(pg,'#cita','8.1.0')
+    texto(pg,'#cita','8.1.1')
     pg.keyboard.press('Escape')
     pg.locator('#omitir').check()
     pg.locator('[data-elegir=rio]').click()

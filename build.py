@@ -98,10 +98,11 @@ plantilla = plantilla.replace('/*@inicio.html*/',Path('src/inicio.html').read_te
 plantilla = re.sub(r'/\*@([\w./-]+)\*/', insertar, plantilla)
 plantilla = re.sub(r'url\((vendor/fonts/[^)]+)\)', fuente, plantilla)
 # Arte original de la portada. Se incorpora para conservar la distribución sin red.
-imagen = base64.b64encode(Path('src/arte/brazada.png').read_bytes()).decode('ascii')
-plantilla = plantilla.replace('GRABADO_INTEGRADO', 'data:image/png;base64,' + imagen)
-lamina = base64.b64encode(Path('docs/fauna-panoramica.png').read_bytes()).decode('ascii')
-plantilla = plantilla.replace('LAMINA_FAUNA', 'data:image/png;base64,' + lamina)
+# Se integran copias WebP (unos 0,7 MB en lugar de 5,3 MB). Los PNG originales, con sus metadatos de procedencia, siguen en el repositorio.
+imagen = base64.b64encode(Path('src/arte/brazada.webp').read_bytes()).decode('ascii')
+plantilla = plantilla.replace('GRABADO_INTEGRADO', 'data:image/webp;base64,' + imagen)
+lamina = base64.b64encode(Path('src/arte/fauna-panoramica.webp').read_bytes()).decode('ascii')
+plantilla = plantilla.replace('LAMINA_FAUNA', 'data:image/webp;base64,' + lamina)
 agua = base64.b64encode(Path('src/arte/agua.jpg').read_bytes()).decode('ascii')
 plantilla = plantilla.replace('AGUA_INTEGRADA', 'data:image/jpeg;base64,' + agua)
 ejemplos = [('pm34021091', 'Sensor en la cabeza'), ('pm34320904', 'Ángulos de la brazada'), ('doc7_1', 'Reloj de natación')]

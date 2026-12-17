@@ -15,7 +15,7 @@ function select(it, fly) {
   const area = a ? a.name + ' · ' + a.strands[sel.strand] : 'Convergencia entre áreas',
     tp = a ? TYPES[sel.type].n : 'Pulpo';
   const con = (adj[sel.id] || [])
-    .map((c) => [KL[c.k][c.d], byId[c.o], c.note])
+    .map((c) => [klab(c.k, c.d, sel, byId[c.o]), byId[c.o], c.note])
     .sort((x, y) => x[1].year - y[1].year);
   card.className = 'card';
   card.innerHTML = `<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:${col}">${esc(area)}</div><h2>${esc(sel.name)}</h2><div class="when">${esc(fmt(sel.year, sel.approx))}</div>

@@ -1,5 +1,16 @@
 # Historial de versiones
 
+## 8.1.1 · 2026-12-17
+
+Correcciones tras la [auditoría de Claude](docs/auditoria-claude-8.1.md), sin bloqueantes y con 60 de 60 registros de la muestra coincidentes con su fuente.
+
+- Las fichas de 830 artículos añadidos en 7.0 tenían un texto de plantilla. Ahora muestran el título original verificado en PubMed y Crossref, con su autor y su año. Las afirmaciones de validez o repetibilidad se mantienen solo cuando el título las respalda, y la pregunta se conserva como pregunta para el aula.
+- Las 721 conexiones entre registros del mismo año se muestran como «Mismo año en la serie» y no como antecesor o sucesor.
+- La portada y la lámina se integran como WebP: el HTML baja de 10,0 a 4,2 MB. Los PNG originales se conservan.
+- «Cómo citar» y el README avisan que la ilustración de la portada y la lámina se generaron con IA.
+- Con los títulos originales, la clasificación automática reubicó 17 artículos (por ejemplo, de laboratorio a campo cuando el estudio usa el celular, o a salud y lesión cuando trata la reconstrucción del cruzado).
+- Se corrigió una lista vacía inválida del laboratorio (axe-core: 0 infracciones en cinco vistas) y una frase de `docs/edicion-7.1.md`.
+
 ## 8.1.0 · 2026-12-17
 
 - Se corrigió la selección de Kinovea desde el animal, la etiqueta y el teclado. Los 22 pulpos tienen superficie sólida y la ficha mantiene la letra de verificación.

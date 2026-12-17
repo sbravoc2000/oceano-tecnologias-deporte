@@ -1,6 +1,6 @@
 # Océano de tecnologías del deporte
 
-**Versión 8.1.0** · Sergio David Bravo Cucci · Laboratorio de Ciencias del Movimiento, UPC, Lima
+**Versión 8.1.1** · Sergio David Bravo Cucci · Laboratorio de Ciencias del Movimiento, UPC, Lima
 
 Este atlas reúne **1 570 tecnologías, 150 documentos de evidencia, 22 convergencias y 2 069 conexiones**. La profundidad representa el tiempo. Cada medusa es un área del deporte y cada tentáculo reúne un linaje.
 
@@ -119,6 +119,8 @@ En el mapa 3D, **Guías** abre nueve atajos ilustrados. Puedes encender o silenc
 
 A, B y C miden la **verificación de la fuente**. No califican la eficacia ni la seguridad de un dispositivo. La matriz describe esta base. Las relaciones de linaje indican proximidad temática y cronológica.
 
+Las fichas de los 830 artículos añadidos en 7.0 con texto de plantilla muestran desde 8.1.1 su **título original**, tal como figura en PubMed y Crossref, junto con su autor y su año; cuando la plantilla planteaba una pregunta, se conserva como *pregunta para el aula*. Esas fichas no resumen los resultados del artículo: para conocerlos hay que leerlo. En las conexiones de una misma serie, la ficha dice «Mismo año en la serie» cuando los dos registros son del mismo año, porque ese orden no indica cuál antecede al otro.
+
 | Verificación | Tecnologías |
 |---|---:|
 | A · fuente primaria o institucional consultada | 302 |
@@ -198,12 +200,12 @@ Las referencias de cada tecnología están en las fuentes de datos, en las ficha
 
 ## Cómo citar
 
-Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 8.1.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
+Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 8.1.1) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
 
 Ver también `CITATION.cff`.
 
 ## Autoría y licencia
 
-Sergio David Bravo Cucci, Laboratorio de Ciencias del Movimiento (LCM), Universidad Peruana de Ciencias Aplicadas. ORCID: [0000-0001-6357-0308](https://orcid.org/0000-0001-6357-0308). El proyecto original se desarrolló con asistencia de Claude (Anthropic). Las revisiones 7 y 8 incorporan asistencia de OpenAI.
+Sergio David Bravo Cucci, Laboratorio de Ciencias del Movimiento (LCM), Universidad Peruana de Ciencias Aplicadas. ORCID: [0000-0001-6357-0308](https://orcid.org/0000-0001-6357-0308). El proyecto original se desarrolló con asistencia de Claude (Anthropic). Las revisiones 7 y 8 incorporan asistencia de OpenAI. La ilustración de la portada y la lámina de la fauna se generaron con IA (ChatGPT, OpenAI); los PNG originales conservan sus metadatos de procedencia (C2PA).
 
 Código bajo licencia MIT (ver `LICENSE`). Base de datos y fichas de invención bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).

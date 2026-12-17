@@ -45,7 +45,7 @@ Son interpretaciones digitales con movimiento procedural. Su función es facilit
 
 ### Recursos para presentar
 
-La [lámina panorámica](fauna-panoramica.png) muestra juntos al delfín, al calamar y al pulpo. Es una ilustración de apariencia fotográfica generada con IA para proyección. El grabado de la portada también se creó con generación de imágenes. La lámina se entrega por separado y no se carga en el atlas. Las capturas de la galería muestran la geometría que se dibuja en el navegador.
+La [lámina panorámica](fauna-panoramica.png) muestra juntos al delfín, al calamar y al pulpo. Es una ilustración de apariencia fotográfica generada con IA para proyección. El grabado de la portada también se creó con generación de imágenes. La lámina también se muestra en el laboratorio de invenciones (desde 8.1.1, como copia WebP integrada en el HTML). Las capturas de la galería muestran la geometría que se dibuja en el navegador.
 
 El fondo marino se calculó con la función `luzMarina()` de `src/arte/agua.js` y se guardó en `src/arte/agua.jpg` para evitar repetir ese proceso en cada apertura. El grabado, el fondo y las tipografías quedan integrados en el HTML mediante `build.py`.
 
