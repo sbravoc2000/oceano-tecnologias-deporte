@@ -9,7 +9,7 @@ Correcciones tras la [auditoría de Claude](docs/auditoria-claude-8.1.md), sin b
 - La portada y la lámina se integran como WebP: el HTML baja de 10,0 a 4,2 MB. Los PNG originales se conservan.
 - «Cómo citar» y el README avisan que la ilustración de la portada y la lámina se generaron con IA.
 - Con los títulos originales, la clasificación automática reubicó 17 artículos (por ejemplo, de laboratorio a campo cuando el estudio usa el celular, o a salud y lesión cuando trata la reconstrucción del cruzado).
-- Se corrigió una lista vacía inválida del laboratorio (axe-core: 0 infracciones en cinco vistas) y una frase de `docs/edicion-7.1.md`.
+- Se corrigió una lista vacía inválida del laboratorio (axe-core: 0 infracciones en cinco vistas), una frase de `docs/edicion-7.1.md` y un carácter dañado en el autor de un artículo (Sánchez y Donoso, 1988).
 
 ## 8.1.0 · 2026-12-17
 
