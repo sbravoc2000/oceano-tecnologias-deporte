@@ -1,0 +1,70 @@
+<section id="inicio" hidden aria-label="Portada">
+  <div class="portada">
+    <header class="franja">
+      <div class="marca">
+        <svg width="56" height="40" viewBox="0 0 60 42" role="img" aria-label="Olas">
+          <defs><path id="olaAtlas" d="M1 14 Q8 4 19 10 T39 13 T58 6" fill="none" stroke="currentColor" stroke-width="4.4"/></defs>
+          <use href="#olaAtlas" y="2"/><use href="#olaAtlas" y="10"/><use href="#olaAtlas" y="18"/>
+        </svg>
+        <strong>Atlas interactivo</strong><span>LCM / UPC</span>
+      </div>
+      <button data-lab="0" id="l-home">Laboratorio</button>
+      <button data-ir="fauna">Fauna 3D</button>
+      <button data-ir="buscar" aria-label="Buscar una tecnología">
+        <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+        <span>Buscar<span class="extenso"> una tecnología</span></span><kbd>/</kbd>
+      </button>
+      <button id="citar">Cómo citar <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+    </header>
+    <div class="salida">
+      <div class="titulo">
+        <div class="epoca">10 000 a. C. <i></i> 2026</div>
+        <h1>Océano <span>de tecnologías del deporte</span></h1>
+      </div>
+      <figure id="brazada" aria-label="Una brazada de crol. Abre una ficha pulsando sobre la ilustración.">
+        <div class="plancha">
+          <img alt="Nadadora de crol con gorro rojo entre olas de tinta azul" width="1536" height="1024" src="GRABADO_INTEGRADO" fetchpriority="high">
+          <div id="anotaciones"></div>
+        </div>
+        <figcaption>
+          <span id="numFigura">01/03</span>
+          <button id="verFigura"><span id="detalleFigura"></span> <svg viewBox="0 0 24 24"><path d="m4 20 16-16M6 4h14v14"/></svg></button>
+          <div class="pasar">
+            <button aria-label="Tecnología anterior de la brazada" id="figAnt"><svg viewBox="0 0 24 24"><path d="M22 12H3M11 4l-8 8 8 8"/></svg></button>
+            <button aria-label="Tecnología siguiente de la brazada" id="figSig"><svg viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></button>
+          </div>
+        </figcaption>
+      </figure>
+      <div class="entrada">
+        <p><strong>La profundidad es el tiempo.</strong> Explora la historia del deporte y diseña tecnologías a partir de sus descubrimientos.</p>
+        <div class="puertas">
+          <button id="entrar" data-ir="explorar">Explorar libremente <svg viewBox="0 0 26 24"><path d="M1 12h23m-9-9 9 9-9 9"/></svg></button>
+          <button data-ir="tour"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" fill="currentColor" stroke-width=".8"/></svg>Tour guiado</button>
+          <button data-ir="presentar"><svg viewBox="0 0 24 24"><path d="M2 4h20M4 5v11h16V5M12 16v5m-5 1 5-5 5 5"/></svg>Modo ponencia</button>
+        </div>
+        <div class="atajos81"><button data-encargo81 id="directo81">Inventar con el pulpo →</button><button id="preguntar8" data-lab="5"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 3h16a2 2 0 012 2v10a2 2 0 01-2 2h-9l-6 5v-5H4a2 2 0 01-2-2V5a2 2 0 012-2Z M6 8h12M6 12h8"/></svg>Pregúntale al océano <span aria-hidden="true">→</span></button>
+        </div><div class="cifras">
+          <div><b data-count="nodes"></b>tecnologías</div>
+          <div><b data-count="edges"></b>conexiones</div>
+          <div><b data-count="evid"></b>documentos</div>
+        </div>
+      </div>
+    </div>
+    <section class="vistas" aria-label="Selector de vista para explorar">
+      <div class="rotuloVista"><b>Elige una vista</b><span id="expVista" aria-live="polite"></span></div>
+      <div id="previas"></div>
+    </section>
+    <footer>
+      <span>Sergio David Bravo Cucci <span class="lugar"> &nbsp; / &nbsp; Lima, Perú</span></span>
+      <span class="edicion">v8.1.0</span>
+      <label><input type="checkbox" id="omitir"> No volver a mostrar</label>
+    </footer>
+  </div>
+</section>
+<dialog id="cita">
+  <form method="dialog"><button aria-label="Cerrar">×</button></form>
+  <h2>Cómo citar</h2>
+  <p>Bravo Cucci, S. D. (2026). <i>Océano de tecnologías del deporte</i> (versión 8.1.0) [Software y base de datos]. GitHub. <a href="https://github.com/sbravoc2000/oceano-tecnologias-deporte">https://github.com/sbravoc2000/oceano-tecnologias-deporte</a></p>
+  <p>Laboratorio de Ciencias del Movimiento · Universidad Peruana de Ciencias Aplicadas, Lima. Código MIT y base CC BY 4.0.</p>
+</dialog>
+<script>/*@js/portada.js*/</script>

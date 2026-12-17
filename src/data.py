@@ -683,7 +683,11 @@ P += _v6.P
 EXTRA += _v6.E + _v6.E7 + _v6.E8 + _v6.E9
 MOCAP = _v6.MOCAP
 ANDES = _v6.ANDES
-EVID = _v6.EVID
+import data_v7 as _v7
+ORIGINALES = {n[0] for n in N}
+N += _v7.N10
+EXTRA += _v7.E10
+EVID = _v6.EVID + _v7.EVID7
 
 
 def build():
@@ -693,6 +697,10 @@ def build():
         (i, y, ap, a, s, t, w, ev, ai, name, desc, ref, link) = r
         nodes.append(dict(id=i, year=y, approx=ap, area=a, strand=s, type=t, peso=w, ev=ev, ai=ai,
                           name=name, desc=desc, ref=ref, link=link))
+        if i in _v7.PAISES:
+            nodes[-1]['pais'] = _v7.PAISES[i]
+        if i in _v7.PATENTES:
+            nodes[-1]['patente'] = _v7.PATENTES[i]
     pulpos = []
     for r in P:
         (i, y, ap, links, name, short, ev, ai, desc, ref, link) = r
@@ -703,6 +711,9 @@ def build():
     edges = []
     by_area = {}
     for n in nodes:
+        # La cronología original se mantiene. Las incorporaciones llevan sus propias notas en E10.
+        if n["id"] not in ORIGINALES:
+            continue
         by_area.setdefault((n['area'], n['strand']), []).append(n)
     for (a, s), lst in by_area.items():
         lst.sort(key=lambda n: n['year'])
@@ -719,7 +730,7 @@ def build():
         if n['area'] not in ('se', 'el', 'ia'):
             n.update(_clas(n))
     from habilitantes import generar as _hab
-    edges += _hab(nodes, edges, ids)
+    edges += _hab([n for n in nodes if n['id'] in ORIGINALES], edges, ids)
     ev_of = {n['id']: n['ev'] for n in nodes} | {p['id']: p['ev'] for p in pulpos}
     order = {'A': 0, 'B': 1, 'C': 2}
     for e in edges:  # evidencia de una conexión = la más débil de sus extremos

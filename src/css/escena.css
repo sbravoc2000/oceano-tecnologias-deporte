@@ -1,0 +1,94 @@
+#tank {
+  position: fixed;
+  inset: 0;
+}
+#tank canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+#tank canvas:active {
+  cursor: grabbing;
+}
+#labels {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.lb {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  will-change: transform;
+  text-shadow:
+    0 1px 6px #000,
+    0 0 2px #000;
+}
+.lm {
+  font:
+    600 13.5px/1.1 Sora,
+    system-ui,
+    sans-serif;
+}
+.lm.big {
+  font-size: 15px;
+}
+.lp {
+  font-size: 12px;
+  color: var(--gold);
+}
+.lp.aut {
+  color: #d9b8ff;
+}
+.lm.core {
+  font-size: 12.5px;
+}
+.lt {
+  font-size: 12px;
+  color: var(--mute);
+}
+.card ul.seas {
+  margin: 4px 0 8px;
+  padding-left: 0;
+  list-style: none;
+}
+.card ul.seas li {
+  font-size: 12px;
+  margin: 5px 0;
+  line-height: 1.35;
+}
+.ls {
+  font:
+    600 11px/1.1 Sora,
+    system-ui,
+    sans-serif;
+  opacity: 0.92;
+  white-space: nowrap;
+}
+.tip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(3, 20, 29, 0.94);
+  border: 1px solid var(--line);
+  font-size: 13.5px;
+  pointer-events: none;
+  max-width: 280px;
+}
+.tip em {
+  color: var(--gold);
+  font-style: normal;
+  white-space: nowrap;
+}
+.err {
+  position: fixed;
+  inset: auto 0 45% 0;
+  text-align: center;
+  color: var(--mute);
+  padding: 0 24px;
+}

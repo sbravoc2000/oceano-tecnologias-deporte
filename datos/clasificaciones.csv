@@ -31,25 +31,153 @@ tendo,Encoder lineal para pesas (Tendo),1996,Cinética y fuerza,"Fuerza, potenci
 imtp,Tirón isométrico a medio muslo (IMTP),1997,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 kram1998,Cinta de correr instrumentada (Kram),1998,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 powertap,Buje con potenciómetro (PowerTap),1998,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
+pm9801080,Medición dentro del calzado con F-Scan,1998,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm10597600,Calificación visual del salto vertical,1999,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 linthorne,Salto vertical con plataforma de fuerza (Linthorne),2001,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 optojump,Barras ópticas OptoJump,2002,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
 gymaware,GymAware,2004,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Campo y entrenamiento
+pm15320660,Salto desde sentadilla y con contramovimiento,2004,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm15320688,Medición de saltos por desplazamiento lineal,2004,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm15737261,Parámetros de carga plantar al caminar,2005,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 wii,Wii Balance Board,2007,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
 samozino,Perfil fuerza-velocidad (Samozino),2008,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 rsi,Índice de fuerza reactiva (RSI),2008,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm18824929,Altura de salto entre sesiones en hombres y mujeres,2008,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm17693087,Distribución de presiones plantares entre días,2008,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm18513665,Instrumentos táctiles para valorar dolor en deportistas ciegos,2008,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm19648801,Presión dentro del calzado en artritis reumatoide,2009,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm19647431,Delimitación de regiones plantares por distintos observadores,2009,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 vbt,Relación carga-velocidad (VBT),2010,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 badillo2010,La velocidad de la barra dosifica la carga,2010,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm20940642,Acelerometría del salto con Myotest,2010,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm20813530,Fuerza y presión con plantillas Footscan,2010,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm20617909,Dinamometría portátil fija de cadera y rodilla,2010,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Campo y entrenamiento
+pm21084195,Identificación de eventos de carrera sin plataforma,2011,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm21392999,Recalibración no lineal de plataformas,2011,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm22012498,Oscilación postural y experiencia,2011,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm20647944,Altura de salto con fotocélulas Optojump,2011,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm21741243,Plantillas de presión en artrosis de rodilla,2011,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm20621547,Amplitud de movimiento del hombro con dinamómetro,2011,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 vector,Pedales con potenciómetro (Garmin Vector),2012,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
+pm22433255,Carga plantar en marcha descalza sobre terreno llano,2012,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 nordbord,Dispositivo nórdico de isquiotibiales,2013,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm23992631,Posturoestabilometría entre sesiones,2013,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm23454044,Comparación de plataformas plantares,2013,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm23665063,Seis indicadores derivados de la relación fuerza-tiempo,2013,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm22744294,Altura de salto con alfombra de contacto frente a fotocélulas,2013,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm24903003,Marcha con sistema de plantillas de presión,2014,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm24639931,Prueba isométrica de extensores de rodilla,2014,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 opengo,Plantilla inalámbrica con presión y acelerómetro (OpenGo),2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Campo y entrenamiento
 loadsol,Plantillas de fuerza inalámbricas (loadsol),2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Campo y entrenamiento
+ep3325113,Control de resistencia en rehabilitación,2015,Cinética y fuerza,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm26109242,Puntuación instrumental de errores de equilibrio,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm25749711,Prueba modificada de interacción sensorial,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm25749886,Número de ensayos para obtener medidas estables,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm24852256,Altura de salto con alfombra de contacto,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm26237508,Distribución de sensores discretos en una plantilla,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm25264015,Abducción de cadera con dispositivo de mano,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm26311938,Fuerza de aductores horizontales del hombro,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm26180305,Fuerza isométrica del hombro entre sesiones,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm25931771,Prueba de extensores de rodilla con polea,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm25974381,Fuerza excéntrica de rotadores externos del hombro,2015,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 forcedecks,Plataformas dobles portátiles (ForceDecks),2016,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Campo y entrenamiento
+pm27417165,Medición del deterioro del equilibrio,2016,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm25985716,Fuerza abductora de cadera tras artroplastia de rodilla,2016,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm27134986,Medición de hombro con EN-TreeM,2016,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 hawkin,Hawkin Dynamics,2017,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Competición y arbitraje,Competición
+pm28719477,Marcha infantil en cinta instrumentada,2017,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm27172267,Saltos tradicionales frente a pruebas específicas del deporte,2017,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm28895759,Simulación de presiones con elementos finitos y discretos,2017,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm28787180,Dinamómetro manual fijado con correa,2017,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm28460405,Potenciómetro Garmin Vector en laboratorio,2017,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm28416900,Errores al inferir altura de salto por tiempo de vuelo con fotocélulas,2017,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 kinvent,Dinamómetros conectados,2018,Cinética y fuerza,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm30463226,Metrología del salto con plataformas portátiles,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Campo y entrenamiento
+pm29809100,Registro de fuerza en saltos con plataforma transportable,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm29449001,Medición del equilibrio en la sentadilla,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm29736342,Medición inercial del salto con WIMU,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm30400613,Registro del salto con Push Band 2.0,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm29692955,Vertec frente a My Jump,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm28927350,Registro plantar con Tekscan F-Scan 7,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm29321059,Consistencia del evaluador con el dinamómetro Humac NORM,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm30572577,Transductor lineal de posición GymAware,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm29867580,Salto continuo de treinta segundos para estimar potencia anaeróbica,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm29847530,Prueba de lanzamiento en press de banca,2018,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+ep3906098,Almohadilla con medición de fuerza,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
+pm29324510,Registro computarizado del equilibrio,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm31469764,Salto con contramovimiento dentro y entre sesiones,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm30138249,Extensión de cadera medida en sedestación,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm31286912,Registro de fuerza de extensores de rodilla,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm31091492,Fuerza de cadera y rodilla con dinamometría de mano,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm31288288,Marcha y carrera en senderos con Stryd,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm30958040,Velocomp PowerPod frente a Verve InfoCrank,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm29768095,Medidas cinéticas en tabla de entrenamiento de escalada,2019,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 lowcostfp,Plataforma de fuerza portátil de bajo costo validada,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm31688643,Fases del salto definidas por la potencia articular,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm32375315,Concordancia entre tres plataformas de posturografía,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33348726,Comparación de tres dispositivos ultraportátiles de salto,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Campo y entrenamiento
+pm32466091,Salto vertical con My Jump 2,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33110696,Concordancia entre evaluadores del salto en caída,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm32822710,Análisis del salto con celular y Kinovea,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33142208,Dimensión fractal multiescala de la presión plantar,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm32078982,Fuerza excéntrica del hombro,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm32158074,Extensión isométrica de rodilla,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm31958744,Propiedades de la medición de fuerza de cadera,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm28902109,Potencia ciclista con Stages,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm31421988,Velocidad de la barra registrada con cámara 3D,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm29952868,Mediciones sucesivas con el transductor GymAware,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm32698464,Parámetros de carrera submáxima con Stryd,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm32520952,Comparación de tecnologías para medir la velocidad de barra,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm31684703,Predicción del rendimiento en press de banca por velocidad,2020,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 velostat,Plantilla piezorresistiva de Velostat con BLE,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33385871,Medición del paso reactivo en sesiones sucesivas,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm32723004,Oscilación postural con plataforma portátil,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Campo y entrenamiento
+pm33707998,Estimación del salto con Polar V800,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33629975,Equipos para salto e índice de fuerza reactiva,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33835040,Alfombra sensible a la fuerza para medir saltos,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm35061597,Plataforma de presión plantar Footwork,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33915797,Presiones y fuerzas de reacción con Moticon,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33806449,Plantillas personalizadas en adultos con pie plano flexible,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33547265,Fuerza y recuperación tras entrenamiento por velocidad,2021,Cinética y fuerza,Recuperación y bienestar,Investigación y método,Laboratorio
+pm34833596,Potencia de carrera con SHFT,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm34564328,Ubicación del sensor para entrenar por velocidad,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm34577323,Potenciómetro basado en la presión del neumático,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm34501761,Velocidad de la barra mediante sensores inerciales,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33573170,Análisis automático de la velocidad de barra por video,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm33069127,Potencia de carrera en fútbol cinco,2021,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm35684760,Mon4t frente a plataformas de fuerza,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm36548490,Comparación de cuatro umbrales de movimiento,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm36157951,Indicadores de estrategia en el salto con contramovimiento,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm36422955,Salto lateral con contramovimiento,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm35632292,Sensores plantares de fibra óptica polimérica,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm35868968,Plataforma Podoprint,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm35580110,Extensión de rodilla con dinamómetro manual,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm35693865,Dinamómetro digital ActivForce,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm34896839,Potencia al caminar con Stryd,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm34388835,Escala de repeticiones en reserva en levantamiento paralímpico,2022,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm37886778,Control del equilibrio de pie,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm36524866,Métricas de plataforma en saltos y equilibrio,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm36662168,Medición de salto vertical en campo,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Campo y entrenamiento
+pm38139603,Batería corta de desempeño físico mediante presión plantar,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm37290770,Dinamometría manual con Kinvent,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm37239753,Tracción portátil para evaluar fuerza de rodilla,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Campo y entrenamiento
+pm37505612,Seguimiento individual de la fuerza por velocidad,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm37297539,Corte del haz con antepié y mediopié en ADR Jumping,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm36674047,Dinamómetro electromecánico funcional en sentadilla,2023,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 annplantar,Revisión: redes neuronales para presión plantar,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 forceinsole,Plantillas de fuerza de bajo costo con ESP32,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm37815253,Curva de fuerza del salto con contramovimiento,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm39275663,Salto con contramovimiento en plataforma doble,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm38088887,Evaluación del salto vertical fuera del laboratorio,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm38797082,Seguimiento del salto en caída tras reconstrucción del cruzado,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm38760182,Sensores de presión iontrónicos de fibra,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm39150968,Medición de cadera mediante dinamometría manual,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm39446844,Velocidad y potencia con el transductor lineal Vitruve,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm39561127,Aplicaciones móviles de seguimiento de la barra,2024,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm40483118,Predicción de caídas en mayores a partir de la plataforma,2025,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm40743570,Discrepancias entre dispositivos de presión plantar,2025,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm40398842,Entrenamiento por velocidad y potenciación del rendimiento,2025,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm40363156,Potenciómetro ciclista Quarq,2025,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 pmaps,Plantilla de Velostat con electrodos de oro (P-MAPS),2026,Cinética y fuerza,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 lcmupc,"Laboratorio de Ciencias del Movimiento (LCM, UPC)",2026,Cinética y fuerza,Movimiento y técnica,Investigación y método,Laboratorio
 olimpia,Registro de vencedores olímpicos,-776,Datos y analítica,Juego y táctica,Investigación y método,Competición
@@ -66,7 +194,9 @@ trimp,TRIMP por zonas,1993,Datos y analítica,Carga externa,Rendimiento y entren
 opta,Datos de eventos de partido (Opta),1996,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 sportscode,SportsCode,1997,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
 wada,Agencia Mundial Antidopaje,1999,Datos y analítica,"Normas, ética y datos",Competición y arbitraje,Competición
+pm10367722,Respuesta autonómica e indicadores en voleibol,1999,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 foster,"Carga interna por sesión, sRPE (Foster)",2001,Datos y analítica,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm11411774,Frecuencia cardíaca de futbolistas prepúberes en competición,2001,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 moneyball,Moneyball,2003,Datos y analítica,Juego y táctica,Talento y scouting,Competición
 tss,Training Stress Score,2003,Datos y analítica,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
 wyscout,Wyscout,2004,Datos y analítica,Juego y táctica,Talento y scouting,Competición
@@ -74,28 +204,81 @@ fuller2006,Consenso de vigilancia de lesiones en fútbol,2006,Datos y analítica
 hudl,Hudl,2006,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
 meeuwisse,Modelo dinámico de la lesión deportiva,2007,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 smartabase,Sistemas de gestión de deportistas,2007,Datos y analítica,Recuperación y bienestar,Rendimiento y entrenamiento,Campo y entrenamiento
+pm20364877,Demanda fisiológica de partidos de fútbol australiano,2010,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 ley29733,Ley peruana de protección de datos personales,2011,Datos y analítica,"Normas, ética y datos",Investigación y método,Campo y entrenamiento
 xg,Goles esperados (xG),2012,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 shiny,Tableros con R Shiny,2012,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
 pixellot,Producción automática de video (Pixellot),2013,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
 osf,Open Science Framework,2013,Datos y analítica,"Normas, ética y datos",Investigación y método,Campo y entrenamiento
+pm23717365,Baloncesto en fase regular y eliminatorias,2013,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 hulin2014,Razón de carga aguda:crónica (Hulin),2014,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 jupyter,Project Jupyter,2014,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
+pm24444244,"Longitud, amplitud y centroide de equipos juveniles",2014,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 gabbett,Paradoja carga-prevención (Gabbett),2016,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 bahr2016,Por qué las pruebas de cribado no predicen lesiones,2016,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 ioc2016,Consenso del COI sobre carga y lesión,2016,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 fair2016,Principios FAIR,2016,Datos y analítica,"Normas, ética y datos",Investigación y método,Campo y entrenamiento
+pm26511006,Razón de carga aguda y crónica ante lesiones,2016,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm26758958,Escalas de tiempo en juegos reducidos de fútbol,2016,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm27761120,Dinámica multinivel de la táctica de fútbol,2016,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 veo,Cámara con IA para fútbol amateur (Veo),2017,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3621705,Máquinas de gimnasio conectadas,2017,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
+pm26941279,"Carga, lesiones y rendimiento en fútbol de élite",2017,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm28253031,Relación carga-lesión en deporte profesional masculino,2017,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm27789430,Ventanas de carga y lesión en fútbol australiano,2017,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm28828091,Principios tácticos del fútbol por edad,2017,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm27763581,Análisis de partidos de fútbol playa de élite,2017,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm27251334,Análisis táctico con datos de posición en fútbol,2017,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 rossi,Predicción de lesiones con GPS y ML (Rossi),2018,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 pitchcontrol,Control del espacio (pitch control),2018,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 gdpr,Reglamento General de Protección de Datos (UE),2018,Datos y analítica,"Normas, ética y datos",Competición y arbitraje,Competición
+pm29843960,Carga y lesión en fútbol americano de la NCAA,2018,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm29860935,Carga e incidencia de lesiones sin contacto en fútbol,2018,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm30455541,Estadísticas y perfil táctico en primera división universitaria,2018,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 bigdatabowl,NFL Big Data Bowl,2019,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+doc7_13,Tendencias de actividad en watchOS 6,2019,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
+pm30821604,Incidencia de lesión en academias de fútbol,2019,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm31491740,Volumen de lanzamientos y lesión en béisbol universitario,2019,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm30057364,Fuerza como modificador de la relación carga-lesión,2019,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm31920785,Indicadores en voleibol playa juvenil de élite,2019,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm31915493,Desempeño táctico por banda en fútbol de élite,2019,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm30352743,Indicadores y resultado en fútbol australiano,2019,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 ioc2020,Consenso del COI de vigilancia epidemiológica,2020,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 statsbomb360,StatsBomb 360,2020,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm32818960,"Carga, lesiones y éxito colectivo en rugby profesional",2020,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm32517064,Indicadores previos a lesiones en corredores de montaña,2020,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm32818965,Registro de carga y lesión en danza contemporánea,2020,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm33343077,Escenarios de máxima exigencia en fútbol profesional,2020,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm32269667,Escalas en espejo para seguimiento de fútbol profesional,2020,Datos y analítica,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm32720784,Medidas de carga externa y asociación con lesiones,2021,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm33291182,Riesgo por carga de entrenamiento en rugby de élite,2021,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm34422292,Modelado no lineal de carga y lesiones,2021,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm31722479,Representación espacial y temporal de la táctica en fútbol,2021,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm33916383,Arbitraje de fútbol con datos espaciotemporales,2021,Datos y analítica,Juego y táctica,Competición y arbitraje,Competición
+pm35077304,Maduración y detección de señales tácticas en fútbol juvenil,2021,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm30412004,Pruebas neuromusculares específicas de judo,2021,Datos y analítica,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm33298712,Índices de carga y lesiones en fútbol de élite,2022,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm36412175,Tratamiento de datos faltantes en estudios de lesiones,2022,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm35475736,Comportamiento individual y colectivo en fútbol australiano,2022,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm34665995,Instrumento de análisis táctico TAIS,2022,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm33054664,Sustituciones y comportamiento táctico del equipo,2022,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm35254225,Contexto del partido y movimiento del futbolista,2022,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm36157961,Rendimiento físico y éxito de equipo en liga alemana,2022,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm35966110,Concentraciones hormonales en saliva y desempeño táctico,2022,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm32854556,Medición de funciones ejecutivas durante ejercicio,2022,Datos y analítica,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm31800472,Prueba de rendimiento específica de jiu-jitsu,2022,Datos y analítica,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm37398960,Carga interna y lesiones musculares en Brasil,2023,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm37829713,Incidencia de lesión en futbolistas varones juveniles,2023,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm37460163,Métodos estadísticos de análisis de la carga y el riesgo,2023,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 tacticai,TacticAI (DeepMind y Liverpool FC),2024,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 stravaai,Strava Athlete Intelligence,2024,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Uso masivo
+doc7_9,Carga de entrenamiento con watchOS 11,2024,Datos y analítica,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm39228778,Aprendizaje automático para evaluar riesgo en fútbol,2024,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm38442910,Razón aguda y crónica en fútbol semiprofesional,2024,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm38635802,Detección de eventos en partidos de fútbol,2024,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
 leckey,Revisión: ML para riesgo de lesión (Leckey et al.),2025,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 aipro,Football AI Pro (FIFA y Lenovo),2026,Datos y analítica,Juego y táctica,Rendimiento y entrenamiento,Competición
+pm43194874,Recuperación autonómica y lesión en fútbol juvenil,2026,Datos y analítica,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 arco,Arco y flecha,-10000,Equipamiento y calzado,Implementos y materiales,Investigación y método,Competición
 halteres,Halteres para el salto,-700,Equipamiento y calzado,Implementos y materiales,Investigación y método,Competición
 sandalia,Sandalia griega (época de Maratón),-490,Equipamiento y calzado,Implementos y materiales,Investigación y método,Campo y entrenamiento
@@ -110,6 +293,7 @@ adidas49,Nacen Adidas y Puma,1949,Equipamiento y calzado,Implementos y materiale
 onitsuka,Onitsuka Tiger (Asics),1949,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
 studs,Tacos a rosca intercambiables (Mundial 1954),1954,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
 pertiga,Pértiga de fibra de vidrio,1960,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+doc7_54,Debut paralímpico de las carreras en silla de ruedas,1964,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 astroturf,Césped artificial AstroTurf (Astrodome),1966,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 tartan,"Pista sintética (Tartán, México 1968)",1968,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 telstar,Balón Telstar,1970,Equipamiento y calzado,Implementos y materiales,Espectáculo y medios,Competición
@@ -122,39 +306,285 @@ hockeyturf,Hockey olímpico en césped sintético,1976,Equipamiento y calzado,Im
 rudyair,Patente de la cámara de aire (Rudy),1977,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
 air,Amortiguación con aire encapsulado,1979,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
 metalwood,Madera metálica de golf,1979,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm3850616,"Calzado, ortesis y lesiones de carrera",1985,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm4025676,Absorción de impactos en zapatillas,1985,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
 gel,Amortiguación GEL (Asics),1986,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
 jabalina86,Nueva jabalina (IAAF 1986),1986,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 pump,Reebok Pump,1989,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
 aerobars,Manillar aerodinámico en el Tour,1989,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 lotus108,Bicicleta monocasco de carbono (Lotus 108),1992,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 parabolic,Esquí parabólico,1993,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm8505351,Coste energético de correr con zapatillas,1993,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
 ucilugano,Carta de Lugano (UCI),1996,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 klap,Patín clap (klapschaats),1997,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 turf3g,Césped artificial de tercera generación,1997,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+pm10518294,Respuesta fisiológica al caminar y correr con amputación transtibial,1999,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 fastskin,Bañador Fastskin,2000,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 fifaturf,Concepto de calidad FIFA para césped artificial,2001,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 compression,Ropa de compresión deportiva,2003,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 nikefree,Nike Free,2004,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep1742548,Calzado convertible,2004,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep1742711,Ortesis de pierna,2004,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep1804933,Práctica del putt,2004,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep1833577,Tabla y esquí,2004,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep1871492,Ejercitador muscular,2005,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep1888187,Limpiador de palos y bolas,2005,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep1904188,Desplazamiento elíptico,2005,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep1904191,Rueda deportiva de Herzog,2005,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep1962969,Estimulador muscular,2005,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm16287350,"Equipamiento, superficie y esprint en fútbol universitario",2005,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+ep1984083,Metal celular en golf,2006,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep1984084,Pantalla de práctica,2006,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2012884,Raqueta para dos deportes,2006,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2073656,Soporte con brazos elásticos,2006,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep2073901,Acople de trampolín,2006,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2073906,Patín amortiguado,2006,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 mips,Casco con capa de baja fricción (MIPS),2007,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2167200,Unión de palo de golf,2007,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2167204,Piel para esquí,2007,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2170471,Barrera de hockey,2007,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+ep2247352,Deslizador de nieve,2007,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm17566048,Presión plantar según la superficie de tenis,2007,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 lzr,Bañador LZR Racer,2008,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+ep2110164,Material de deslizamiento invernal,2008,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2247209,Soporte del arco en carrera,2008,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep2247210,Suela de carrera de Ecco,2008,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep2247212,Mediasuela de carrera de Ecco,2008,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
 hoka,Calzado maximalista (Hoka),2009,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep2509689,Pelota giroscópica,2009,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2509691,Práctica de esquí simulado,2009,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm19346979,Coste energético con prótesis para correr,2009,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm19168808,Tracción rotacional según suelo y calzado de fútbol,2009,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 fina2010,Prohibición de bañadores no textiles (FINA),2010,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 lieberman2010,Pisada descalza y calzada (Lieberman),2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
 jabulani,Balón Jabulani,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2566587,Madera de golf con contrapesos,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2566588,Protector bucal deportivo,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2575974,Máquina de cambios de dirección,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2575976,Cabeza de golf desmontable,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2575980,Ejercicio con prótesis,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2575981,Entrenamiento con música,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2575984,Tabla de snowboard,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2637752,Fijación intercambiable de golf,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2637753,Colocación automática en golf,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2646117,Entrenador con bastidor,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2646121,Balón con hendiduras,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2646122,Distribución de impacto en golf,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm19889694,Fuerza sobre el suelo en esprint con prótesis,2010,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2661186,Suela de placa y cámaras,2011,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep2661187,Capellada y mediasuela unitarias,2011,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep2723458,Rehabilitación de extremidades,2011,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
+ep2723459,Empuñadura de tenis,2011,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2723460,Bolsa de golf con bolsillo abatible,2011,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2776135,Equipo de gimnasia,2011,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2785422,Colchonetas para ejercicio,2011,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+ep2785423,Transferencia energética en golf,2011,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2882506,Raqueta de nieve articulada,2012,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2885057,Pista exterior de trampolines,2012,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+ep2890262,Unión selectiva de la capellada,2012,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep2911754,Soporte para movilidad de pierna,2012,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep2925173,Tejido de sujeción del tobillo,2012,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep2925174,Ajuste del calzado de nieve,2012,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep2925175,Componente de punto para zapatillas,2012,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep2925177,Cierre para botas de invierno,2012,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+pm22967232,Durabilidad de mediasuelas de EVA y poliuretano,2012,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm22653323,Superficie de tenis y fatiga neuromuscular,2012,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+pm20738822,Lesiones juveniles en césped natural y artificial,2012,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
 boost,Espuma Boost (Adidas),2013,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
 smarttextile,Camiseta con sensores,2013,Equipamiento y calzado,Carga externa,Competición y arbitraje,Competición
+ep2925176,Capellada elástica reforzada,2013,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3062652,Cámara con elemento tensor cosido,2013,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3062895,Agilidad de pies,2013,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3079780,Asa convertible para resistencia,2013,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3079782,Pesas para ejercicio,2013,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm23072932,Lesiones en fútbol amateur sobre césped artificial,2013,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
 smartball,Balón inteligente miCoach,2014,Equipamiento y calzado,Carga externa,Rendimiento y entrenamiento,Competición
+ep3122197,Estructura textil para zapatillas,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3126016,Trabajo en suspensión,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3126017,Estación al aire libre,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3126019,Amortiguación en tabla de deslizamiento,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3126020,Acoplamiento de tabla deslizante,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3126021,Esquí antideslizante,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3126022,Fijación de esquí graduable,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3131647,Bolsas de entrenamiento físico,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3139784,Acolchado localizado,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3140014,Entrenador corporal de Nnsquare,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3148360,Botín de punto sin costuras,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3148361,Mediasuela de dos capas,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3148362,Botín de punto por urdimbre,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3148656,Simulador de rodadura,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3154645,Mancuerna ajustable,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3154647,Entrenador de precisión de golf,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3160602,Sistema para entrenamiento de fuerza,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3179876,Cámara perimetral de mediasuela,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3182852,Tacos alargados,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3183041,Práctica de fútbol,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3204130,Transporte de esquís y botas,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3218071,Barra modular de ballet,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3218073,Fijación para snowboard,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm25457415,Elasticidad del antepié y rendimiento de carrera,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm24506819,Rendimiento de equipos de baloncesto en silla,2014,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 nigg2015,Calzado y lesión: el filtro de confort,2015,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+ep3218072,Entrenador de desplazamiento de fluido,2015,Equipamiento y calzado,Implementos y materiales,Espectáculo y medios,Competición
+ep3261735,Arnés de entrenamiento con balón,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3261736,Simulador de remo,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3265186,Práctica de control del balón,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3282880,Suela de movilidad independiente,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3283182,Tabla de trabajo muscular,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3283183,Entrenador del swing,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3294084,Capellada de tejido en calzado,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3294085,Conjunto de suela giratoria,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3294424,Agarre para gimnasia,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3294425,Estación modular de ejercicio,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3325110,Pelota de tenis de mesa,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3325112,Simulación de vuelo deportivo,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm25536537,Antropometría y rendimiento en baloncesto adaptado,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm24593797,Propulsión hacia delante y atrás en silla deportiva,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm26733881,Carga individual en rugby en silla de élite,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm25590634,Variabilidad de la colocación lateral del pie protésico,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm26558173,Lado de amputación y marcas de velocidad,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm25020138,Carrera con rodilla y tobillo protésicos motorizados,2015,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3419459,Amortiguación personalizada de talón,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3419462,Estabilidad individualizada,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3419464,Amortiguación personalizada de antepié,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3419465,Estructuras de tracción,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3429391,Suela externa de dos componentes,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3429704,Propulsión acuática,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3429705,Funda de viaje para golf,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3448533,Estación inteligente de ejercicio,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3448535,Eje de monopatín,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3452181,Sujeción elástica de trampolín,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3452182,Gancho para lona de salto,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3454687,Bordado para prendas y zapatillas,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3537911,Lengüeta y pieza de punto,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3537912,Textiles para calzado de deporte,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3538227,Cinta omnidireccional,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3538228,Relación de pesos en máquina,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3538229,Escalera y pendiente terapéuticas,2016,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
+ep3538231,Saco de golpeo suspendido,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm26951073,Calzado minimalista y lesiones en personal militar,2016,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm26123210,Actividad y carga fisiológica en tenis adaptado,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm27544619,Modelo multisegmentario de prótesis para velocistas,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm28105953,Tobillo protésico motorizado para marcha y carrera,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm27973573,Caracterización mecánica de prótesis de carrera,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm26957365,Fuerzas de reacción en carrera submáxima con amputación,2016,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 vaporfly,Placa de carbono y espuma PEBA (Vaporfly),2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
 futurecraft,Mediasuela impresa en 3D (Futurecraft 4D),2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3579934,Consola de cinta de correr,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3618935,Aparato de fisioterapia,2017,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
+ep3621704,Entrenador de flexiones,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3638382,Remo simulado de Biorower,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3651599,Estructura de calzado deportivo,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3651600,Cámaras luminiscentes,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3651868,Calzado flotante,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3664655,Capa base de la zapatilla,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3664657,Talón autoportante de punto,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3668614,Unión del bastidor de ejercicio,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3668617,Palo de masa regulable,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3668618,Soporte móvil para ejercitadores,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3694362,Fabricación de bota de esquí,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3694612,Asistencia a la carrera,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm28222048,Economía de carrera sin calzado y con calzado mínimo,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm28289636,Exploración ecográfica del túnel carpiano en baloncesto adaptado,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm28659414,"Interacción entre rigidez, altura y velocidad con prótesis",2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm28505545,Rigidez de pierna en velocistas con prótesis transfemoral,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm27923481,Regulación de la frecuencia de paso en fondistas con amputación,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm28104752,Rigidez protésica y coste metabólico de la carrera,2017,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm26888457,Seguridad del césped de tercera generación en fútbol profesional,2017,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 hoogkamer2018,Ahorro energético con zapatillas de placa,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+ep3752256,Entrenador de gimnasia,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3752258,Trampolín de entrenamiento,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3752259,Reformer con bastidor metálico,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3758806,Construcción de trampolines,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3758807,Cinta con motor axial,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3758809,Hierro de golf multimaterial,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3758811,Entrenamiento de tiro a canasta,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3793695,Vibración en bicicleta,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3801784,Resistencia graduable portátil,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3817830,Banda giratoria para ejercicio,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3817831,Fijación para telemark,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3829378,Bota para esquí,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3829725,Frenado de máquina de ejercicio,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3829727,Equipo de levantamiento de pesas,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3843575,Estructura de amortiguación deportiva,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3843579,Moldeo de la mediasuela,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3843859,Entrenamiento muscular móvil,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3843861,Balón deportivo inflable,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3849675,Velocidad dinámica de cinta,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3849676,Blanco flexible de práctica,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3856366,Gimnasia y rehabilitación,2018,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
+ep3856367,Entrenador combinado,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3856369,Base para béisbol,2018,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+ep3890547,Protección de los dedos,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+ep3890845,Estructura de escalada,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3890846,Accionamiento auxiliar de entrenamiento,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3890849,Almohadilla de boxeo,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm29900183,Calzado maximalista antes y después de cinco kilómetros,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm29407353,Cinemática escapular en tenistas profesionales en silla,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm28530452,Propulsión y aceleración en rugby adaptado de élite,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm29614465,Función de cada pierna al correr con amputación transtibial,2018,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm29595083,Superficie y lesiones en rugby profesional británico,2018,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
+pm28944649,Respuesta neuromuscular en simulación de fútbol,2018,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 kipchoge159,Maratón en menos de dos horas (INEOS 1:59),2019,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+ep3908377,Sistema de aprendizaje de golf,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3908378,Bate para deportes de pelota,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3914362,Máquina motora de Akuis,2019,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
+ep3914363,Entrenamiento de pedaleo interactivo,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3914364,Práctica de voleibol,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+ep3927439,Dispositivos de resistencia variable,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm29035615,Movilidad en baloncesto en silla de ruedas,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm30949064,Edad y marcas en carreras en silla de ruedas,2019,Equipamiento y calzado,Carga externa,Rendimiento y entrenamiento,Competición
+pm31751434,Movimiento activo del tronco en baloncesto adaptado,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm30638718,Equilibrio dinámico con prótesis de carrera,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm30770198,Rigidez vertical al saltar sobre una pierna con prótesis,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm30674461,Momentos articulares en velocistas con amputación transfemoral,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm33344940,Alineación protésica y rigidez total de la pierna,2019,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm30922172,Composición del césped artificial y tracción rotacional,2019,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+pm30860407,Respuesta a esprints repetidos según la superficie,2019,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+pm30787077,Fractura por estrés del quinto metatarsiano en césped artificial,2019,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 wa2020,Reglas de calzado de World Athletics,2020,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Campo y entrenamiento
+pm33027311,Calzado y actividad muscular al correr,2020,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm32575915,Registro portátil de movilidad en tres deportes en silla,2020,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm32963126,Potencia y velocidad en deportistas brasileños en silla,2020,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm32019938,Modelo de prótesis y velocidad máxima,2020,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm33091790,Actividad muscular con prótesis de carrera,2020,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm32339944,Tasa de carga en corredores con amputación transfemoral,2020,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm31447244,"Diseño de calzado, superficie y lesiones del pie",2020,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
+pm33321869,Rigidez del césped artificial y rendimiento,2020,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+pm32728088,Temperatura del césped artificial y rendimiento,2020,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+pm34284352,Rigidez articular con calzado minimalista y maximalista,2021,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm34574713,Fuerza de reacción con zapatos biónicos y neutros,2021,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm31354108,Cinética de carreras en silla por acelerometría,2021,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm30480477,Posición de inerciales para detectar contactos en carreras en silla,2021,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm33883664,Certificación del césped y daño muscular,2021,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+pm32947636,Registro de sueño en jugadores de rugby en silla,2021,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 alrihla,Balón conectado Al Rihla,2022,Equipamiento y calzado,Juego y táctica,Competición y arbitraje,Competición
+pm35741339,Picos de impacto en corredores recreativos,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm35749460,Biomecánica de carrera con botas,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm36554352,Calzado plano y movimiento de cadera en corredores,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm35873211,Predicción de la cinemática de propulsión en rugby en silla,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm35162273,Baloncesto en silla en ambientes cálidos y templados,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm35721878,Tipo de silla y cinemática en rugby adaptado,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm31475876,Personalización de la silla de rugby,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm35706678,Configuración de la prótesis y biomecánica de carrera,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm35070345,Esprint con piernas biológicas y protésicas,2022,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
 smartinsole,Plantillas con sensores e IA,2023,Equipamiento y calzado,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm36900789,Codificación de partidos de tenis de mesa paralímpico,2023,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm37278319,Velocidad y propulsión de jugadores de rugby en silla,2023,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm37883399,Demanda física del partido en césped artificial,2023,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
 wa2024,Suela de 20 mm en pista (World Athletics),2024,Equipamiento y calzado,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm33792504,Asimetría biomecánica en el rugby en silla,2024,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm38598347,Modelo dinámico de elementos finitos de una prótesis de carrera,2024,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm39545615,Percepción del césped artificial en críquet,2024,Equipamiento y calzado,Implementos y materiales,Competición y arbitraje,Competición
+pm38133559,Superficie y síntomas de conmoción en fútbol americano juvenil,2024,Equipamiento y calzado,Salud y lesión,"Salud, prevención y retorno",Competición
 trionda,Balón conectado Trionda (Mundial 2026),2025,Equipamiento y calzado,Juego y táctica,Competición y arbitraje,Competición
 takeoffzone,Zona de batida de 40 cm (prueba de World Athletics),2025,Equipamiento y calzado,Marca y resultado,Competición y arbitraje,Competición
+pm41014294,"Espuma de trail, economía de carrera y percepción",2025,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
+pm40404916,Calzado avanzado y variables biomecánicas al correr,2025,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm39912113,Adaptación biomecánica al calzado sin desnivel,2025,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+doc7_40,Regla 2 del IFAB sobre calidad de los balones,2026,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Competición
+pm41389728,"Placa de carbono, fatiga y biomecánica de pierna",2026,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Laboratorio
+pm42224084,Economía de carrera con zapatillas avanzadas de trail,2026,Equipamiento y calzado,Implementos y materiales,Rendimiento y entrenamiento,Uso masivo
 galeno,Galeno: ejercicio con pelota pequeña,170,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 lavoisier,La respiración como combustión (Lavoisier),1777,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 galvani,Electricidad animal (Galvani),1791,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
@@ -164,61 +594,202 @@ viault1889,Viault en Morococha (4540 m),1889,Fisiología,Carga interna y fisiolo
 vergara1890,Vergara Lope: fisiología de la altura en México,1890,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 rivarocci,Esfigmomanómetro de Riva-Rocci,1896,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
 einthoven,Electrocardiógrafo (Einthoven),1903,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm20763003,Albuminuria funcional en deportistas,1907,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 douglas,Bolsa de Douglas,1911,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm20765482,Análisis de orina de corredores de maratón,1911,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 haldane,Analizador de gases de Haldane,1912,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
 krogh,Cicloergómetro (Krogh),1913,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm16586590,Entrenamiento deportivo y metabolismo basal,1915,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm20769205,Presión arterial de esfuerzo como prueba de eficiencia cardíaca,1918,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 hill,Concepto de VO2máx (Hill y Lupton),1923,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 barcroft1923,Expedición de Barcroft a Cerro de Pasco,1923,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
+pm16693717,Ventilación al ejercitarse con aire enriquecido en oxígeno,1926,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 harvardfatigue,Harvard Fatigue Laboratory,1927,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
 oroya1927,Expedición peruana a La Oroya (Monge y Hurtado),1927,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
+pm16743923,Lípidos sanguíneos y ejercicio,1927,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 monge1928,La enfermedad de los Andes (Carlos Monge Medrano),1928,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 hurtado1928,"Tórax, capacidad vital y metabolismo en la altura (Hurtado)",1928,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 adrianbronk,Electrodo de aguja concéntrico (Adrian y Bronk),1929,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm16994014,Capacidad de transporte de oxígeno en sangre tras ejercicio,1929,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 cervelli1931,Respuesta cardiovascular al esfuerzo en la altura (Cervelli),1931,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 iba1934,Instituto de Biología Andina (San Marcos),1934,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
+pm16694261,Factores que modifican la glucemia con ejercicio en diabetes,1934,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm16694344,"Postura, ejercicio y cambios circulatorios",1935,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm16694479,Glucemia durante ejercicio muscular,1937,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm16695312,"Presión venosa central, volemia y ejercicio",1946,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm21000737,Gradiente de oxígeno alveoloarterial en reposo y esfuerzo,1946,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm21013047,Pulso al subir escalones de distinta altura,1946,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm20252836,"Tiempo de apnea según altitud, oxígeno y ejercicio",1947,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm18911905,Lactato y deuda de oxígeno tras trabajo exhaustivo,1948,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm18882197,Reflejos articulares y regulación de la respiración en esfuerzo,1948,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm18117578,Lactato y piruvato tras ejercicio en diabetes,1949,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm15395021,Flujo sanguíneo de la pantorrilla durante ejercicio rítmico,1949,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm18149038,Flujo renal en ejercicio con estrés térmico,1949,Fisiología,Recuperación y bienestar,Investigación y método,Laboratorio
+pm17777136,Recuento de plaquetas tras ejercicio intenso breve,1949,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm14776724,Consumo de oxígeno y medida de fatiga durante la recuperación,1950,Fisiología,Recuperación y bienestar,Investigación y método,Laboratorio
 karvonen,Frecuencia cardíaca de reserva (Karvonen),1957,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm13485362,Frecuencia cardíaca durante el ejercicio,1957,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm13639244,Curva de respuesta del gasto cardíaco al esfuerzo,1959,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 holter,Monitor Holter,1961,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 iia1961,Instituto de Investigaciones de la Altura (UPCH),1961,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 basmajian,Muscles Alive (Basmajian),1962,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 wasserman64,Umbral anaeróbico (Wasserman),1964,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 hurtado1964,"El hombre residente en la altura (Hurtado, Handbook of Physiology)",1964,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
+pm5864465,Actividad de brazo y hombro al caminar con párkinson,1965,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm6047957,Consumo máximo de oxígeno en deportistas,1967,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 mexico1968alt,México 1968: la altitud como laboratorio,1968,Fisiología,Carga interna y fisiología,Competición y arbitraje,Competición
+pm5664082,Electromiografía y filmación de la pierna y el pie al caminar,1968,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm4886342,Gasto cardíaco sistémico en ejercicio con comunicación interauricular,1969,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 borg,Escala de esfuerzo percibido (Borg),1970,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm5428895,Volumen sistólico estimado a partir de hemoglobina y pulso,1970,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm5123680,Estimación gráfica del tiempo de recuperación del pulso,1971,Fisiología,Recuperación y bienestar,Investigación y método,Laboratorio
+pm5035570,Frecuencia de ejercicio y movimiento de la pared ventricular,1972,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 frisancho1973,"Capacidad aeróbica y adaptación durante el desarrollo (Frisancho, Velásquez y otros)",1973,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 aoyagi,Oximetría de pulso (Aoyagi),1974,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm1150556,Prueba de consumo máximo de oxígeno con los brazos,1975,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm1176406,Captación máxima de oxígeno a distintas velocidades en cinta,1975,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm1126887,Carga constante frente a intensidad regulada por pulso,1975,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm1150592,Relación entre oxígeno y pulso por postura y extremidad,1975,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm1179548,Activación muscular del muñón al caminar con prótesis,1975,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm1131337,Variación circadiana de la respuesta en bicicleta fija,1975,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm1226464,Consumo de oxígeno en reposo y ejercicio durante el embarazo,1975,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 mader,Umbral de lactato de 4 mmol/L,1976,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm956101,Combinaciones de ejercicio de brazos y piernas para medir el VO₂ máximo,1976,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm954073,Tiempo de eyección y pulso durante el esfuerzo,1976,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm765317,Gasto cardíaco por impedancia eléctrica en reposo y ejercicio,1976,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm813911,Presión arterial y respuesta cardíaca en angina de pecho,1976,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 jobsis,NIRS para oxigenación tisular (Jöbsis),1977,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm701123,Consumo de oxígeno al mantener una carga fija,1978,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm250113,Gasto cardíaco submáximo y tamaño corporal en Nueva Guinea,1978,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm27432503,Prescripción de ejercicio por frecuencia cardíaca o equivalentes metabólicos,1978,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm719998,Gasto cardíaco por reinhalación de dióxido de carbono,1978,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm679938,Gasto cardíaco en esfuerzo intenso por reinhalación de óxido nitroso,1978,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm484499,"Presión, frecuencia cardíaca y electrocardiografía en esfuerzo",1979,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm520711,Actividad muscular en la marcha infantil con y sin espasticidad,1979,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm7364607,Captación de oxígeno en tres modalidades de natación,1980,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm7274902,Electromiografía dinámica de marcha en distrofia de Duchenne,1980,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm7272130,Ecocardiografía y consumo de oxígeno en remeros,1981,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm7334869,Agrupamiento multivariante de patrones musculares de marcha,1981,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 polar,Pulsómetro inalámbrico (Polar Sport Tester PE 2000),1982,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Campo y entrenamiento
 conconi,Test de Conconi,1982,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 borgcr10,Escala CR10 de Borg,1982,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm7119953,Respuestas al ergómetro en población infantil,1982,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm6629602,Predicción de la capacidad aeróbica en escolares canadienses,1983,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm6826191,Velocidad de marcha y actividad muscular de la pantorrilla,1983,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm6483507,"Crecimiento, pulso y consumo de oxígeno en esfuerzo progresivo infantil",1984,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 bia,Bioimpedancia eléctrica,1985,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm4030564,Pulso y consumo de oxígeno infantil al iniciar el ejercicio,1985,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm4035628,Ventilación y consumo de oxígeno en tres tipos de ejercicio,1985,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3975279,Posición de carga y activación del glúteo medio,1985,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 vslope,Método V-slope,1986,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3698248,Cinética de oxígeno en adultos con cardiopatía congénita,1986,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3799879,"Electromiografía de pierna en trote, carrera y esprint",1986,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm3941176,Electromiografía en marcha idiopática de puntillas,1986,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm3710323,Prueba muscular manual y electromiografía dinámica del tobillo,1986,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 dxa,Densitometría DXA,1987,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm3667023,"Oxígeno, lactato y respuesta simpática durante esfuerzos prolongados",1987,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3104033,Captación máxima de oxígeno en adolescentes daneses,1987,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3253234,Umbrales y VO₂ máximo en patinadores japoneses de velocidad,1988,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3215869,Capacidad aeróbica a distintas altitudes y concentraciones de monóxido de carbono,1988,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3349978,Incremento de carga y consumo de oxígeno en cicloergómetro,1988,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3342789,Consumo máximo de oxígeno en trabajadores chilenos,1988,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm3215866,Cinética del oxígeno en neuropatía diabética,1988,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm23915844,Carga transportada y electromiografía de la marcha,1988,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm3384516,Eficacia de las fuerzas sobre el pedal,1988,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm36949589,Adaptación infantil de la prueba de Åstrand y Ryhming,1989,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm2759071,Consumo local de oxígeno en el antebrazo,1989,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm2795325,"Repetibilidad de registros cinemáticos, cinéticos y musculares de marcha",1989,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 gases,Analizador de gases portátil,1990,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm2343824,Presión arterial tras ejercicio en ergómetro de brazos,1990,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm1856417,Desoxigenación respiratoria en esfuerzo con insuficiencia cardíaca,1991,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm2055851,Eficiencia metabólica y de trabajo en nativos andinos,1991,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 kawakami93,Arquitectura muscular por ecografía,1993,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 bodpod,Pletismografía por desplazamiento de aire (BOD POD),1995,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm7556120,Cambios de oxigenación en esfuerzo incremental,1995,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm8926265,NIRS muscular frente a gases en sangre femoral,1996,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 deluca97,La EMG de superficie en biomecánica (De Luca),1997,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
 tmg,Tensiomiografía (TMG),1997,Fisiología,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
 lactatepro,Lactatómetro portátil,1998,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Campo y entrenamiento
 k4,Analizador de gases portátil (K4),1998,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm9766702,Desoxigenación del músculo esquelético durante el esfuerzo,1998,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 cgm,Monitor continuo de glucosa,1999,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm10650350,Edad y oxigenación muscular medida con luz infrarroja,1999,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm9931209,Gases femorales y espectroscopia muscular en ejercicio,1999,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm10453863,Prueba máxima en ergómetro con fibrosis quística,1999,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm10527319,Ejercicio de tronco superior en dos ergómetros,1999,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 seniam,Recomendaciones SENIAM de EMG de superficie,2000,Fisiología,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
+pm11350264,Registro simultáneo de oxigenación muscular y cerebral,2001,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm11682013,Respuesta ventilatoria y cardiovascular de andinos a nivel del mar,2001,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm12076348,Espectroscopia cuantitativa en ejercicio progresivo,2002,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm12385729,Sensibilidad ventilatoria a hipoxia durante ejercicio en población andina,2002,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm15328597,Evolución de la oxigenación muscular durante ejercicio dinámico,2004,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm15022366,Volumen pulmonar y fenotipos de ejercicio en quechuas peruanos,2004,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 hbmass,Masa de hemoglobina por reinhalación de CO,2005,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm16331143,Adaptación autonómica en maratón a 4220 metros,2005,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm17534783,Punto de deflexión cardíaca en remo y ergómetro,2007,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm18641718,Oxigenación tras daño muscular inducido por trabajo excéntrico,2008,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 abp,Pasaporte biológico del deportista,2009,Fisiología,Carga interna y fisiología,Competición y arbitraje,Competición
 wirelessemg,EMG inalámbrica con IMU integrada,2009,Fisiología,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
 ecgpatch,Parche ECG de varios días,2010,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Campo y entrenamiento
 myoton,Miotonometría (MyotonPRO),2010,Fisiología,"Fuerza, potencia y función neuromuscular",Rendimiento y entrenamiento,Laboratorio
 hdemg,EMG de alta densidad,2010,Fisiología,"Fuerza, potencia y función neuromuscular",Investigación y método,Laboratorio
+pm20210481,Cambios de oxigenación de brazos y piernas,2010,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm20110542,Índice de flujo con verde de indocianina y NIRS,2010,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm22098562,Prueba de campo de Carminatti en fútbol,2011,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
 nirs,Oxímetro muscular portátil (NIRS),2013,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Campo y entrenamiento
+pm23154991,Intensidad del ejercicio y evaluación mitocondrial no invasiva,2013,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm23085974,Fuerza y resistencia muscular en remoergómetro,2013,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 kubios,Kubios HRV,2014,Fisiología,Recuperación y bienestar,Rendimiento y entrenamiento,Laboratorio
+pm24743577,Cargas vertebrales al pedalear en ergómetro,2014,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm24845207,Prueba de Carminatti para aptitud aeróbica en jóvenes futbolistas,2014,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 polarppg,Pulso óptico en la muñeca (Polar A360),2015,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
 kiyamu2015,VO2pico de quechuas peruanos y adaptación del desarrollo,2015,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
+pm25353075,Potencia en ergómetro y pista en ciclistas adolescentes,2015,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm26038881,Prueba máxima de tres minutos en ergómetro de brazos,2015,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm28054143,Ergómetro económico compatible con resonancia magnética,2017,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm27176627,Ergómetro de manivela y tolerancia a la glucosa,2017,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm28533619,Ergómetro de sillín oscilante y dolor lumbar crónico,2017,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm27260247,Control del pulso en cicloergómetro por retroalimentación,2017,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm29158615,Umbral de lactato y carrera de cinco kilómetros en cinta,2017,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm28709659,Cargas de cadera y fuerzas de pedaleo,2017,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 ecgwatch,ECG en el reloj (Apple Watch Series 4),2018,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm29034529,Respuesta del flujo y del consumo muscular de oxígeno,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm29368457,Comparación de los monitores MOXY y PortaMon,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm28930862,Ergómetro para medir fatiga neuromuscular al terminar de pedalear,2018,Fisiología,Recuperación y bienestar,Investigación y método,Laboratorio
+pm29922179,Barorreflejo en esfuerzo incremental sobre bicicleta,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm30059543,Protocolo progresivo y determinación del umbral de lactato,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm29284165,Umbral de lactato en ejercicio de fuerza,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm29541332,Umbrales no invasivos frente al de lactato,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm29262307,Escala OMNI en ejercicio de fuerza con bandas elásticas,2018,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 appleheart,Apple Heart Study,2019,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm29961156,Saturación de hemoglobina en músculo esquelético por espectroscopia,2019,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm31712437,Capacidad aeróbica y gen EGLN1 en quechuas del Perú,2019,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm31419921,NIRS portátil en musculatura intercostal,2019,Fisiología,Carga interna y fisiología,Investigación y método,Campo y entrenamiento
+pm30136150,"Temperatura cutánea, oral y timpánica en ejercicio con calor",2019,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm31022005,Marcha progresiva para iniciar rehabilitación cardíaca,2019,Fisiología,Salud y lesión,"Salud, prevención y retorno",Laboratorio
 coretemp,Temperatura central no invasiva,2020,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm32234365,Saturación muscular por NIRS durante ejercicio y recuperación,2020,Fisiología,Recuperación y bienestar,Investigación y método,Laboratorio
+pm32850275,NIRS del vasto lateral en ciclismo incremental,2020,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm31960629,Predictores ópticos del rendimiento de resistencia ciclista,2020,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 gx2021,Parche de sudor Gx,2021,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Campo y entrenamiento
+pm34555237,Seguimiento del hematocrito con entrenamiento aeróbico en altura,2021,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm34286367,Cadencia elegida e historial de pedaleo,2021,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm30676393,Prueba cardiopulmonar interválica específica de taekwondo,2021,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm35112926,Consumo muscular de oxígeno y velocidad de desaturación,2022,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm35874520,Variación de la saturación tisular del músculo esquelético,2022,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm35649186,Ergómetro compacto para resonancia cardíaca en ejercicio,2022,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm35162854,Transferencia de parámetros entre cinta y cicloergómetro,2022,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm35389940,Ecuaciones de metabolismo basal en deportistas de alto nivel,2022,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm35101389,Capacidad de ejercicio y VO₂ pico después de un ictus,2022,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm36417198,Capacidad máxima de ejercicio en andinos con eritrocitosis,2023,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 stelo,Monitor continuo de glucosa sin receta (Dexcom Stelo),2024,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm39054175,NIRS para medir oxigenación en sentadilla,2024,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm38488104,Almacenamiento de aire para ejercicio con hipoxia,2024,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm37940111,Estimación del aporte anaeróbico en extensión de rodilla,2024,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 apphtn,Alertas de hipertensión en el reloj (Apple Watch),2025,Fisiología,Carga interna y fisiología,Rendimiento y entrenamiento,Laboratorio
+pm41065862,Oxigenación muscular y cerebral en ejercicio con fibromialgia,2026,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm43089082,Capacidad de entrenamiento aeróbico en ciclistas andinos,2026,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
+pm41790780,Comparación entre equipos en pruebas cardiopulmonares,2026,Fisiología,Carga interna y fisiología,Investigación y método,Laboratorio
 vitruvio,Hombre de Vitruvio (Leonardo da Vinci),1490,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 daguerre,Daguerrotipo,1839,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 muybridge,Caballo en movimiento (Muybridge),1878,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
@@ -239,6 +810,7 @@ steadicam,Steadicam,1975,Imagen y cinemática,Movimiento y técnica,Rendimiento 
 vicon,Primer sistema Vicon (Oxford),1979,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
 motionanalysis,Motion Analysis Corporation,1982,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
 grood,Sistema de coordenadas articulares (Grood y Suntay),1983,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm6632832,Movimiento de pierna durante la marcha por acelerometría multiaxial,1983,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 c3d,Formato C3D,1987,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
 qualisys,Qualisys,1989,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
 delp1990,Modelo musculoesquelético SIMM (Delp),1990,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
@@ -247,28 +819,121 @@ cappozzo,Calibración anatómica (CAST),1995,Imagen y cinemática,Movimiento y t
 highspeed,Cámaras digitales de alta velocidad,1997,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
 dartfish,Dartfish: análisis de video deportivo,1999,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
 gypsy,Exoesqueleto mecánico de captura (Gypsy),2000,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Campo y entrenamiento
+pm10855678,Lanzamiento de peso en silla de ruedas,2000,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 isb2002,"Estándar ISB de ejes articulares (tobillo, cadera, columna)",2002,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
+pm12021004,Parámetros de marcha por seguimiento ultrasónico,2002,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm12204448,RIVCAM para trastornos clínicos de la marcha,2002,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
 gopro,Cámara de acción GoPro,2004,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
+pm14754862,Mecanismos de lesión de tobillo en fútbol,2004,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm15388553,Incidentes y lesiones en fútbol profesional noruego,2004,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
 isb2005,"Estándar ISB (hombro, codo, muñeca y mano)",2005,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
+pm16260977,Deformación de colchonetas de aterrizaje en gimnasia,2005,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 anybody,AnyBody Modeling System,2006,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
+pm19124895,Métodos de tiempo y movimiento en deportes de campo,2006,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
 opensim,OpenSim (Delp et al.),2007,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 kinect,Cámara de profundidad (Kinect),2010,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Campo y entrenamiento
 skillspector,SkillSpector,2010,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
+ep2785424,Montaje para captura de movimiento,2011,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
+pm21719017,Captura sin marcadores en natación a crol,2011,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm21177107,Análisis de la marcha infantil en parálisis cerebral por video,2011,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 drone,Drones con cámara,2013,Imagen y cinemática,Juego y táctica,Rendimiento y entrenamiento,Laboratorio
 slowmophone,Cámara lenta en el celular,2013,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Laboratorio
+pm23287835,"Tiempo, movimiento y pulso en canotaje internacional",2013,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm26556423,Reproducibilidad del escaneo de columna al caminar,2014,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm25085672,Cinemática tridimensional de la marcha por planos,2014,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
 smpl,Modelo corporal SMPL,2015,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm25545816,Detección ultrasónica de hipocinesia de brazos al caminar,2015,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm26064181,Marcha de personas sanas sin marcadores en 2D,2015,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm28042857,Estimación de fuerzas y momentos a partir de captura inercial,2016,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm26700803,Reeducación postural y cinemática de marcha en párkinson,2016,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm27004664,Cinemática de columna mediante captura óptica mejorada,2016,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm27006067,Vigilancia de conmociones en fútbol australiano,2016,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
 openpose,OpenPose: pose sin marcadores,2017,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
 kinatrax,Biomecánica sin marcadores en béisbol,2017,Imagen y cinemática,Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
+pm28259613,Fluoroscopia biplanar del retropié,2017,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm29035582,Retroalimentación visual del aterrizaje en balonmano femenino,2017,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm28437781,Sentadilla unipodal y aterrizaje filmados en 2D,2017,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm27705057,Cuantificación del lanzamiento de béisbol por video,2017,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm28290730,Video de persecución por equipos en ciclismo de pista,2017,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 dlc,DeepLabCut,2018,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm29846101,Centro de gravedad durante la marcha sin marcadores,2018,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm29475751,Series temporales cinemáticas de captura sin marcadores,2018,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm30134527,Clasificación automática de alteraciones de marcha con video,2018,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm30005426,Repetibilidad del análisis bidimensional de carrera,2018,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm30598031,Análisis de carrera en campo mediante video 2D,2018,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm29466019,Roturas del cruzado anterior en fútbol americano profesional,2018,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm30398897,Eventos de conmoción registrados en partidos de la NFL,2018,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm29144568,Cinemática de situaciones de presión en fútbol femenino universitario,2018,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm30850178,Carrera subacuática con aprendizaje profundo en 2D,2019,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm31804559,Adaptación de la marcha con un sistema de video económico,2019,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm30006458,Mecanismos de lesión aguda del aductor largo en fútbol,2019,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm31470588,Patada mae geri en karatecas de distinto nivel,2019,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm31765345,Intensidad de eco en regiones musculares de deportistas,2019,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 blazepose,MediaPipe BlazePose,2020,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm33345042,Reconstrucción 3D multicámara con OpenPose,2020,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm33120074,Medición de bradicinesia mediante video bidimensional,2020,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm32062587,Cinemática de piernas en carrera sobre cinta con celular,2020,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm32035296,Cinemática inercial de rodilla a distintas velocidades de marcha,2020,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm33344007,Rotación de la parte superior del tronco al correr,2020,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm31429611,Detección aérea de nadadores en peligro en un triatlón,2020,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm32561515,Reconstrucción de lesiones del cruzado anterior en fútbol profesional masculino,2020,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm32849023,Prueba de video TacticUP para futbolistas,2020,Imagen y cinemática,Juego y táctica,Investigación y método,Laboratorio
 theia,Theia3D: captura comercial sin marcadores,2021,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Campo y entrenamiento
 needham2021,Exactitud de la pose sin marcadores (Needham),2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm34380101,Cinemática de marcha con y sin marcadores,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm33873117,Repetición de la captura de marcha sin marcadores,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm34679521,Clasificación remota de la marcha mediante video 2D,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm33891585,Estimación de la postura en video de marcha,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm33430161,Instrumento LiDAR bidimensional para marcha,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm33922801,Evaluación cualitativa y cuantitativa de carrera en video,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm32705424,Registro continuo en el plano sagital durante la carrera,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm34628196,Extracción de parámetros del Timed Up and Go sin marcadores,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm34833511,Carrera autónoma de drones con cámara OAK-D,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm34274559,Impactos de casco contra el suelo en video tridimensional,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm31223061,Saltos de esquí acuático en atletas de élite,2021,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm34391290,Cinemática 2D de aterrizajes tras fatiga en voleibol,2021,Imagen y cinemática,Recuperación y bienestar,Investigación y método,Laboratorio
 pose2sim,Pose2Sim,2022,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Campo y entrenamiento
+pm35749889,Vestimenta e interpretación clínica de la captura sin marcadores,2022,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm35367849,Agrupamiento de patrones de marcha tras un ictus,2022,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm34347608,Clasificación de marcha anómala mediante captura 3D,2022,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm34758661,Comparación de carrera en clínica y al aire libre mediante dron,2022,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm34876406,Patrones de lesión de isquiotibiales en fútbol masculino,2022,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm35720915,Análisis del partido de fútbol con aprendizaje profundo,2022,Imagen y cinemática,Juego y táctica,Investigación y método,Laboratorio
+pm36051979,Lesiones de pectoral mayor en fútbol australiano,2022,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm37171931,Seguimiento con video ruidoso y datos inerciales,2023,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm37430490,Concordancia de MotionMetrix con captura optoelectrónica,2023,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm37346233,Inclinación anterior del tronco al caminar en 2D,2023,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm37425116,Introducción del análisis 2D de carrera en fisioterapia,2023,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm37744429,"Marcado manual, estimación 2D y referencia 3D en marcha",2023,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm37648758,Aprendizaje por refuerzo en carreras de drones,2023,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 cronin2024,OpenPose en salto largo de competencia,2024,Imagen y cinemática,Movimiento y técnica,Investigación y método,Competición
+pm38905926,Cinemática de la extremidad inferior con OpenCap,2024,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm38461742,Estimación de fuerzas de reacción en saltos mediante OpenCap,2024,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm38927784,Clasificación postural con OpenPose y máquinas de vectores de soporte,2024,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm38510055,Cuantificación de ejercicios con estimación 3D desde una cámara,2024,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm38663111,Repetibilidad de métricas de marcha en pacientes de rodilla,2024,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm39138206,Datos de transición entre sedestación y marcha,2024,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm38360820,Video portátil de marcha para usuarios de prótesis,2024,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm38684328,Patrones de lesión del cruzado anterior en fútbol profesional femenino,2024,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Laboratorio
+pm39651113,Salto vertical de jugadores de fútbol americano de élite,2024,Imagen y cinemática,Juego y táctica,Investigación y método,Laboratorio
 sportsvlm,Modelos de visión y lenguaje para video deportivo,2025,Imagen y cinemática,Movimiento y técnica,Rendimiento y entrenamiento,Campo y entrenamiento
 wapv2025,Biomecánica sin marcadores en el Mundial de Tokio 2025,2025,Imagen y cinemática,Movimiento y técnica,Investigación y método,Competición
+pm41046587,Marcha patológica simulada con una sola cámara,2025,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm41323870,Compensaciones de la marcha en artrosis con celular,2025,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm40311466,OpenCap frente a captura con marcadores en cinemática y cinética,2025,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm39862716,Cinemática de pierna por celular en pacientes de rodilla,2025,Imagen y cinemática,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm41075586,Marcha sin marcadores en personas con párkinson,2025,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm39841651,Análisis de marcha con captura sin marcadores e IA,2025,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm39292381,Identificación del talón con aprendizaje profundo,2025,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm40923438,Esguinces de tobillo en futbolistas de élite,2025,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 bissas2026,Validación del mocap sin marcadores en garrocha de competencia,2026,Imagen y cinemática,Movimiento y técnica,Investigación y método,Competición
 fpvdrone,Drones FPV en la transmisión olímpica,2026,Imagen y cinemática,Movimiento y técnica,Espectáculo y medios,Competición
+pm41138605,Registro del tronco y extremidades al aterrizar con OpenCap,2026,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm41418503,Movimiento articular y muscular al correr sin marcadores,2026,Imagen y cinemática,Movimiento y técnica,Investigación y método,Campo y entrenamiento
+pm42884429,Ángulos articulares de marcha en entornos no controlados,2026,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm42548861,Concordancia de evaluadores con video 2D accesible,2026,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm42769068,Codiseño de drones para corredores recreativos,2026,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
+pm42039040,Fútbol con drones en educación física,2026,Imagen y cinemática,Movimiento y técnica,Investigación y método,Laboratorio
 rieussec,Cronógrafo para carreras de caballos (Rieussec),1821,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 stockholm1912,Cronometraje eléctrico en Estocolmo 1912,1912,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 heuer1916,Cronógrafo de centésimas (Heuer Mikrograph),1916,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
@@ -290,29 +955,110 @@ gps,GPS civil de precisión,2000,"Tracking, tiempo y arbitraje",Carga externa,Re
 hawkeye,Hawk-Eye,2001,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 tmo,Árbitro de video en rugby (TMO),2001,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 trackman,TrackMan: radar Doppler,2003,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+ep1646432,Cronómetro de recorridos,2003,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 hawkchallenge,Desafío con Hawk-Eye en tenis,2006,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 pitchfx,PITCHf/x,2006,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+ep1984082,Contacto con el balón,2006,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm16686548,Técnicas de salida y tiempo en diez metros,2006,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 drs,Revisión de decisiones en críquet (DRS),2008,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm18978613,Cronometraje manual frente al electrónico en velocidad,2008,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm20859825,Distancia recorrida en deportes colectivos de campo,2010,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm20861523,Distancia en patrones de carrera específicos de equipo,2010,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm19589726,Datos GPS en directo y después del partido,2010,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm21266730,GPS de 1 y 5 Hz en carreras multidireccionales de fútbol,2010,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 glonass,GLONASS con cobertura global,2011,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm21364480,Aplicación de fuerza y rendimiento de esprint,2011,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm22004326,GPS y puertas de cronometraje en mediciones repetidas,2011,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm22163725,Posicionamiento local en deportes de juego,2011,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 lps,Posicionamiento local por radio (LPS/UWB),2012,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 glt2012,La IFAB aprueba la tecnología de línea de gol,2012,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+ep2925418,Aviso de saque en la red de tenis,2012,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm22310508,Demandas de movimiento de equipo con GPS de 5 Hz,2012,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm22233794,Esprint corto en cinta sin motor,2012,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 sportvu,SportVU en todas las arenas de la NBA,2013,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+ep3180096,Distancia de tiro libre,2014,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm24733158,Cambios rápidos de dirección y error de distancia GPS,2014,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm24531428,Cronometraje de haz simple frente a doble haz,2014,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 epts2015,La IFAB permite el seguimiento electrónico en partidos (EPTS),2015,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm25706295,Amplitud y coordinación en velocidad paralímpica,2015,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm26171606,Datos de juego para evaluar el rendimiento en la NBA,2015,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm26351846,Inferencia de habilidades mediante trayectorias en baloncesto,2015,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 galileo,Galileo inicia servicios,2016,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 scott2016,Validez de los GPS deportivos,2016,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm27428530,Saltos unilaterales y tiempo en veinte metros,2016,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 secondspectrum,Second Spectrum (NBA),2017,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 eptsqp,Programa de calidad FIFA para EPTS,2017,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+ep3664902,Fases de carrera en cinta,2017,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm27806673,Mecánica del esprint con aplicación de iPhone,2017,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm27736256,Velocidad máxima en rugby con GPS de 10 Hz y fotocélulas,2017,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
 var,VAR en el Mundial 2018,2018,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+ep3856370,Detección de eventos con balón,2018,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm29466098,Comparación de GPS y navegación multisatélite,2018,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm28872370,Respuesta neuromuscular en sesiones de fútbol monitorizadas con GPS,2018,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm30052603,Distancia recorrida con STATSports Viper,2018,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm30298015,Variación entre STATSports Apex de 10 y 18 Hz,2018,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm30356794,Exactitud del seguimiento en pruebas de resistencia,2018,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm29420620,GPS y posicionamiento local en mecánica del esprint,2018,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm29809060,Corrección de errores de fotocélulas en esprint,2018,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm29420555,Rastreo de jugadores basado en acelerómetros,2018,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm30036364,Evaluación en campo de sistemas electrónicos EPTS,2018,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm29904024,Seguimiento en baloncesto bajo techo por Bluetooth,2018,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm28488823,Repetibilidad del videoseguimiento SICS,2018,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm30025419,Prueba RSA-RANDOM en fútbol juvenil,2018,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 jss,Apoyo al juzgamiento en gimnasia (Fujitsu–FIG),2019,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm30917610,Mecánica de carrera con sistema inercial y GPS integrado,2019,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm30899142,Receptor GNSS económico de 50 Hz para carrera,2019,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm30563764,Dos dispositivos GPS en un protocolo de carrera de equipo,2019,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm31523303,Velocidad media variable de carrera con GPS de 10 Hz,2019,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm29733299,Perfiles de actividad con localizadores de 15 Hz,2019,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm31150503,Seguimiento del esprint en fútbol mediante GPS,2019,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm30922175,Posición por satélite frente a banda ultraancha,2019,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm30640300,Impulso inicial sobre el aro en esprint en silla,2019,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm30551921,Posición del sensor y variables de seguimiento individual,2019,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 hawkeyemlb,Hawk-Eye en Statcast (MLB),2020,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 wavelight,Luces de ritmo Wavelight,2020,"Tracking, tiempo y arbitraje",Marca y resultado,Rendimiento y entrenamiento,Competición
+pm32183482,Comparación de dos GPS de 18 Hz para análisis temporal,2020,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm33105356,Distancia y velocidad en trayectos rectilíneos por GPS,2020,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm32148634,Velocidad máxima de esprint mediante GPS,2020,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm31623521,Flexión de cadera con IMU como indicador de esprint,2020,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm32155220,Seguimiento óptico TRACAB en fútbol,2020,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm31855927,Desplazamiento en competición mediante posicionamiento local,2020,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm31607228,Prueba de esprint curvo para futbolistas,2020,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm34535734,Integración de video y GPS para cuantificar aceleraciones y frenadas,2021,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm33707995,GPS económico en desplazamientos de fútbol,2021,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm34168690,Sensor inercial en el pie frente al GPS en fútbol,2021,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm33672459,Localización simultánea de jugadores y balón,2021,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm34524184,Datos de posición en prevención de lesiones de fútbol americano,2021,"Tracking, tiempo y arbitraje",Salud y lesión,"Salud, prevención y retorno",Competición
+pm34257856,Seguimiento del movimiento del pie con internet de las cosas,2021,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm30694965,Prueba de esprints repetidos en futbolistas juveniles,2021,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 russomanno2022,Seguimiento de jugadores con un dron,2022,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Campo y entrenamiento
+doc7_6,GPS de doble frecuencia del Apple Watch Ultra,2022,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm35271035,Consistencia entre GNSS de 10 Hz en esprint rectilíneo,2022,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm35151419,Perfil de velocidad máxima en cien metros masculinos,2022,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm35939497,Congestión espacial del juego en fútbol australiano,2022,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm35283770,Carga externa mediante localización de deportistas universitarios,2022,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm35458995,Carga externa en balonmano playa por posicionamiento local,2022,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm36175432,Predicción del estado del juego con datos espaciales en fútbol,2022,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm37916076,Distancias en deportes colectivos con Polar M400,2023,"Tracking, tiempo y arbitraje",Carga externa,Rendimiento y entrenamiento,Competición
+pm37559768,Consistencia del esprint en cinta no motorizada,2023,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm38156067,Prueba de crol semiatado en adolescentes,2023,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm35797088,Seguimiento de jugadores y cambios de respuesta interna,2023,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm36991890,Sistema ZXY Arena en fútbol,2023,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 omega2024,Visión por computador de OMEGA (París 2024),2024,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 scanovision,Foto-finish de 40 000 imágenes por segundo (Omega),2024,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm38753297,Predicción de lesiones en futbolistas de élite con GPS,2024,"Tracking, tiempo y arbitraje",Salud y lesión,"Salud, prevención y retorno",Competición
+pm38319597,Esprint de ciclismo en modo isolineal,2024,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm39409234,Perfil aceleración-velocidad derivado del seguimiento,2024,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 refcam,Cámaras corporales de árbitros (Mundial de Clubes 2025),2025,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 elc2025,Cantado electrónico de líneas en todo el circuito ATP,2025,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm41141556,Reconstrucción de trayectorias a partir de emisiones de fútbol,2025,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+pm41024040,Sistema económico de seguimiento de equipos,2025,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 abs2026,Sistema de desafío ABS en la MLB,2026,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
 avatars,Avatares 3D con IA y fuera de juego semiautomático avanzado,2026,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+doc7_41,Regla 4 del IFAB sobre EPTS,2026,"Tracking, tiempo y arbitraje",Juego y táctica,Rendimiento y entrenamiento,Competición
+doc7_42,Protocolo de comunicación del VAR,2026,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+doc7_43,Regla 1 del IFAB sobre la línea de gol,2026,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
+pm41139316,Mediciones de esprint por radar en deportistas de campo,2026,"Tracking, tiempo y arbitraje",Marca y resultado,Competición y arbitraje,Competición
 leonardo,Bocetos de podómetro (Leonardo da Vinci),1500,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 perrelet,Podómetro mecánico,1780,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 foucault,Giroscopio (Foucault),1852,Wearables e inerciales,Carga externa,Investigación y método,Campo y entrenamiento
@@ -322,7 +1068,10 @@ adxl,Acelerómetro MEMS en chip (ADXL50),1991,Wearables e inerciales,Carga exter
 memsgyro,Giroscopio MEMS,1991,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
 csa7164,Acelerómetro de investigación (ActiGraph 7164),1995,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 freedson,Puntos de corte de acelerometría (Freedson),1998,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm10378921,Calibración del acelerómetro Tritrac,1999,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm10505379,Acelerometría contrastada con observación en video,1999,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 aminian2002,Marcha con giroscopios (Aminian),2002,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm12395870,Cuestionario de marcha en estudios poblacionales japoneses,2002,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 gypsygyro,Gypsy Gyro: primer traje de captura inercial,2004,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
 nikeipod,Nike+iPod Sport Kit,2006,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 xsens,Traje inercial Moven / MVN (Xsens),2007,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
@@ -330,25 +1079,114 @@ iphone,Smartphone con acelerómetro,2007,Wearables e inerciales,Carga externa,Ac
 troiano,Actividad física medida con acelerómetro (NHANES),2008,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 fitbit,Pulsera de actividad (Fitbit),2009,Wearables e inerciales,Recuperación y bienestar,Actividad física de la población,Uso masivo
 gt3x,ActiGraph GT3X,2009,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm19276853,Podómetro Omron HJ-112 en marcha sobre cinta,2009,Wearables e inerciales,Carga externa,Actividad física de la población,Laboratorio
 opal,Sensores APDM Opal,2010,Wearables e inerciales,Salud y lesión,"Salud, prevención y retorno",Campo y entrenamiento
+pm19850518,Simetría de carrera con un único sensor,2010,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
 jawbone,Jawbone UP,2011,Wearables e inerciales,Recuperación y bienestar,Actividad física de la población,Uso masivo
+pm28829707,Actividad moderada y vigorosa por podómetro y acelerómetro,2011,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm21703004,Viabilidad de acelerómetros en niños pequeños,2011,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm21636815,Reconocimiento de actividades mediante acelerómetros en ambos tobillos,2011,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm21807521,Velocidad de carrera con sensor inercial ambulatorio,2011,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
 ggir,Acelerometría cruda de muñeca (van Hees),2013,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 awinda,Xsens MTw Awinda,2013,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm23668759,Podómetro SC-StepMX en cinta,2013,Wearables e inerciales,Carga externa,Actividad física de la población,Laboratorio
+pm24102811,Registro de actividad con ActiGraph GT3X,2013,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm23512533,Acelerómetro TracmorD en preescolares,2013,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 healthkit,Apple HealthKit,2014,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 zwift,Zwift,2014,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 peloton,Peloton,2014,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+ep3131426,Ajustador de cordones con datos,2014,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+ep3154648,Sensor extraíble en un implemento,2014,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
 oura,Anillo Oura,2015,Wearables e inerciales,Recuperación y bienestar,Actividad física de la población,Uso masivo
 whoopstrap,Banda WHOOP,2015,Wearables e inerciales,Recuperación y bienestar,Actividad física de la población,Uso masivo
+pm26288333,Sensores de tobillo para actividad en adolescentes,2015,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm25881662,Seguimiento con Android frente a ActiGraph,2015,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm25196466,"Picos de aceleración de tronco al caminar, trotar y correr",2015,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 pokemongo,Pokémon GO,2016,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_1,Apple Watch Series 2 en piscina,2016,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm27600404,Registro infantil en laboratorio y comunidad,2016,Wearables e inerciales,Carga externa,Actividad física de la población,Laboratorio
+pm27608684,Concordancia entre acelerometría y cuestionario mundial de actividad,2016,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm26256752,Biomecánica del salto vertical mediante sensor inercial,2016,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm26677827,PARTwear frente al sistema óptico Optojump,2016,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm26905972,Fitbit a velocidades y cadencias de rehabilitación,2016,Wearables e inerciales,Salud y lesión,"Salud, prevención y retorno",Uso masivo
 ukbiobank,Acelerometría en UK Biobank,2017,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 movesense,Movesense,2017,Wearables e inerciales,Carga interna y fisiología,Rendimiento y entrenamiento,Campo y entrenamiento
 polarh10,Banda de pecho Polar H10,2017,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
+doc7_2,Altímetro del Apple Watch Series 3,2017,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm28088206,"Comparación de acelerómetro, podómetro y cuestionario",2017,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm28352243,Dinámica de la natación registrada con inerciales,2017,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm28841142,Aceleración de carrera con una IMU de alta frecuencia,2017,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm28538708,Frecuencia cardíaca y gasto energético desde la muñeca,2017,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
+pm29058222,Variabilidad cardíaca con Garmin 920 XT,2017,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm29055881,Registro cotidiano de pulso con Fitbit Charge HR,2017,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
+pm28675070,Pulso con Garmin Forerunner 225 a distintas intensidades de marcha,2017,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
+pm28420602,Registro de actividad con Fitbit One en hombres con cáncer de próstata,2017,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_14,Ritmo de carrera con watchOS 5,2018,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm29555136,Acelerómetro en cadera y muñeca frente a polisomnografía,2018,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm30019086,Acelerometría triaxial y diario de actividad en mayores,2018,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm29369742,Predicción de intensidad con sensor de muñeca en muestras externas,2018,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm29946263,Parámetros temporales de carrera con sensor en el pie,2018,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm28685862,Mecánica del esprint por inerciales en laboratorio,2018,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm30025420,Detección y cuantificación inercial de saltos,2018,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm29906659,Movimiento del retropié al correr con IMU,2018,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm29942628,Pulso y energía con dispositivos comerciales,2018,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
+pm30198806,Fitbit Zip y Flex en actividad cotidiana durante el embarazo,2018,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm31758766,Ejercicio moderado registrado por Apple Watch,2018,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 bluetrident,IMU de alto rango para impactos,2019,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm31749982,Intensidad de actividad con acelerometría triaxial en adultos,2019,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm31206785,Medición de actividad libre en preescolares,2019,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm30940079,Detección algorítmica del tiempo sin portar el acelerómetro,2019,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm31181688,Diseño de la IMU y métricas de zancada,2019,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm31480457,Longitud de paso y zancada en aceleración máxima,2019,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm30724739,Reconocimiento de actividad con Samsung Gear S,2019,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm31107835,Aptitud cardiorrespiratoria con Fitbit frente a VO₂ máximo,2019,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm31443347,Gasto energético y VO₂ máximo desde la muñeca,2019,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm31219048,Fitbit Charge 2 y Garmin vívosmart HR+ en adultos mayores,2019,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm30304974,Comparación de Garmin Vívofit 1 y 3 en actividad escolar,2019,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm31579026,Pulso en laboratorio y vida diaria con monitores de actividad,2019,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Laboratorio
 who2020,Directrices de la OMS sobre actividad física 2020,2020,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_3,Sensor de oxígeno del Apple Watch Series 6,2020,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
+doc7_15,Registro de danza en watchOS 7,2020,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm32117943,Corrección de deriva en la orientación del pie,2020,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm31985715,Carga neuromuscular al correr con WIMU PRO,2020,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm32176933,Gasto calórico con reloj para usuarios de silla de ruedas,2020,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm30978125,Monitores de muñeca en usuarios de prótesis de pierna,2020,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 googlefitbit,Google compra Fitbit,2021,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_5,Registro de ciclismo con Series 7,2021,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_16,Taichí y pilates en watchOS 8,2021,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
+pm34479692,Intensidad de actividad a partir de conteos de activPAL,2021,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm32922459,Predicción de sedentarismo y actividad por acelerometría infantil,2021,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm34770566,Patrones específicos de carrera en fútbol,2021,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm34021091,Monitorización de natación con sensor en la cabeza,2021,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm34640882,Comparación cinemática paso a paso de IMU y sistema 3D,2021,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm34640680,Saturación periférica con Garmin Fēnix 5X Plus en altura,2021,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm32633688,Oximetría de muñeca en hipoxia normobárica,2021,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 paluch2022,Pasos diarios y mortalidad,2022,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_7,Técnica de carrera con watchOS 9,2022,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_50,Google Pixel Watch y Fitbit,2022,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm36016005,Golpeo del balón con sensor inercial,2022,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm35969609,Cuestionario de Baecke frente a acelerometría,2022,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm36582839,Cinemática inercial según el apoyo del pie al correr,2022,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm35808307,Detección de contacto inicial y final en campo,2022,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
+pm34996032,Conteo de pasos en mayores mediante Garmin Vivofit 4,2022,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm34719329,Monitorización con Fitbit en enfermedades musculares progresivas,2022,Wearables e inerciales,Salud y lesión,"Salud, prevención y retorno",Uso masivo
+pm36081752,Intensidad de ejercicio estimada desde la muñeca,2022,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm34369283,Conteo de pasos en fibrosis quística con activPAL y Fitbit Charge 2,2022,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 whoopcoach,WHOOP Coach (GPT-4),2023,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_11,Seguimiento de apnea con Apple Watch Ultra 2,2023,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_49,Sensor cardíaco multiled de Pixel Watch 2,2023,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
+pm37425358,Potencia horizontal de carrera estimada desde el pie,2023,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm37733423,Cinemática de corredores sin apoyo inicial de talón,2023,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm37559759,Predicción de la pronación del pie al correr,2023,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm34957939,Registro de pulso y energía con Apple Watch 6 y Polar,2023,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
 smartring,Anillos inteligentes con resúmenes por IA,2024,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_12,Profundidad y temperatura en Series 10,2024,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+doc7_48,Análisis de carrera de Pixel Watch 3,2024,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
+pm34320904,Medición de ángulos con inerciales en natación,2024,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm37884006,Registro de carrera con inerciales torácicos,2024,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm38339587,Ángulos articulares con Xsens en carrera de campo,2024,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Campo y entrenamiento
 garminai,Garmin Connect+ con Active Intelligence,2025,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo
 airpods3,Auriculares con frecuencia cardíaca (AirPods Pro 3),2025,Wearables e inerciales,Carga interna y fisiología,Actividad física de la población,Uso masivo
 tdkjavelin,Jabalina con sensores (TDK y World Athletics),2025,Wearables e inerciales,Implementos y materiales,Espectáculo y medios,Competición
+pm39799726,Variabilidad de la marcha en carrera por inerciales,2025,Wearables e inerciales,Carga externa,Rendimiento y entrenamiento,Laboratorio
+pm40373042,Estimación de VO₂ máximo con Apple Watch,2025,Wearables e inerciales,Carga externa,Actividad física de la población,Uso masivo

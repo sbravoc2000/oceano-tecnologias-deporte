@@ -1,12 +1,101 @@
 # Océano de tecnologías del deporte
 
-Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el arco y la sandalia griega hasta 2026. Cada área del deporte es una medusa cuyos tentáculos bajan hasta sus orígenes. En el centro, la inteligencia artificial, las señales y la matemática, y la electrónica y el cómputo forman un **núcleo en triple hélice**. Los pulpos se ordenan por altura: los **pulpos dorados de innovación** en la profundidad, el **pulpo de la frontera** en la cima, el **pulpo autómata** encima (analiza en permanencia y crea nodos superiores, siempre con IA) y el **pulpo con consigna** más arriba (inventa según la misión que le des). Todo lo que inventan queda registrado con un código y una ficha.
+**Versión 8.1.0** · Sergio David Bravo Cucci · Laboratorio de Ciencias del Movimiento, UPC, Lima
 
-**Ver el océano:** https://sbravoc2000.github.io/oceano-tecnologias-deporte/
+Este atlas reúne **1 570 tecnologías, 150 documentos de evidencia, 22 convergencias y 2 069 conexiones**. La profundidad representa el tiempo. Cada medusa es un área del deporte y cada tentáculo reúne un linaje.
 
-![Vista general del océano](capturas/vista-general.png)
+Abre `index.html` en un navegador moderno. La aplicación incluye sus datos, modelos, tipografías e ilustraciones. Puedes empezar sin cuenta, servidor ni conexión. Visitar una publicación externa o usar la integración opcional con Claude sí requiere acceso a internet.
 
-![Tour del delfín en la parada de Leonardo da Vinci](capturas/tour-delfin.png)
+![Océano y fauna visible en el mapa](capturas/81-oceano.png)
+
+## Qué probar primero en 8.1
+
+- **Kinovea.** En la portada elige **Explorar libremente** con la vista **Océano**. Toca el pulpo dorado Kinovea de la izquierda. También puedes pulsar el cuerpo o la etiqueta en las capas 3 y 4. Abre **Ver Kinovea por dentro** y despliega **Medir en mi imagen o vídeo**. El enlace directo a la ficha termina en `#lab=comprender&id=kinovea`.
+- **Plataforma.** Entra en **Laboratorio** y elige **Desmontar la plataforma de fuerzas**. Prueba girar, separar las piezas y mover la carga. La demostración proyecta una geometría de cuatro apoyos y una fuerza estática de 700 N. El porcentaje del centro de presión se refiere a la semidistancia entre apoyos. Los movimientos y cifras ilustran el principio mecánico. Para ver la ficha directamente usa `#lab=comprender&id=kistler`.
+- **Inventar.** En una sesión nueva, pulsa **Inventar con el pulpo**. El caso de los futbolistas juveniles aparece listo para editar. Pulsa **Generar tres alternativas** y abre cada etapa. **Validar** da acceso al tiburón. **Expediente imprimible** exporta el diseño y **JSON** permite volver a abrir el proyecto. Las propuestas y los niveles TRL son hipótesis sujetas a verificación.
+- **Oportunidades.** En el océano pulsa **Oportunidades** y elige una de las seis zonas de la fosa abisal. Cada zona explica qué registros se contaron y ofrece una pregunta que puedes llevar a **Inventar**. El laboratorio también ofrece el acceso **Seis oportunidades**. Los resultados describen esta colección.
+- **Nadar.** Pulsa **Nadar** y usa los botones en pantalla o W/S para avanzar y retroceder, A/D para girar y Q/E para cambiar la profundidad. Vuelve a la superficie con el control correspondiente. El altavoz activa el sonido opcional. En móvil pulsa **Más fauna** para recorrer las parejas.
+- **Detalle progresivo.** En la capa 4 se muestran los hitos y un registro representativo por área, rama y década. Al acercarse se recuperan los vecinos y después todos los elementos. Pulsa **Detalle progresivo** para pasar a **Todo visible** y vuelve a pulsar para recuperar la selección. La búsqueda sigue consultando toda la base.
+
+[Auditoría de 8.1](docs/auditoria-8.1.md) · [Fuentes y tarifas](docs/fuentes-8.1.md) · [Ejemplo imprimible de isquiotibiales](docs/ejemplo-isquiotibiales/isquiotibiales-8.1.html) · [Proyecto para importar](docs/ejemplo-isquiotibiales/isquiotibiales-8.1.json)
+
+## Ejercicio de medición angular
+
+1. Elige la figura de práctica o un PNG, JPEG, WebP o vídeo local compatible. Para vídeos, pausa el reproductor y pulsa **Fijar este instante**. El tiempo que informa el navegador puede diferir del instante exacto del fotograma. Usa material con autorización y sin identificadores.
+2. Marca de abajo hacia arriba dos puntos separados de una vertical de referencia. Después marca la cadera y el hombro del mismo lado. Para teclado usa flechas, Mayús y flecha para pasos amplios e Intro para fijar cada punto.
+3. Comprueba la inclinación estimada, repite las marcas y descarga el CSV. El ángulo se calcula en el plano de la imagen. No se corrige una perspectiva oblicua ni se detecta automáticamente la pérdida de control.
+4. Al quitar el archivo, cambiar de ficha o salir del laboratorio se descartan las marcas y la imagen. El archivo se procesa en el navegador. La herramienta es una práctica de Océano, independiente del programa Kinovea y sin validación clínica.
+
+![Etapas de trabajo y alternativas](capturas/81-pulpo.png)
+
+## Una prueba en dos minutos
+
+1. Abre **Pregúntale al océano** y elige «Tengo 100 USD para medir el salto vertical con un teléfono. ¿Qué puedo usar?».
+2. Pregunta «¿Qué evidencia hay?» y abre la lectura de Pueo y colaboradores. Contrasta su método con el de tu proyecto. A continuación, prueba «¿Cómo lo valido?».
+3. Selecciona **Diseña una propuesta → Inventar**. Compara las tres rutas. Completa los costes conocidos y deja los demás en blanco. Cero significa que no habrá un gasto adicional.
+4. Pasa a **Validar**. Responde a las objeciones del tiburón y revisa las fuentes. En **Comparar mediciones**, pulsa **Ejemplo simulado** para estudiar el gráfico.
+5. Guarda una copia en **Proyectos**. Exporta el JSON si vas a cambiar de equipo o de navegador. El expediente imprimible también se puede guardar como PDF desde el navegador.
+
+[Conversación de ejemplo](docs/ejemplo-salto/conversacion.txt) · [Proyecto importable](docs/ejemplo-salto/proyecto.json) · [Expediente imprimible](docs/ejemplo-salto/proyecto.html) · [Auditoría de la versión 8](docs/auditoria-8.md)
+
+## Qué puedes hacer en el laboratorio
+
+| Sección | Acción | Enlace al abrir el HTML |
+|---|---|---|
+| Explorar | Localizar periodos poco representados, hitos, métodos históricos y cruces entre áreas. | `#lab=explorar` |
+| Comprender | Revisar la variable, el método, un esquema conceptual, la fuente y posibles alternativas. | `#lab=comprender&id=velostat` |
+| Conectar | Seguir el camino más corto entre dos fichas. Cada flecha indica el sentido original. | `#lab=conectar` |
+| Inventar | Elegir una pregunta, una variable, un patrón y un presupuesto. Contrastar tres propuestas. | `#lab=inventar` |
+| Validar | Responder a objeciones, calcular concordancia o preparar una evaluación del atlas. | `#lab=validar` |
+| Conversar | Buscar, comparar, repreguntar y pasar al diseño desde una respuesta. | `#lab=conversar` |
+| Proyectos | Abrir, importar o eliminar copias guardadas en el navegador. | `#lab=proyectos` |
+
+El diálogo utiliza reglas, alias y recuperación de fichas. Entiende determinadas preguntas y sigue el tema, los instrumentos y el presupuesto durante la sesión. Puede confundir términos ambiguos. **Nueva conversación** elimina el hilo activo. Cerrar la pestaña o recargar también lo borra. Puedes descargarlo como texto antes de salir.
+
+Los siete casos guiados son salto, isquiotibiales, presión plantar, natación, carrera, carga interna y análisis del gesto. Para otras preguntas selecciona **Pregunta abierta** y define la variable y la referencia. Las opciones de menor coste son candidatas para cotizar. Los precios dependen de tu contexto. La interfaz del laboratorio ofrece español, inglés y portugués. Las fichas, las fuentes y parte del contenido didáctico conservan su idioma.
+
+La sección **Validar** incluye un [protocolo de evaluación con tres grupos](docs/ejemplo-salto/protocolo-tres-grupos.md). Mantén el archivo de coordinación separado del destinado a quienes evalúan los proyectos. El tamaño de muestra de la demostración es ilustrativo.
+
+Los proyectos del laboratorio tienen su propio espacio de guardado. Desde una ficha del registro PUL o AUT se puede iniciar una revisión con la consigna y hasta dos tecnologías. Esta revisión conserva el registro original. Evita introducir información personal o datos identificables de deportistas.
+
+![Ficha de Kinovea en el océano](capturas/81-kinovea.png)
+
+## Una brazada y siete animales
+
+Pulsa el gorro, el brazo o la muñeca de la nadadora para abrir la ficha de una tecnología aplicada a la natación. Las flechas bajo el grabado permiten elegir una de las tres fichas.
+
+En **Fauna 3D** puedes acercarte al delfín, al calamar y a cinco tipos de pulpo. Gira con el dedo o el ratón. Acerca la imagen con dos dedos, la rueda o los botones + y −. Las flechas laterales cambian de animal. El botón principal abre la función asociada. Pulsa Esc para volver. Si ya entraste al mapa, abre **Aprender → Fauna 3D** o el botón 3D de la ficha del animal.
+
+[Ver los siete modelos y sus funciones](docs/edicion-7.1.md) · [Lámina para proyectar](docs/fauna-panoramica.png)
+
+## Primer recorrido
+
+La [página pública del proyecto](https://sbravoc2000.github.io/oceano-tecnologias-deporte/) puede servir otra versión hasta que su autor publique esta entrega.
+
+1. Pulsa **Buscar una tecnología**, escribe «Villarreal» y elige el trabajo de 1919. Prueba la calculadora del salto.
+2. Abre **Comparar** y elige «Altura de salto con fotocélulas Optojump». Contrasta qué mide cada propuesta y qué fuente respalda cada ficha.
+3. En **Ver linaje**, usa **Origen** y las flechas para recorrer los registros. Para volver al conjunto completo pulsa **Explorar → Vista general**.
+4. En **Presentar**, inicia el recorrido de tres minutos o avanza manualmente con las flechas. Pulsa Esc para salir.
+
+| Vista | Enlace al abrir el HTML | Pregunta |
+|---|---|---|
+| [Océano](capturas/vista-general.png) | `#mascara=oceano` | ¿Cómo cambia cada área en el tiempo? |
+| [Constelación](capturas/constelacion.png) | `#mascara=constelacion` | ¿Qué tecnologías están conectadas? |
+| [Río del tiempo](capturas/rio.png) | `#mascara=rio` | ¿Qué áreas avanzaban a la vez? |
+| [Árbol de linajes](capturas/arbol.png) | `#mascara=arbol` | ¿Qué registros preceden o siguen al que elegí? |
+| [Matriz](capturas/matriz.png) | `#mascara=matriz` | ¿Cuántas fichas hay por década y qué proporción usa IA? |
+
+Añade el fragmento a la dirección del archivo. Por ejemplo, `index.html#mascara=rio&nodo=villarreal`. Con `#explorar` se omite la portada. También se conservan `#nodo=villarreal`, `#ev=vandyk2019`, `#serpiente`, `#mocap`, `#andes`, `#cima`, `#catalogo`, `#calc`, `#escena=2`, `#vista=mide` y `#recolector`.
+
+## Controles
+
+En el mapa 3D, **Guías** abre nueve atajos ilustrados. Puedes encender o silenciar el sonido del agua. W y S cambian la distancia, A y D giran la cámara y las flechas verticales cambian la profundidad. En equipos sin WebGL se mantiene el catálogo y el laboratorio.
+
+- **Explorar** reúne la búsqueda, los filtros, la clasificación, el catálogo, la pausa y la vista general. El modo IA resalta registros. El filtro de IA restringe los resultados.
+- **Aprender** abre el tour esencial o completo, la evidencia, las rutas, la comparación, los linajes y la calculadora.
+- **Presentar** ofrece seis escenas. **Inventar** agrupa los pulpos, la cartera y el registro.
+- Usa **/** para buscar, **C** para el catálogo, **?** para la ayuda y **Esc** para cerrar. Arrastra para girar, usa la rueda para acercarte y mantén Mayús al arrastrar para desplazar la vista. En un teléfono usa el menú, arrastra o pellizca.
+- La capa 1 muestra los hitos principales. La 2 añade el resto de las tecnologías y las rutas. La 3 incorpora la evidencia y las convergencias. La 4 incluye la cima y las estaciones de la IA. Las máscaras 2D muestran los registros tecnológicos que cumplen los filtros, independientemente de la capa 3D.
 
 ## Cómo se lee
 
@@ -16,76 +105,79 @@ Mapa 3D interactivo de la evolución de las tecnologías del deporte, desde el a
 | Medusa | Un área del deporte; cada tentáculo es un linaje |
 | Núcleo en triple hélice | Tres hebras entrelazadas: inteligencia artificial, señales y matemática, electrónica y cómputo; los peldaños unen las tres bases técnicas. Sus brazos violetas llegan a las tecnologías que usan IA y sus anillos marcan las primaveras (✿) e inviernos (❄) de la IA |
 | Pulpo dorado (profundidad) | Pulpo de innovación: tecnología de convergencia que integra varias áreas |
-| Pulpo de la frontera (cima) | Faro de cristal que camina por la superficie y siembra las tecnologías de 2024-2026 |
+| Pulpo de la frontera (cima) | Pulpo ámbar que señala las tecnologías de 2024 a 2026 en la superficie |
 | Pulpo autómata (sobre la cima) | Analiza en permanencia (solo se enciende o apaga), siempre incluye IA y registra nodos superiores con código AUT |
 | Pulpo recolector (junto a la cima) | Pulpo coral que recoge las perlas y los cristales, los evalúa (TRL, madurez de los componentes, evidencia, impacto, viabilidad, novedad y riesgo) y los ordena en cuatro repisas: avanzar a piloto, madurar, vigilar y archivar o fusionar |
 | Pulpo con consigna (lo más alto) | Recibe una misión, ata un tentáculo a la evidencia, otro a la IA y otro al software, hardware, sensor o sistema, suma los adicionales que necesite (hasta 12) e inventa una aplicación con código PUL |
 | Calamar del mocap | Nada por la ruta de la captura de movimiento: Hombre de Vitruvio, Muybridge, Marey, Braune y Fischer, Bernstein, los potenciómetros de Harrison (1959) y Karpovich, DLT, Selspot, Vicon, Qualisys, el exoesqueleto mecánico, los trajes inerciales y la captura sin marcadores hasta OpenCap |
-| Lobo marino de la ruta andina | Recorre la ruta peruana y andina: Viault en Morococha (1889), Vergara Lope en México (1890), Villarreal (1919), Barcroft en Cerro de Pasco, la expedición de Monge y Hurtado a La Oroya (1927), «La enfermedad de los Andes» (1928), la fisiología del esfuerzo en la altura, los institutos de San Marcos y Cayetano Heredia, México 1968, la capacidad aeróbica del nativo de altura (1973, 2015) y el Laboratorio de Ciencias del Movimiento de la UPC |
-| Serpiente de la evidencia | Serpiente marina que rodea todo el océano. Sus escamas son 52 documentos de evidencia aplicada (posicionamientos del ACSM y la NSCA, consensos del COI y metaanálisis de fuerza, velocidad, potencia, sprint, resistencia, prevención, nutrición y recuperación, de 1978 a 2026), cada una unida a las tecnologías que la aplican o la miden. Así cada tecnología muestra no solo su validez, sino lo que hace avanzar al deporte |
+| Ruta del lobo marino andino | Recorre la ruta peruana y andina: Viault en Morococha (1889), Vergara Lope en México (1890), Villarreal (1919), Barcroft en Cerro de Pasco, la expedición de Monge y Hurtado a La Oroya (1927), «La enfermedad de los Andes» (1928), la fisiología del esfuerzo en la altura, los institutos de San Marcos y Cayetano Heredia, México 1968, la capacidad aeróbica del nativo de altura (1973, 2015) y el Laboratorio de Ciencias del Movimiento de la UPC |
+| Serpiente de la evidencia | Sus 150 escamas enlazan documentos y tecnologías relacionadas por tema. Cada ficha identifica su fuente. |
 | Delfín guía | Tour para visitantes: lleva paso a paso por el océano y explica cada elemento |
 | Perla o cristal | Nodo superior: invención registrada (perla = consigna; cristal violeta = autómata), en niveles por encima de la cima |
 | Forma del nodo | ● paper · ◆ patente · ■ producto · ▲ hito histórico · ⬢ norma o política |
-| Aspecto del nodo | Sólido = fuente verificada (A) · translúcido = referenciable (B) · alambre = aproximada (C) |
+| Aspecto del nodo | Sólido para A, translúcido para B y alambre para C en los puntos. Los pulpos mantienen el cuerpo sólido y su letra de verificación se lee en la ficha. |
 
-**Tour del delfín:** al abrir el océano por primera vez, un delfín guía recorre una versión esencial de 9 paradas (o la completa de 20): la profundidad como tiempo, los orígenes, Leonardo da Vinci, Borelli, Federico Villarreal, las medusas, cómo leer un nodo, el calamar del mocap, la serpiente de la evidencia, los pulpos, el núcleo, las estaciones de la IA y el registro. Se puede repetir con el botón **Tour del delfín**.
+A, B y C miden la **verificación de la fuente**. No califican la eficacia ni la seguridad de un dispositivo. La matriz describe esta base. Las relaciones de linaje indican proximidad temática y cronológica.
 
-Controles: arrastrar para girar; ▲ ▼ o las flechas del teclado para subir y bajar; rueda o pellizco para acercar; ▶ para recorrer la historia; **Cima** para ver los pulpos de arriba; **Autómata** para encender o apagar el pulpo autómata (viene apagado; sus fichas son hipótesis de diseño, no invenciones evaluadas); **Registro** para ver y exportar las invenciones; **Lo más nuevo** para ir a la frontera; **Impacto IA** para ver la penetración de la IA por área. Tocar una escama de la serpiente abre su ficha (avance para el deporte, tecnologías y referencia); tocar su cabeza muestra toda la evidencia por tema. La ficha de cada tecnología incluye la sección **Evidencia relacionada en el deporte**: indica si la tecnología es posterior al documento y advierte que la relación es temática, no una prueba de validez del dispositivo. **Catálogo** abre una versión textual de todo el océano (tecnologías por área, pulpos, evidencia y ruta del mocap) que funciona con teclado y lector de pantalla y también sin 3D: si el navegador no puede iniciar WebGL, la página abre directamente el catálogo. **Pausar animación** detiene todo el movimiento (se activa sola si el sistema pide reducir el movimiento). **Modo ponencia** agranda los textos y botones y oculta las leyendas para proyectar. Escape cierra los paneles; + y − acercan o alejan. **Ordenar por** reagrupa las tecnologías por tipo (las medusas, numeradas en el orden del recorrido del deportista), por lo que miden, por para qué sirven o por dónde se usan. **Capas** 1 a 4: la página empieza simple (medusas, núcleo de IA e hitos principales) y cada capa suma seres: rutas del calamar y del lobo marino, la serpiente y los pulpos dorados, y por último la cima. Con el ratón, la rueda acerca hacia donde apuntas, el doble clic te lleva dentro, el clic derecho (o Mayús) y arrastrar te desplaza, y Mayús + rueda sube y baja en el tiempo. **Modo ponencia** abre seis escenas que se avanzan con las flechas o con un control remoto de presentaciones. La ficha de Villarreal abre la **calculadora de Villarreal** (altura del salto, impulso y potencia con su modelo de 1919). Cada ficha tiene **Enlace y QR** para compartir esa vista (por ejemplo `#nodo=villarreal`, `#serpiente` o `#escena=2`). En celulares, los filtros y botones se abren con **Menú**. La página funciona sin internet: copia la carpeta del repositorio (o descarga el ZIP desde GitHub) y abre `index.html`; `?fps` muestra los cuadros por segundo y `?calidad=baja` activa el modo liviano. Las etiquetas que chocarían entre sí o con los paneles se ocultan automáticamente.
+| Verificación | Tecnologías |
+|---|---:|
+| A · fuente primaria o institucional consultada | 302 |
+| B · fuente referenciada, incluida la verificación bibliográfica por metadatos | 1 192 |
+| C · fecha o atribución aproximada | 76 |
 
-## Base de datos
+## Invenciones y registro
 
-Versión 6.13: **523 tecnologías, 22 pulpos de innovación y 893 conexiones** en 10 áreas: siete del deporte (equipamiento y calzado; imagen y cinemática; cinética y fuerza, con presión plantar y baropodometría; fisiología, con un linaje nuevo de músculo y electromiografía; wearables e inerciales; tracking, tiempo y arbitraje; datos y analítica, con un linaje de normas, ética y ciencia abierta) y tres del núcleo técnico (señales y matemática, con estadística y medición; electrónica y cómputo; inteligencia artificial, con normas y regulación). La versión 6 casi triplica la base de la versión 5 (163 tecnologías): las normas pasan de 9 a 48 y las patentes de 6 a 12.
+Los pulpos generan **hipótesis de diseño**. Antes de plantear un uso clínico o comercial hay que investigar antecedentes, comprobar la seguridad y validar el prototipo. Los niveles TRL y el orden del recolector orientan la discusión.
 
-Las primaveras e inviernos de la IA van de 1956-1973, 1974-1980, 1980-1987 y 1987-1993 a 1993-2011 y 2012-hoy (fechas aproximadas). Los pulpos de innovación aparecen desde 1882 (estación fisiológica de Marey) hasta 2020, con la esgrima eléctrica de 1936, la telemetría del ECG, el isocinético, el laboratorio 3D, la VFC, Kinovea, Next Gen Stats, Statcast y la línea de gol del Mundial 2014.
+El autómata combina ocho entradas y admite hasta 20 altas diarias. El pulpo con consigna reúne evidencia, IA y sistema, con hasta doce aportes. Sin Claude hay un motor local por palabras clave. El recolector ordena las propuestas en cuatro repisas y permite ajustar siete pesos o exportar la cartera.
 
-| Nivel de evidencia | Criterio | Nodos |
-|---|---|---|
-| A · verificada | Fuente primaria o institucional consultada (DOI, nota oficial de empresa, federación u organismo) | 109 |
-| B · referenciable | Hito establecido con referencia citada, no re-verificado en línea | 338 |
-| C · aproximada | Fecha o atribución estimada; requiere verificación | 76 |
-
-Estos niveles miden cuán verificada está la **fuente** de cada nodo, no la certeza científica ni la validez del instrumento. La serpiente de la evidencia une documentos y tecnologías por tema; esa unión no demuestra que el dispositivo sea válido ni que se haya usado en el estudio. El atlas es una base curada (no exhaustiva) y no sirve para elegir un instrumento ni para decisiones clínicas.
-
-Tipos de conexión: evolución (mismo linaje), convergencia (pulpo), impulso de la IA, transferencia entre áreas y regulación.
-
-Archivos:
-
-- `datos/oceano_datos.json`: nodos, pulpos y conexiones (lo que lee la página).
-- `datos/Oceano_tecnologias_deporte_base.xlsx`: la misma base en Excel, con hojas Nodos, Conexiones, IA por área y Evidencia en el deporte.
-- `src/data.py` y `src/data_v6.py`: **fuente única** de la base; cada nodo lleva año, área, linaje, tipo, evidencia, uso de IA, descripción, referencia y enlace.
-
-## Pulpos que inventan y registro de nodos superiores
-
-- **Pulpo autómata (código AUT).** Mientras está encendido camina sobre la cima y, cada medio minuto aproximadamente, combina 8 tecnologías: siempre una de IA, una de señales y matemática, una de electrónica y cómputo, y otras de varias áreas del deporte; a veces reutiliza invenciones anteriores y así crea niveles más altos. Puntúa cada combinación por novedad, evidencia, diversidad de áreas y actualidad, e inscribe solo las buenas (hasta 20 por día). Funciona en el navegador, sin gastar uso de Claude; cada ficha se puede profundizar con Claude cuando valga la pena.
-- **Pulpo con consigna (código PUL).** Recibe una misión, explora con Claude (o en modo local), ata tres tentáculos obligatorios (evidencia de la serpiente, IA y software, hardware, sensor o sistema) y solo los adicionales que la invención necesite, aunque pasen de 8 (máximo 12), y redacta la ficha.
-- **Pulpo recolector (cartera).** Para que tantas invenciones no se vuelvan ruido, el pulpo coral las recoge una por una y las lleva a cuatro repisas junto a la cima. Cada una recibe un puntaje de 0 a 100 con siete criterios de pesos ajustables: madurez tecnológica (TRL de 1 a 9; Mankins, 1995), madurez de los componentes, evidencia, impacto deportivo, viabilidad (costo y acceso), novedad y riesgo. Como en una cartera con recursos limitados (etapas y compuertas de Cooper, 1990, https://doi.org/10.1016/0007-6813(90)90040-I), pasan a piloto solo las 3 mejores; las 6 siguientes se maduran, el resto se vigila y las duplicadas (60 % de nodos en común con otra mejor ubicada) se proponen fusionar. La evaluación se exporta en CSV y aparece en cada ficha. Es una priorización orientativa, no un juicio de calidad. Enlace directo: `#recolector`.
-- **Dónde queda registrado.** En el artefacto de Claude, en su base de datos; además, cada navegador guarda una copia local, de modo que nada se pierde al cerrar o cambiar de vista, y lo pendiente se sube a la base cuando vuelve a estar disponible. En GitHub Pages las invenciones nuevas quedan en el navegador. El botón **Exportar registro** descarga un JSON; al copiarlo en `inventos/` y ejecutar `python build.py`, cada invención queda como `inventos/PUL-…json` o `inventos/AUT-…json`, versionada en Git.
+Cada perfil conserva su propio registro local. Al cambiar de navegador, carpeta u origen, exporta el JSON para conservar la copia. Cuando el artefacto ofrece la colección `inventos`, la página la sincroniza. El registro integrado en esta edición contiene una ficha.
 
 | Código | Invención | TRL | Archivos |
 |---|---|---|---|
 | PUL-2026-001 | BaroForce LCM: alfombra baropodométrica de Velostat sobre plataforma de fuerza, con IMU e IA | 2 | [ficha](inventos/PUL-2026-001.json) · [profundización](inventos/PUL-2026-001/profundizacion-1.md) · [firmware](inventos/PUL-2026-001/firmware/baroforce_v01.ino) · [calibración](inventos/PUL-2026-001/analisis/calibracion.py) |
 
-Cada invención se guarda como `inventos/PUL-AAAA-NNN.json` o `inventos/AUT-AAAA-NNNN.json`, con su carpeta de desarrollo cuando se profundiza. El código de PUL-2026-001 es un punto de partida: no se ha compilado ni probado en hardware.
+El firmware heredado sigue siendo un punto de partida sin pruebas en hardware en esta entrega.
 
-![Pulpo autómata explorando](capturas/pulpo-automata.png)
+## Cómo reproducir la entrega
 
-## Cómo actualizar
+Con Python 3.10 o posterior, instala `openpyxl` para generar el libro y `playwright` para las pruebas de navegador. Si ya tienes Chromium puedes señalar su ejecutable en la variable `CHROMIUM`.
 
-1. Edita `src/data_v6.py` o `src/data.py` (agrega nodos o conexiones; asigna el nivel de evidencia con su referencia).
-2. Ejecuta `python build.py` (o `python build.py --xlsx` para regenerar también el Excel; requiere `openpyxl`).
-3. Haz commit: el historial de Git deja trazable cada cambio de la base.
-
-## Estructura del repositorio
-
+```sh
+python3 -m pip install openpyxl playwright
+python3 -m playwright install chromium
+python3 build.py --xlsx
+python3 tests/validar_datos.py
+python3 tests/doi_check.py
+python3 tests/humo.py
+python3 tests/fauna.py
+python3 tests/laboratorio8.py
+python3 tests/inmersion81.py
+python3 tests/medicion81.py
+python3 tests/archivo81.py --memoria
+python3 tests/capas81.py
+python3 tests/pantallas8.py
+python3 tests/ejemplo8.py
 ```
-index.html            página del océano (generada por build.py)
-build.py              genera index.html, datos/ e inventos/index.json
-src/                  plantilla de la página, base de datos (data.py) y generador del Excel
-datos/                base en JSON y Excel
-vendor/               Three.js r128 (MIT), fuentes Sora e IBM Plex Sans (OFL) y qrcode-generator (MIT) para usar sin internet
-inventos/             fichas de invención y su desarrollo (firmware, análisis, profundizaciones)
-capturas/             imágenes de referencia
-```
+
+El control de DOI necesita acceso a Crossref. Ejecuta `python3 tests/epo_check.py --csv` para repetir la consulta a la EPO. Hay pruebas adicionales en `tests/invenciones.py`, `tests/compatibilidad.py`, `tests/capturas.py` y `tests/rendimiento.py`. Añade `?fps#explorar` para ver la frecuencia, `?calidad=baja#explorar` para forzar el modo liviano o `?debug#explorar` para activar la interfaz de pruebas.
+
+Puedes indicar la ruta local a `axe.min.js` en la variable `AXE_CORE` para añadir a `tests/pantallas8.py` comprobaciones de accesibilidad. La opción `--capturas` genera imágenes de las pantallas probadas. Los resultados de esta entrega se conservan en [pruebas-8.txt](docs/pruebas-8.txt).
+
+Las pruebas de vídeo local de `medicion81.py` utilizan FFmpeg cuando está instalado. `inmersion81.py` genera los ejemplos en `docs/ejemplo-isquiotibiales/`. Las mediciones se reproducen con `python3 tests/rendimiento.py --capa 4` y `python3 tests/rendimiento.py` por separado, sin otras pruebas activas.
+
+### Dónde editar
+
+- La interacción de las guías y el mapa se encuentra en `src/js/vida81.js`, `biosfera.js` y `zonas81.js`. Los modelos de instrumentos, la herramienta de marcado y las etapas se editan en `instrumentos81.js`, `medicion81.js` y `prototipo81.js`. Los estilos de esta entrega están en `src/css/vida81.css`.
+
+- El laboratorio se diseña en `src/lab.html` y `src/css/lab.css`. Los módulos `src/js/lab_*.js` contienen las guías, los métodos, el diálogo, los cálculos y las exportaciones. `src/js/planos.js` dibuja los esquemas y `src/js/inmersion.js` reúne el audio y los atajos del mapa.
+
+- Las fuentes de datos son `src/data.py`, `src/data_v6.py` y `src/data_v7.py`. La ampliación vive en `N10`, `E10` y `EVID7`. Sus tablas auxiliares guardan los metadatos bibliográficos, de patentes y de verificación.
+- `src/index_tpl.html` determina el orden de ensamblaje. La portada está en `src/inicio.html`. Los módulos en `src/js/` comparten un ámbito privado y se ensamblan con los estilos en `src/css/`. El navegador abre un único documento sin realizar importaciones por red.
+- `src/js/fauna.js` genera la anatomía, los materiales y el movimiento. La presentación de los modelos se controla en `src/galeria.html`, `src/js/galeria.js` y `src/css/galeria.css`.
+- `vendor/` conserva Three.js r128, qrcode-generator y las tipografías locales. El proceso de construcción integra estos recursos y las invenciones en el HTML.
+- Genera el JSON y el Excel con `build.py`. Si colocas una exportación de registro en `inventos/` y vuelves a construir, se incorporarán fichas al repositorio. Revisa la privacidad de los datos antes de difundirlos.
+- Consulta el [informe de la entrega](docs/informe-astra-v7.md), la [verificación de las altas](datos/verificacion_v7.csv), el [cotejo de DOI](datos/doi_check_v7.csv) y las [patentes B1](datos/patentes_v7.csv).
 
 ## Marco conceptual
 
@@ -102,16 +194,16 @@ Dindorf, C., Bartaguiz, E., Gassmann, F., & Fröhlich, M. (2023). Conceptual str
 
 Swanson, D. R. (1986). Fish oil, Raynaud's syndrome, and undiscovered public knowledge. *Perspectives in Biology and Medicine, 30*(1), 7-18. https://doi.org/10.1353/pbm.1986.0087
 
-Las referencias de cada tecnología están en `src/data.py` y en el Excel.
+Las referencias de cada tecnología están en las fuentes de datos, en las fichas y en el Excel.
 
 ## Cómo citar
 
-Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 6.13.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
+Bravo Cucci, S. D. (2026). *Océano de tecnologías del deporte* (versión 8.1.0) [Software y base de datos]. GitHub. https://github.com/sbravoc2000/oceano-tecnologias-deporte
 
 Ver también `CITATION.cff`.
 
 ## Autoría y licencia
 
-Sergio David Bravo Cucci, Laboratorio de Ciencias del Movimiento (LCM), Universidad Peruana de Ciencias Aplicadas. ORCID: [0000-0001-6357-0308](https://orcid.org/0000-0001-6357-0308). Desarrollado con asistencia de Claude (Anthropic).
+Sergio David Bravo Cucci, Laboratorio de Ciencias del Movimiento (LCM), Universidad Peruana de Ciencias Aplicadas. ORCID: [0000-0001-6357-0308](https://orcid.org/0000-0001-6357-0308). El proyecto original se desarrolló con asistencia de Claude (Anthropic). Las revisiones 7 y 8 incorporan asistencia de OpenAI.
 
 Código bajo licencia MIT (ver `LICENSE`). Base de datos y fichas de invención bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).

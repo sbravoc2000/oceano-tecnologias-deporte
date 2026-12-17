@@ -1,0 +1,165 @@
+OCÉANO · 8.0.0
+
+Las filas de diseño indican ancho, vista y cuatro observaciones entre corchetes. Se muestran exceso horizontal, altura desplazable, ancho del encabezado y controles que salen por la derecha. La altura desplazable es normal en páginas largas. El encabezado visual se oculta en el chat móvil cuando hay mensajes. Se usó axe-core en escritorio.
+
+ULTIMO8-DATOS
+OK · 1570 tecnologías, 22 convergencias, 2069 conexiones con nota y 150 documentos
+6.13 · 597 registros conservados sin cambios
+7.0 · 1047 registros verificados, 171 patentes y 952 DOI únicos
+
+ULTIMO8-LAB
+OK · Renderizado de 1 592 fichas del laboratorio
+Patentes de natación NATACIÓN
+
+En los casos guiados se muestran antecedentes de componentes o del ámbito deportivo. En preguntas abiertas se buscan coincidencias de palabras. Revisa el alcance de las reivindicaciones. La novedad y la libertad de operación requieren otras búsquedas.
+
+1. Propulsión acuática · EP3429704B1 · 2016
+Consultar fuente →
+OK · Sin WebGL · diálogo, contexto, presupuesto, respaldo, referencias, comparación y límites clínicos
+OK · Búsqueda, 5 guías de exploración, 60 celdas, 4 recorridos y traspaso de dos fichas
+OK · 7 escenarios × 3 alternativas
+OK · Borrador, coste, objeciones, persistencia, HTML seguro, Markdown, importación JSON y rechazo de formato inválido
+OK · Cálculo de concordancia, CSV, datos inválidos, grupos equilibrados, plantilla ciega y rúbrica
+OK · Idioma ES/EN/PT y conversación móvil
+OK · Nueve guías marinas, Web Audio voluntario, teclado, regreso y acceso desde el mapa
+
+ULTIMO8-EJEMPLO
+OK · Caso de salto, conversación, tres expedientes, protocolo y rúbrica
+
+ULTIMO8-LAYOUT
+1440 inicio [0, 46, 612, []]
+1440 explorar [0, 645, 824, []]
+1440 comprender [0, 941, 485, []]
+1440 conectar [0, 887, 756, []]
+1440 inventar [0, 22, 831, []]
+1440 propuestas [0, 1257, 831, []]
+1440 validar [0, 1402, 700, []]
+1440 pares [0, 321, 700, []]
+1440 conversar [0, 0, 374, []]
+1440 respuesta [0, 0, 374, []]
+390 inicio [0, 157, 351, []]
+390 explorar [0, 1391, 354, []]
+390 comprender [0, 2492, 265, []]
+390 conectar [0, 1751, 265, []]
+390 inventar [0, 661, 265, []]
+390 propuestas [0, 3061, 265, []]
+390 validar [0, 3262, 265, []]
+390 pares [0, 864, 265, []]
+390 conversar [0, 2, 272, []]
+390 respuesta [0, 2, 0, []]
+1366 inicio [0, 0, 581, []]
+1366 explorar [0, 699, 781, []]
+1366 comprender [0, 983, 460, []]
+1366 conectar [0, 926, 717, []]
+1366 inventar [0, 114, 788, []]
+1366 propuestas [0, 1291, 788, []]
+1366 validar [0, 1417, 664, []]
+1366 pares [0, 391, 664, []]
+1366 conversar [0, 0, 355, []]
+1366 respuesta [0, 0, 355, []]
+320 inicio [0, 273, 288, []]
+320 explorar [0, 1833, 291, []]
+320 comprender [0, 3048, 218, []]
+320 conectar [0, 2301, 218, []]
+320 inventar [0, 935, 218, []]
+320 propuestas [0, 3424, 218, []]
+320 validar [0, 3875, 218, []]
+320 pares [0, 1153, 218, []]
+320 conversar [0, 0, 272, []]
+320 respuesta [0, 0, 0, []]
+768 inicio [0, 0, 327, []]
+768 explorar [0, 1026, 477, []]
+768 comprender [0, 1894, 457, []]
+768 conectar [0, 1069, 558, []]
+768 inventar [0, 317, 535, []]
+768 propuestas [0, 2095, 535, []]
+768 validar [0, 2264, 550, []]
+768 pares [0, 611, 550, []]
+768 conversar [0, 0, 272, []]
+768 respuesta [0, 0, 272, []]
+1024 inicio [0, 64, 435, []]
+1024 explorar [0, 754, 586, []]
+1024 comprender [0, 1214, 457, []]
+1024 conectar [0, 978, 713, []]
+1024 inventar [0, 151, 591, []]
+1024 propuestas [0, 1329, 591, []]
+1024 validar [0, 1617, 659, []]
+1024 pares [0, 390, 659, []]
+1024 conversar [0, 0, 266, []]
+1024 respuesta [0, 0, 266, []]
+OK · 60 combinaciones de pantalla y vista. Sin desbordamiento lateral ni errores de consola.
+
+FINAL8-HUMO
+OK · Portada antes del motor, cuatro accesos, cita, preferencia guardada y tours de 9 y 20 paradas
+OK · Cinco enlaces #mascara, recuentos del río, la red y la matriz, desglose de celdas
+OK · #explorar, búsqueda compartida, historial, comparación, linaje, teclado y cuatro temas
+OK · Once familias de enlaces heredadas, QR, catálogo, calculadora y seis escenas a 1920 × 1080
+OK · Clics a 1366 × 768 · nodo, escama, perla y cinco tipos de pulpo
+OK · Toques y menú a 390 × 800 · nodo, escama, perla y cinco tipos de pulpo
+OK · Registro local y conexión simulada a inventos, PUL-2026-001, 15 casos con duplicado · {'av': 3, 'ma': 6, 'vi': 5, 'ar': 1}
+OK · Sin WebGL, catálogo automático con búsqueda y apertura de ficha
+OK · Sin errores de JavaScript o consola ni peticiones externas
+
+FINAL8-FAUNA
+OK · Modelo 3D delfin 33904 triángulos
+OK · Modelo 3D calamar 102552 triángulos
+OK · Modelo 3D frontera 157408 triángulos
+OK · Modelo 3D consigna 157408 triángulos
+OK · Modelo 3D automata 157408 triángulos
+OK · Modelo 3D recolector 157408 triángulos
+OK · Modelo 3D dorado 157408 triángulos
+OK · Controles, retorno y tres fichas desde la brazada
+OK · Acceso a la función y vuelta al primer plano en móvil delfin
+OK · Acceso a la función y vuelta al primer plano en móvil calamar
+OK · Acceso a la función y vuelta al primer plano en móvil frontera
+OK · Acceso a la función y vuelta al primer plano en móvil consigna
+OK · Acceso a la función y vuelta al primer plano en móvil automata
+OK · Acceso a la función y vuelta al primer plano en móvil recolector
+OK · Acceso a la función y vuelta al primer plano en móvil dorado
+OK · Galería sin peticiones externas ni errores de consola
+
+FINAL8-MOVIMIENTO
+OK · Movimiento, pausa y cambio de escala delfin
+OK · Movimiento, pausa y cambio de escala calamar
+OK · Movimiento, pausa y cambio de escala frontera
+
+FINAL8-PONENCIA
+OK · Temporizador de 30 s, seis avances y salida automática con reloj controlado
+
+FINAL8-INVENCIONES
+OK · Misión local con tres roles, exportación Markdown, JSON y CSV, persistencia tras recarga
+
+FINAL8-COMPATIBILIDAD
+OK · WebGL, Villarreal, QR, catálogo y recolector con PUL-2026-001 sin red
+
+FINAL8-CAPTURAS
+portada [1440, 900, 1440]
+celular-portada [390, 800, 390]
+portada-laptop [1366, 768, 1366]
+vista-general [1440, 900, 1440]
+constelacion [1440, 900, 1440]
+rio [1440, 900, 1440]
+arbol [1440, 900, 1440]
+matriz [1440, 900, 1440]
+cima-2024-2026 [1440, 900, 1440]
+modo-ponencia [1920, 1080, 1920]
+celular [390, 800, 390]
+celular-menu [390, 800, 390]
+comparacion [1440, 900, 1440]
+catalogo-sin-3d [1440, 900, 1440]
+
+FPS8A
+Chromium 156.0.8078.79 · SwiftShader · capa 1 · HTML 9898599 bytes
+1366 × 768 · DOM 4381 ms · 7.0 fps · indicador 8 cuadros/s · calidad baja
+390 × 800 · DOM 2403 ms · 10.9 fps · indicador 13 cuadros/s · calidad baja
+Chromium 156.0.8078.79 · SwiftShader · capa 4 · HTML 9898599 bytes
+1366 × 768 · DOM 4841 ms · 2.7 fps · indicador 3 cuadros/s · calidad baja
+390 × 800 · DOM 2898 ms · 3.6 fps · indicador 4 cuadros/s · calidad baja
+
+FPS8FINAL
+Chromium 156.0.8078.79 · SwiftShader · capa 1 · HTML 9941071 bytes
+1366 × 768 · DOM 4222 ms · 6.8 fps · indicador 8 cuadros/s · calidad baja
+390 × 800 · DOM 2503 ms · 12.6 fps · indicador 14 cuadros/s · calidad baja
+Chromium 156.0.8078.79 · SwiftShader · capa 4 · HTML 9941071 bytes
+1366 × 768 · DOM 5105 ms · 2.8 fps · indicador 3 cuadros/s · calidad baja
+390 × 800 · DOM 2746 ms · 4.3 fps · indicador 4 cuadros/s · calidad baja

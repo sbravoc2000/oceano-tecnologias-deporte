@@ -1,0 +1,38 @@
+> Tengo un teléfono y un tope de 100 USD. ¿Cómo puedo medir el salto vertical en deportistas adultos?
+Probaría primero Cámara lenta en el celular + Kinovea: análisis de video libre. Variable propuesta · tiempo de vuelo (ms). Cuenta fotogramas entre despegue y contacto. Divide por la frecuencia real del vídeo y multiplica por 1 000. Revisa los casos dudosos a ciegas.
+USD 100.00 · No puedo garantizar el coste sin cotizaciones. Anota qué equipo ya tienes, el acceso al patrón y el tiempo de personal.
+El resultado está en milisegundos. Inferir una altura añade supuestos sobre la postura al despegar y aterrizar.
+Cámara lenta en el celular · Apple iPhone 5s, 2013
+Kinovea: análisis de video libre · https://www.kinovea.org
+
+> ¿Qué evidencia hay?
+Lecturas sobre el método · Análisis del salto con celular y Kinovea. Comprueba la variable, la población y el instrumento concretos antes de aplicar sus conclusiones.
+Antecedente temático. El entrenamiento pliométrico mejora la altura de salto, sobre todo en el salto con contramovimiento.
+A, B y C indican verificación de la fuente. La validez del instrumento requiere un estudio específico.
+Análisis del salto con celular y Kinovea · https://doi.org/10.1016/j.physbeh.2020.113144
+Errores al inferir altura de salto por tiempo de vuelo con fotocélulas · https://doi.org/10.5114/biolsport.2017.63735
+La pliometría mejora el salto vertical · https://doi.org/10.1136/bjsm.2007.035113
+La importancia de la fuerza muscular en el rendimiento deportivo · https://doi.org/10.1007/s40279-016-0486-0
+La pérdida de velocidad indica la fatiga neuromuscular · https://doi.org/10.1249/MSS.0b013e318213f880
+
+> ¿Cómo lo valido?
+¿Qué diferencia hay entre la estimación de tiempo de vuelo (ms) con esta propuesta y el resultado obtenido con plataforma de fuerza sincronizada?
+Registra por pares · fotogramas de despegue y aterrizaje / plataforma de fuerza sincronizada. Cuenta fotogramas entre despegue y contacto. Divide por la frecuencia real del vídeo y multiplica por 1 000. Revisa los casos dudosos a ciegas.
+Predefine el margen útil y calcula el tamaño muestral según la precisión deseada. Separa a las personas entre desarrollo y prueba.
+Estima sesgo, error absoluto medio y límites de concordancia con incertidumbre. Modela las repeticiones por participante. Repite otra sesión para evaluar fiabilidad y pérdidas.
+Hipótesis de diseño. Los antecedentes orientan la búsqueda. No prueban novedad, seguridad ni validez clínica.
+Cámara lenta en el celular · Apple iPhone 5s, 2013
+Kinovea: análisis de video libre · https://www.kinovea.org
+Análisis del salto con celular y Kinovea · https://doi.org/10.1016/j.physbeh.2020.113144
+Errores al inferir altura de salto por tiempo de vuelo con fotocélulas · https://doi.org/10.5114/biolsport.2017.63735
+La pliometría mejora el salto vertical · https://doi.org/10.1136/bjsm.2007.035113
+
+> Diseña una propuesta
+¿Qué diferencia hay entre la estimación de tiempo de vuelo (ms) con esta propuesta y el resultado obtenido con plataforma de fuerza sincronizada?
+Cuenta fotogramas entre despegue y contacto. Divide por la frecuencia real del vídeo y multiplica por 1 000. Revisa los casos dudosos a ciegas.
+Hipótesis de diseño. Los antecedentes orientan la búsqueda. No prueban novedad, seguridad ni validez clínica.
+Cámara lenta en el celular · Apple iPhone 5s, 2013
+Kinovea: análisis de video libre · https://www.kinovea.org
+Análisis del salto con celular y Kinovea · https://doi.org/10.1016/j.physbeh.2020.113144
+Errores al inferir altura de salto por tiempo de vuelo con fotocélulas · https://doi.org/10.5114/biolsport.2017.63735
+La pliometría mejora el salto vertical · https://doi.org/10.1136/bjsm.2007.035113

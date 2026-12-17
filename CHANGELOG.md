@@ -1,5 +1,43 @@
 # Historial de versiones
 
+## 8.1.0 · 2026-12-17
+
+- Se corrigió la selección de Kinovea desde el animal, la etiqueta y el teclado. Los 22 pulpos tienen superficie sólida y la ficha mantiene la letra de verificación.
+- El océano presenta ocho accesos mediante fauna tridimensional, un modo de nado y seis zonas de investigación. La capa 4 usa un resumen por rama y década y permite recuperar el detalle.
+- El cuaderno incorpora seis simulaciones en 19 fichas prioritarias, un historial de conexiones en las fichas y un ejercicio de medición angular sobre archivos locales.
+- El laboratorio muestra ocho etapas, compara tres diseños y ofrece expediente, revisión crítica, hoja de ruta y presupuesto con límite estricto. Mantiene la importación de proyectos de 8.0.
+- Se añadió el caso de investigación con isquiotibiales y una guía de fuentes. El archivo de datos conserva los registros de 8.0.
+
+Véase la [auditoría de la entrega](docs/auditoria-8.1.md).
+
+## 8.0.0 · 2026-12-16
+
+- Nuevo laboratorio con cinco etapas de investigación y una conversación local con memoria de sesión, citas, comparaciones y exportación.
+- El mapa de oportunidades permite cambiar de área, periodo y criterio. Las fichas cuentan con esquemas por familia y rutas de conexión.
+- Siete problemas guiados, 21 variantes, pregunta abierta, presupuesto y revisión de las decisiones. Exportación en HTML, Markdown y JSON.
+- Calculadora de concordancia y protocolo de evaluación con tres grupos, rúbrica y dos archivos separados para la asignación y la evaluación.
+- Nueve guías marinas, sonido opcional, corrientes de transferencia y controles de cámara. La escena agrupa luces y anillos por textura.
+- Se conserva íntegra la base de la edición 7.1. Consulta la [auditoría](docs/auditoria-8.md) y los [resultados reproducibles](docs/pruebas-8.txt).
+
+## 7.1.0 · 2026-12-16
+
+- La portada adopta el formato de un cartel deportivo y vincula tres zonas de una brazada de crol con las fichas del atlas.
+- El nuevo encuadre separa las siete medusas. La luz de la superficie ayuda a distinguir las capas de profundidad.
+- Los modelos del delfín, el calamar y los cinco tipos de pulpo comparten perfiles y movimientos entre el mapa y una galería de primeros planos.
+- La galería permite girar, ampliar, pausar, volver al encuadre inicial o pasar a la actividad correspondiente. Se puede abrir desde la portada, Aprender y las fichas.
+- Se conservan los datos, las rutas y la función de cada animal. La [nota de edición](docs/edicion-7.1.md) describe las pruebas, los límites y el material para proyección.
+
+## 7.0.0 · 2026-12-16
+
+- La nueva portada explica la profundidad, muestra las cifras y permite explorar, buscar, hacer el tour o iniciar una ponencia.
+- El océano, la constelación, el río del tiempo, el árbol y la matriz comparten búsqueda, filtros y fichas. Se incorporan cuatro temas, historial, brújula, comparación y recorrido por linaje.
+- Se agrupan las herramientas en Explorar, Aprender, Presentar e Inventar. El pase automático recorre las seis escenas en tres minutos.
+- Se añaden 1 047 tecnologías, 98 documentos y 1 176 relaciones anotadas. Se mantienen las 523 tecnologías, 22 convergencias, 52 escamas y 893 relaciones de la edición anterior.
+- La nueva tanda contiene 854 artículos, 171 patentes europeas B1, 17 productos, cuatro reglas o protocolos y un hito. Se incluyen registros de verificación, DOI y patentes.
+- Los módulos de JavaScript y CSS se ensamblan en un HTML autónomo, con los datos, las invenciones, las fuentes, Three.js y el generador QR incorporados.
+- El motor agrupa geometrías mediante instancias, restringe el número de rótulos, reduce el coste de los halos y adapta la resolución. Sin WebGL se abre el catálogo.
+- Se añaden pruebas de integridad, Crossref, EPO, interacción, generación local, capturas y rendimiento. Las limitaciones de cobertura y las mediciones se detallan en el [informe](docs/informe-astra-v7.md).
+
 ## 6.13.0 · 2026-12-14
 
 - Pulpo recolector: un pulpo coral junto a la cima recoge las perlas (consigna, PUL) y los cristales (autómata, AUT) uno por uno y los ordena en cuatro repisas que miran siempre a la cámara: avanzar a piloto, madurar, vigilar y archivar o fusionar. Así se reduce el ruido de tantas invenciones: arriba queda lo que vale la pena probar.

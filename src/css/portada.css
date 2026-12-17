@@ -1,0 +1,618 @@
+@font-face {
+  font-family: Anton;
+  src: url(vendor/fonts/anton-latin-400-normal.woff2) format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: PlexMono;
+  src: url(vendor/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2');
+  font-display: swap;
+}
+[hidden] {
+  display: none !important;
+}
+#inicio,
+#cita {
+  --mar: #091f45;
+  --azul: #0830a2;
+  --rojo: #bb3219;
+  --papel: #f7f5eb;
+  color-scheme: light;
+  color: var(--mar);
+  background: var(--papel);
+}
+#inicio {
+  --margen: min(4vw, 92px);
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow: auto;
+  font:
+    400 16px 'IBM Plex Sans',
+    sans-serif;
+}
+#inicio:after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  opacity: 0.09;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 5;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='145' height='145'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23p)' opacity='.9' d='M0 0h145v145H0z'/%3E%3C/svg%3E");
+}
+.portada {
+  min-height: 100%;
+  width: min(100%, 2160px);
+  margin: auto;
+  padding: 0 var(--margen);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.portada button,
+#cita button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.52em;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 600 1em 'IBM Plex Sans';
+  padding: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: none;
+  border-radius: 0;
+}
+.portada button:hover,
+#cita a {
+  color: var(--azul);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.portada :focus-visible,
+#cita :focus-visible {
+  outline: 3px solid var(--rojo);
+  outline-offset: 2px;
+}
+.franja,
+.marca,
+.epoca,
+.puertas,
+.cifras,
+#brazada figcaption,
+.pasar,
+.vistas,
+.portada footer,
+.portada label {
+  display: flex;
+  align-items: center;
+}
+.franja {
+  border-bottom: 1px solid;
+  min-height: clamp(66px, 8.8vh, 114px);
+  gap: 2.4vw;
+  font-size: clamp(14px, 1.12vw, 22px);
+}
+.marca {
+  margin-right: auto;
+  gap: 1vw;
+}
+.marca strong {
+  font: 700 1.36em Sora;
+  letter-spacing: -0.06em;
+}
+.marca svg {
+  color: var(--azul);
+  width: 3.25em;
+}
+.marca span,
+.epoca,
+.rotuloVista b,
+#numFigura,
+.edicion {
+  font: 500 clamp(12px, 0.96vw, 18px) PlexMono;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+.marca span {
+  border-left: 1px solid;
+  padding-left: 1.25vw;
+  margin-left: 0.3vw;
+}
+.franja button svg,
+.puertas svg,
+figcaption svg {
+  width: 1.28em;
+  height: 1.28em;
+  stroke-width: 1.85;
+  stroke: currentColor;
+  fill: none;
+}
+.franja kbd {
+  padding: 1px 6px;
+  font: 500 0.87em PlexMono;
+  border: 1px solid #091f4577;
+  border-radius: 3px;
+}
+#inicio [data-ir='fauna'] {
+  color: var(--azul);
+}
+.salida {
+  position: relative;
+  flex: auto;
+  display: grid;
+  grid-template-columns: 46% 54%;
+  align-content: center;
+  min-height: min(44.5vw, 975px);
+  padding: 3vh 0;
+}
+.titulo,
+.entrada {
+  grid-column: 1;
+  z-index: 2;
+  pointer-events: none;
+}
+.entrada button {
+  pointer-events: auto;
+}
+.epoca {
+  text-transform: none;
+  color: var(--azul);
+  gap: 0.8em;
+  font-size: clamp(13px, 1.17vw, 22px);
+}
+.epoca i {
+  width: 5.3em;
+  border-top: 1px solid;
+  position: relative;
+}
+.epoca i:after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  right: 0;
+  top: -4.5px;
+  background: var(--rojo);
+}
+.titulo h1 {
+  text-shadow: none;
+  font:
+    400 min(14vw, 28vh, 302px) / 1.05 Anton,
+    Impact,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+  margin: 0.19em 0 0 -0.014em;
+  color: var(--azul);
+}
+.titulo h1 span {
+  display: block;
+  font: 600 min(2.74vw, 5.8vh, 58px) / 1.15 Sora;
+  letter-spacing: -0.062em;
+  text-transform: none;
+  color: var(--mar);
+  margin: 0.18em 0 0 0.06em;
+}
+.entrada p {
+  max-width: 26em;
+  font-size: clamp(16px, 1.29vw, 26px);
+  line-height: 1.42;
+  margin: 1.33em 0 1.45em;
+}
+.puertas {
+  gap: 1.55vw;
+  font-size: clamp(14px, 1.1vw, 23px);
+}
+#entrar {
+  justify-content: space-between;
+  background: var(--azul);
+  color: white;
+  padding: 0 1.22em;
+  height: 3.38em;
+  gap: 1.1em;
+}
+#entrar:hover {
+  background: var(--mar);
+  text-decoration: none;
+}
+.cifras {
+  margin-top: min(2.35vw, 46px);
+  gap: 2vw;
+  font-size: clamp(14px, 1.07vw, 22px);
+}
+.cifras div + div {
+  padding-left: 2vw;
+  border-left: 1px solid #0a224567;
+}
+.cifras b {
+  display: block;
+  font: 400 2.32em/1.16 Anton;
+  letter-spacing: -0.018em;
+}
+#brazada {
+  margin: 0;
+  position: absolute;
+  top: 1.7%;
+  bottom: 0;
+  right: calc(-1 * var(--margen));
+  width: min(59.7vw, 1290px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+}
+.plancha {
+  width: 100%;
+  aspect-ratio: 1.5;
+  position: relative;
+  max-height: calc(100% - 44px);
+}
+.plancha img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: multiply;
+  object-fit: fill;
+}
+#anotaciones button {
+  position: absolute;
+  top: 22%;
+  left: 39%;
+  width: 46px;
+  height: 46px;
+  justify-content: center;
+  transform: translate(-50%, -50%);
+  text-decoration: none;
+}
+#anotaciones button:nth-child(2) {
+  left: 70%;
+  top: 8%;
+}
+#anotaciones button:nth-child(3) {
+  left: 18%;
+  top: 74%;
+}
+#anotaciones span {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--papel);
+  color: var(--mar);
+  width: 32px;
+  height: 32px;
+  border: 2px solid;
+  font: 500 16px PlexMono;
+  box-shadow: 0 0 0 2px var(--papel);
+}
+#anotaciones button[aria-current='true'] span {
+  background: var(--mar);
+  color: white;
+  box-shadow:
+    0 0 0 5px #091f455e,
+    0 0 0 6px white;
+}
+#brazada figcaption {
+  gap: 1.05em;
+  min-height: 44px;
+  margin-right: var(--margen);
+  font-size: clamp(14px, 1.08vw, 22px);
+}
+#numFigura {
+  color: var(--rojo);
+}
+#verFigura {
+  width: 15em;
+}
+.pasar button {
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid;
+}
+.pasar button + button {
+  border-left: none;
+}
+.pasar button:hover {
+  background: var(--mar);
+  color: white;
+}
+.vistas {
+  border-block: 1px solid;
+  min-height: clamp(88px, 12.2vh, 155px);
+  font-size: clamp(14px, 1.15vw, 24px);
+}
+.rotuloVista {
+  width: 17%;
+  display: grid;
+  gap: 0.55em;
+}
+#expVista {
+  font-size: 0.92em;
+}
+#previas {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  flex: 1;
+  align-self: stretch;
+}
+#previas button {
+  position: relative;
+  justify-content: center;
+  gap: 0.65em;
+}
+#previas button:before {
+  position: absolute;
+  left: 0;
+  top: 23%;
+  bottom: 23%;
+  border-left: 1px solid #091f4566;
+  content: '';
+}
+#previas svg {
+  width: 3.42em;
+  height: auto;
+}
+#previas [aria-pressed='true'] {
+  color: var(--azul);
+}
+#previas [aria-pressed='true']:after {
+  position: absolute;
+  bottom: -1px;
+  left: 8%;
+  right: 8%;
+  height: 5px;
+  background: currentColor;
+  content: '';
+}
+.portada footer {
+  min-height: clamp(46px, 6.6vh, 88px);
+  gap: 1.4em;
+  font-size: clamp(13px, 1vw, 20px);
+}
+.portada label {
+  margin-left: auto;
+  gap: 0.4em;
+  cursor: pointer;
+}
+.portada input {
+  accent-color: var(--azul);
+  width: 1.15em;
+  height: 1.15em;
+}
+@media (max-width: 1080px) {
+  .marca span,
+  .extenso {
+    display: none;
+  }
+  .puertas {
+    flex-wrap: wrap;
+    gap: 0.95em 2em;
+  }
+  #entrar {
+    width: 91%;
+  }
+  #previas button {
+    flex-direction: column;
+    gap: 0.18em;
+  }
+  #previas svg {
+    width: 2.8em;
+  }
+  .entrada p {
+    max-width: 91%;
+  }
+  .titulo h1 {
+    font-size: 14vw;
+  }
+}
+@media (max-width: 760px) {
+  #inicio {
+    --margen: 5vw;
+  }
+  .franja {
+    min-height: 54px;
+    font-size: 13px;
+    gap: 3vw;
+  }
+  .marca strong {
+    font-size: 1.14em;
+  }
+  .marca svg {
+    width: 2.5em;
+  }
+  #citar,
+  .lugar,
+  .franja kbd,
+  .edicion,
+  .rotuloVista {
+    display: none;
+  }
+  .salida {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 22px 0;
+    min-height: auto;
+  }
+  .titulo {
+    position: relative;
+  }
+  .titulo h1 {
+    font-size: 25.85vw;
+    margin: 0;
+  }
+  .titulo h1 span {
+    font-size: 5.18vw;
+    margin: 0.18em 0 0;
+  }
+  .epoca {
+    position: absolute;
+    right: 0;
+    top: 5%;
+    flex-direction: column;
+    font-size: 2.56vw;
+    gap: 0.64em;
+    align-items: flex-end;
+  }
+  .epoca i {
+    width: 5.8em;
+  }
+  #brazada {
+    position: static;
+    width: calc(100% + var(--margen));
+    margin: 0.38em 0;
+  }
+  #brazada figcaption {
+    font-size: 13px;
+    gap: 0.6em;
+    width: calc(100% - var(--margen));
+    margin-top: -0.22em;
+  }
+  #verFigura {
+    width: auto;
+    white-space: normal;
+    text-align: left;
+  }
+  #verFigura svg {
+    flex: none;
+  }
+  .pasar {
+    margin-left: auto;
+  }
+  .pasar button {
+    width: 32px;
+    height: 32px;
+  }
+  #anotaciones span {
+    width: 24px;
+    height: 24px;
+    font-size: 13px;
+  }
+  .entrada p {
+    font-size: 16px;
+    margin: 0.5em 0 1em;
+    max-width: 100%;
+  }
+  #entrar {
+    width: 100%;
+    font-size: 16px;
+    height: 3em;
+  }
+  .puertas {
+    justify-content: space-around;
+    gap: 14px 4px;
+    font-size: 15px;
+  }
+  .cifras {
+    gap: 0;
+    margin-top: 23px;
+  }
+  .cifras div {
+    width: 32%;
+  }
+  .cifras div + div {
+    padding-left: 5vw;
+    width: 35%;
+  }
+  .cifras b {
+    font-size: 2em;
+  }
+  .vistas {
+    font-size: clamp(10px, 2.65vw, 14px);
+    min-height: 78px;
+  }
+  #previas button:first-child:before {
+    display: none;
+  }
+  #previas button {
+    white-space: normal;
+  }
+  #previas svg {
+    width: 3em;
+  }
+  .portada footer {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .portada label {
+    white-space: nowrap;
+  }
+  #citar {
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    left: var(--margen);
+    font-size: 12px;
+    height: 32px;
+  }
+  .portada {
+    position: relative;
+    padding-bottom: 30px;
+  }
+}
+@media (max-width: 370px) {
+  .marca strong {
+    font-size: 1em;
+  }
+  .marca svg {
+    width: 2em;
+  }
+  .franja {
+    gap: 2vw;
+    font-size: 12px;
+  }
+  .portada footer {
+    font-size: 11px;
+  }
+}
+
+dialog {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 24px;
+  color: var(--ink);
+  width: min(94vw, 580px);
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  background: #01091dcc;
+}
+dialog form button {
+  float: right;
+  font-size: 24px;
+  min-width: 36px;
+}
+dialog h2 {
+  font: 600 22px Sora;
+  margin: 6px 0 18px;
+}
+
+@media (min-width: 1081px) and (min-aspect-ratio: 17/10) {
+  .salida {
+    min-height: min(41.3vw, 887px);
+    padding-block: 1vh;
+  }
+  .titulo h1 {
+    font-size: min(13.4vw, 27vh, 292px);
+  }
+  .entrada p {
+    margin: 1em 0 1.12em;
+  }
+  .cifras {
+    margin-top: 1.7vw;
+  }
+  .franja {
+    min-height: 8vh;
+  }
+  .vistas {
+    min-height: 10.5vh;
+  }
+  .portada footer {
+    min-height: 5.6vh;
+  }
+}

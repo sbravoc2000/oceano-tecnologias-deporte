@@ -52,7 +52,13 @@ with open('inventos/index.json', 'w', encoding='utf-8') as f:
     json.dump(inventos, f, ensure_ascii=False, indent=1)
 
 # Clasificaciones alternativas para revisión humana
-import csv as _csv  # noqa: E402
+from data_v7 import VERIFICACION
+import csv as _csv
+with open('datos/verificacion_v7.csv','w',encoding='utf-8-sig',newline='') as reg:
+    writer = _csv.writer(reg)
+    writer.writerow(['id','tipo','nombre','anio','fuente_url','doi_o_patente','verificado_el','como_se_verifico'])
+    writer.writerows(VERIFICACION)
+  # noqa: E402
 _G = {k: {g['id']: g['name'] for g in v} for k, v in datos['grupos'].items()}
 _AN = {a['id']: a['name'] for a in datos['areas']}
 with open('datos/clasificaciones.csv', 'w', newline='', encoding='utf-8') as f:
@@ -74,6 +80,35 @@ with open('datos/conexiones_habilitantes.csv', 'w', newline='', encoding='utf-8'
 compacto = json.dumps(datos, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 with open('src/index_tpl.html', encoding='utf-8') as f:
     plantilla = f.read()
+# Ensamblaje local. No se resuelven importaciones ni recursos por red.
+import base64
+import re
+from pathlib import Path
+
+def insertar(m):
+    nombre = m.group(1)
+    ruta = Path(nombre) if nombre.startswith('vendor/') else Path('src') / nombre
+    return ruta.read_text(encoding='utf-8')
+
+def fuente(m):
+    base = base64.b64encode(Path(m.group(1)).read_bytes()).decode('ascii')
+    return 'url(data:font/woff2;base64,' + base + ')'
+
+plantilla = plantilla.replace('/*@inicio.html*/',Path('src/inicio.html').read_text(encoding='utf-8'))
+plantilla = re.sub(r'/\*@([\w./-]+)\*/', insertar, plantilla)
+plantilla = re.sub(r'url\((vendor/fonts/[^)]+)\)', fuente, plantilla)
+# Arte original de la portada. Se incorpora para conservar la distribución sin red.
+imagen = base64.b64encode(Path('src/arte/brazada.png').read_bytes()).decode('ascii')
+plantilla = plantilla.replace('GRABADO_INTEGRADO', 'data:image/png;base64,' + imagen)
+lamina = base64.b64encode(Path('docs/fauna-panoramica.png').read_bytes()).decode('ascii')
+plantilla = plantilla.replace('LAMINA_FAUNA', 'data:image/png;base64,' + lamina)
+agua = base64.b64encode(Path('src/arte/agua.jpg').read_bytes()).decode('ascii')
+plantilla = plantilla.replace('AGUA_INTEGRADA', 'data:image/jpeg;base64,' + agua)
+ejemplos = [('pm34021091', 'Sensor en la cabeza'), ('pm34320904', 'Ángulos de la brazada'), ('doc7_1', 'Reloj de natación')]
+plantilla = plantilla.replace('NATACION_INTEGRADA', json.dumps([{'id': clave, 'year': _N[clave]['year'], 'nombre': titulo, 'ficha':_N[clave]['name']} for clave,titulo in ejemplos],ensure_ascii=False))
+plantilla = plantilla.replace('CIFRAS_INTEGRADAS',json.dumps({k:len(datos[k]) for k in ['nodes','edges','evid']}))
+plantilla = plantilla.replace('INVENTOS_INTEGRADOS',json.dumps(inventos,ensure_ascii=False).replace('<','\\u003c'))
+
 with open('index.html', 'w', encoding='utf-8') as f:
     f.write(plantilla.replace('/*__DATA__*/', compacto))
 
@@ -81,4 +116,4 @@ if '--xlsx' in sys.argv:
     runpy.run_path('src/make_xlsx.py')
 
 print(f"Listo: {len(datos['nodes'])} nodos, {len(datos['pulpos'])} pulpos, "
-      f"{len(datos['edges'])} conexiones, {len(inventos)} invenciones.")
+      f"{len(datos['edges'])} conexiones, {len(datos['evid'])} documentos. Invenciones integradas: {len(inventos)}.")

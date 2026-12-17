@@ -1,0 +1,59 @@
+OCÉANO DE TECNOLOGÍAS DEL DEPORTE · EDICIÓN 7.1.0
+
+OK · 1570 tecnologías, 22 convergencias, 2069 conexiones con nota y 150 documentos
+6.13 · 597 registros conservados sin cambios
+7.0 · 1047 registros verificados, 171 patentes y 952 DOI únicos
+
+OK · Portada antes del motor, cuatro accesos, cita, preferencia guardada y tours de 9 y 20 paradas
+OK · Cinco enlaces #mascara, recuentos del río, la red y la matriz, desglose de celdas
+OK · #explorar, búsqueda compartida, historial, comparación, linaje, teclado y cuatro temas
+OK · Once familias de enlaces heredadas, QR, catálogo, calculadora y seis escenas a 1920 × 1080
+OK · Clics a 1366 × 768 · nodo, escama, perla y cinco tipos de pulpo
+OK · Toques y menú a 390 × 800 · nodo, escama, perla y cinco tipos de pulpo
+OK · Registro local y conexión simulada a inventos, PUL-2026-001, 15 casos con duplicado · {'av': 3, 'ma': 6, 'vi': 5, 'ar': 1}
+OK · Sin WebGL, catálogo automático con búsqueda y apertura de ficha
+OK · Sin errores de JavaScript o consola ni peticiones externas
+
+OK · Modelo 3D delfin 33904 triángulos
+OK · Modelo 3D calamar 102552 triángulos
+OK · Modelo 3D frontera 157408 triángulos
+OK · Modelo 3D consigna 157408 triángulos
+OK · Modelo 3D automata 157408 triángulos
+OK · Modelo 3D recolector 157408 triángulos
+OK · Modelo 3D dorado 157408 triángulos
+OK · Controles, retorno y tres fichas desde la brazada
+OK · Acceso a la función y vuelta al primer plano en móvil delfin
+OK · Acceso a la función y vuelta al primer plano en móvil calamar
+OK · Acceso a la función y vuelta al primer plano en móvil frontera
+OK · Acceso a la función y vuelta al primer plano en móvil consigna
+OK · Acceso a la función y vuelta al primer plano en móvil automata
+OK · Acceso a la función y vuelta al primer plano en móvil recolector
+OK · Acceso a la función y vuelta al primer plano en móvil dorado
+OK · Galería sin peticiones externas ni errores de consola
+
+OK · Movimiento, pausa y cambio de escala delfin
+OK · Movimiento, pausa y cambio de escala calamar
+OK · Movimiento, pausa y cambio de escala frontera
+
+OK · Temporizador de 30 s, seis avances y salida automática con reloj controlado
+
+OK · Misión local con tres roles, exportación Markdown, JSON y CSV, persistencia tras recarga
+
+OK · WebGL, Villarreal, QR, catálogo y recolector con PUL-2026-001 sin red
+
+Chromium 156.0.8078.79 · SwiftShader · capa 1 · HTML 6488082 bytes
+1366 × 768 · DOM 3215 ms · 10.1 fps · indicador 11 cuadros/s · calidad baja
+390 × 800 · DOM 1605 ms · 16.6 fps · indicador 17 cuadros/s · calidad baja
+
+Chromium 156.0.8078.79 · SwiftShader · capa 4 · HTML 6488082 bytes
+1366 × 768 · DOM 3225 ms · 3.3 fps · indicador 3 cuadros/s · calidad baja
+390 × 800 · DOM 1878 ms · 3.9 fps · indicador 4 cuadros/s · calidad baja
+
+portada [1440, 900, 1440]
+celular-portada [390, 800, 390]
+portada-laptop [1366, 768, 1366]
+vista-general [1440, 900, 1440]
+cima-2024-2026 [1440, 900, 1440]
+modo-ponencia [1920, 1080, 1920]
+celular [390, 800, 390]
+comparacion [1440, 900, 1440]

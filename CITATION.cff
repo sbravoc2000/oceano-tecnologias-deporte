@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "Si usas este océano o su base de datos, cítalo así."
 title: "Océano de tecnologías del deporte"
-abstract: "Mapa 3D interactivo de la evolución de las tecnologías del deporte, con base de datos de tecnologías, niveles de evidencia y un agente (pulpo autómata) que propone y registra invenciones combinando tecnologías."
+abstract: "Atlas interactivo en cinco vistas de la evolución de las tecnologías del deporte, con base de datos de tecnologías, niveles de verificación de fuentes y un laboratorio conversacional para diseñar y revisar hipótesis de innovación deportiva."
 type: software
 authors:
   - family-names: "Bravo Cucci"
     given-names: "Sergio David"
     orcid: "https://orcid.org/0000-0001-6357-0308"
     affiliation: "Laboratorio de Ciencias del Movimiento, Universidad Peruana de Ciencias Aplicadas"
-version: "6.13.0"
-date-released: "2026-12-14"
+version: "8.1.0"
+date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/sbravoc2000/oceano-tecnologias-deporte"
 url: "https://sbravoc2000.github.io/oceano-tecnologias-deporte/"

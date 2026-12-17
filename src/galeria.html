@@ -1,0 +1,25 @@
+<section id="fauna" hidden role="dialog" aria-modal="true" aria-labelledby="nombreAnimal">
+  <div id="giro" role="img" aria-label="Modelo tridimensional. Arrastra para girar y usa la rueda para acercarte."></div>
+  <header class="frente">
+    <button id="finFauna"><svg viewBox="0 0 24 24"><path d="M21 12H3M12 3l-9 9 9 9"/></svg> <span>Océano</span></button>
+    <span>FAUNA 3D &nbsp; / &nbsp; <b id="indiceAnimal"></b></span>
+    <div class="instrumentos">
+      <button id="menosFauna" aria-label="Alejar el animal" title="Alejar">−</button>
+      <button id="masFauna" aria-label="Acercar el animal" title="Acercar">+</button>
+      <button id="reponer" aria-label="Restablecer el encuadre" title="Restablecer"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1.8 8M4 3v7h7"/></svg></button>
+      <button id="pausaFauna"></button>
+    </div>
+  </header>
+  <article id="fichaAnimal" aria-live="polite">
+    <div id="papelAnimal"></div>
+    <h2 id="nombreAnimal"></h2>
+    <p id="accionAnimal"></p>
+    <button id="irAnimal"><span></span> <svg viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+  </article>
+  <div class="pistaFauna">Arrastra para girar</div>
+  <nav class="catalogoFauna" aria-label="Elegir un animal">
+    <button id="prevAnimal" aria-label="Animal anterior">←</button>
+    <div id="especies"></div>
+    <button id="sigAnimal" aria-label="Animal siguiente">→</button>
+  </nav>
+</section>

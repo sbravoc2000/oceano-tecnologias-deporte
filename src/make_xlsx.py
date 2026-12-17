@@ -1,5 +1,5 @@
 from openpyxl import Workbook
-from openpyxl.styles import Font, Border, Side, Alignment
+from openpyxl.styles import Font, Border, Side, Alignment, PatternFill
 from openpyxl.utils import get_column_letter
 from data import build
 
@@ -48,15 +48,15 @@ ws = wb.active
 ws.title = 'Léeme'
 lines = [
     ('Océano de tecnologías del deporte: base de datos de nodos y conexiones', True),
-    ('Versión 4 · diciembre de 2026 · prototipo curado a mano a partir de una búsqueda en papers, patentes, notas oficiales y productos.', False),
+    (f"Versión 8.1.0 · diciembre de 2026 · {len(d['nodes'])} tecnologías, {len(d['pulpos'])} convergencias, {len(d['edges'])} relaciones y {len(d['evid'])} documentos.", False),
     ('', False),
-    ('Niveles de evidencia', True),
-    ('A · Verificado: fuente primaria o institucional consultada en esta búsqueda (DOI, nota oficial de la empresa, federación u organismo).', False),
-    ('B · Referenciable: hito bien establecido con referencia citada, pero no re-verificado en línea en esta búsqueda.', False),
-    ('C · Aproximado: fecha o atribución estimada (marcada como «fecha aproximada»); requiere verificación antes de publicar.', False),
+    ('Verificación de la fuente · la eficacia científica se evalúa por separado', True),
+    ('A · Fuente primaria o institucional consultada. Las nuevas patentes se ordenan por primera prioridad y se enlazan a su publicación europea B1.', False),
+    ('B · Fuente referenciada. En los artículos nuevos se cotejaron título, DOI y año en PubMed y Crossref.', False),
+    ('C · Fecha o atribución aproximada. Requiere comprobación antes de publicar.', False),
     ('', False),
     ('Tipos de conexión', True),
-    ('Evolución · dos hitos consecutivos del mismo linaje (tentáculo de una medusa).', False),
+    ('Evolución · orden temporal dentro del mismo linaje. La relación temática por sí sola no prueba una influencia histórica.', False),
     ('Convergencia · una tecnología que integra varias áreas (pulpo).', False),
     ('Impulso IA · un avance de la IA que hace posible una tecnología de otra área.', False),
     ('Transferencia · una tecnología o idea que pasa de un área a otra.', False),
@@ -64,15 +64,15 @@ lines = [
     ('Habilita · la tecnología base (sensor, electrónica, señal o IA) que hace posible otra; generada por reglas de componente y listada para revisión en datos/conexiones_habilitantes.csv.', False),
     ('', False),
     ('Hojas', True),
-    ('Nodos · cada tecnología (los pulpos aparecen con área «Convergencia (pulpo)»).', False),
+    ('Nodos · tecnologías y pulpos. El país indica el primer titular de una patente, la población estudiada o la sede de un acontecimiento cuando se conoce.', False),
     ('Conexiones · lista de aristas origen → destino.', False),
-    ('IA por área · conteos con fórmulas que se recalculan si editas o agregas nodos.', False),
+    ('IA por área · las fórmulas cuentan las filas generadas. El total incluye las convergencias, que se muestran en una fila aparte.', False),
     ('Clasificaciones · cada tecnología del deporte clasificada por qué mide, para qué sirve y dónde se usa (propuesta por reglas, para revisar).', False),
     ('Evidencia en el deporte · las escamas de la serpiente marina: posicionamientos, consensos y metaanálisis sobre lo que avanza en el deporte, con las tecnologías que lo aplican o lo miden.', False),
     ('', False),
     ('Cómo ampliar la base', True),
-    ('Agrega filas en Nodos con un ID único; para conectarlas, agrega filas en Conexiones usando esos ID. Mantén la columna Evidencia en A, B o C.', False),
-    ('El aplicativo 3D lee los mismos datos; envíame el Excel actualizado y lo regenero.', False),
+    ('Registra cada alta con un identificador único, una fuente y su grado de verificación. Genera la hoja desde las fuentes del repositorio.', False),
+    ('Para actualizar el atlas, modifica los módulos de datos y ejecuta python3 build.py --xlsx.', False),
 ]
 for i, (t, b) in enumerate(lines, 1):
     c = ws.cell(row=i, column=1, value=t)
@@ -87,15 +87,15 @@ for n in d['nodes']:
     a = A[n['area']]
     rows.append([n['id'], n['name'], n['year'], 'Sí' if n['approx'] else 'No', a['name'],
                  a['strands'][n['strand']], d['types'][n['type']], n['ev'], 'Sí' if n['ai'] else 'No',
-                 n['peso'], n['desc'], n['ref'], n['link'] or None])
+                 n['peso'], n['desc'], n['ref'], n['link'] or None, n.get('pais'), n.get('patente',{}).get('numero'), n.get('patente',{}).get('titular'), n.get('patente',{}).get('prioridad')])
 for p in d['pulpos']:
     rows.append([p['id'], p['name'], p['year'], 'Sí' if p['approx'] else 'No', 'Convergencia (pulpo)',
                  'Integra: ' + ', '.join(p['links']), 'Producto', p['ev'], 'Sí' if p['ai'] else 'No',
                  2, p['desc'], p['ref'], p['link'] or None])
 rows.sort(key=lambda r: (r[2], r[0]))
 hdr = ['ID', 'Nombre', 'Año (negativo = a. C.)', 'Fecha aproximada', 'Área', 'Linaje', 'Tipo',
-       'Evidencia', 'Usa IA', 'Peso visual (1-3)', 'Descripción', 'Referencia', 'Enlace']
-last_n = table(ws, hdr, rows, [13, 38, 11, 10, 26, 28, 14, 10, 8, 10, 60, 44, 50], link_col=13)
+       'Evidencia', 'Usa IA', 'Peso visual (1-3)', 'Descripción', 'Referencia', 'Enlace', 'País documentado', 'Patente', 'Titular en la concesión', 'Prioridad']
+last_n = table(ws, hdr, rows, [13, 38, 11, 10, 26, 28, 14, 10, 8, 10, 60, 68, 50, 18, 19, 35, 15], link_col=13)
 for r in range(2, last_n + 1):
     ws.cell(row=r, column=3).number_format = '0'
     for c in (3, 4, 8, 9, 10):
@@ -152,7 +152,7 @@ ws.cell(row=note, column=1, value='Nota: los conteos dependen de los hitos curad
         '(https://scholarworks.boisestate.edu/ijpah/vol5/iss1/174/).').font = Font(name=F, size=9, italic=True)
 ws.cell(row=note, column=1).alignment = Alignment(wrap_text=True, vertical='top')
 ws.merge_cells(start_row=note, start_column=1, end_row=note, end_column=7)
-ws.row_dimensions[note].height = 48
+ws.row_dimensions[note].height = 100
 
 # ---------- Clasificaciones
 ws = wb.create_sheet('Clasificaciones')
@@ -171,5 +171,43 @@ table(ws, ['ID', 'Tema', 'Año', 'Tipo de evidencia', 'Documento', 'Evidencia', 
            'Tecnologías que lo aplican o lo miden', 'Referencia', 'Enlace'],
       vrows, [16, 22, 8, 18, 44, 10, 60, 48, 52, 44], link_col=10)
 
+for hoja in wb.worksheets:
+    for fila in hoja:
+        for celda in fila:
+            if celda.data_type!='f' and isinstance(celda.value,str) and len(celda.value)>12 and not (hoja.title=='IA por área' and celda.row==note):
+                lineas = 1 + len(celda.value) // max(10,int(hoja.column_dimensions[celda.column_letter].width*.84))
+                hoja.row_dimensions[celda.row].height = min(390,max(hoja.row_dimensions[celda.row].height or 18,16*lineas))
+for hoja in wb.worksheets:
+    hoja.sheet_view.showGridLines=False
+    if hoja.title=='Léeme':
+        for i, (rotulo, seccion) in enumerate(lines, 1):
+            c=hoja.cell(i,1)
+            if seccion:
+                c.font=Font(name=F,bold=True,color='FFFFFF',size=13 if i==1 else 11)
+                c.fill=PatternFill('solid',fgColor='06223B' if i==1 else '006A69')
+                c.alignment=Alignment(vertical='center',indent=1)
+                hoja.row_dimensions[i].height=32
+            elif rotulo:
+                c.alignment=Alignment(vertical='center',wrap_text=True,indent=1)
+                hoja.row_dimensions[i].height=38
+            else: hoja.row_dimensions[i].height=9
+    else:
+        hoja.row_dimensions[1].height=52
+        hoja.freeze_panes='B2'
+        for c in hoja[1]:
+            c.fill=PatternFill('solid',fgColor='06223B')
+            c.font=Font(name=F,bold=True,color='FFFFFF',size=10)
+            c.alignment=Alignment(vertical='center',wrap_text=True)
+        if hoja.title=='IA por área':
+            for c in hoja[tot]:
+                c.fill=PatternFill('solid',fgColor='CFF9F1')
+            for i in range(2,tot+1):
+                hoja.row_dimensions[i].height=30
+                hoja.cell(i,1).alignment=Alignment(wrap_text=True,vertical='center')
+        else:
+            for fila in hoja.iter_rows(min_row=2):
+                for c in fila:
+                    if c.row%2==0:c.fill=PatternFill('solid',fgColor='EDF6FA')
+                    if c.column==1:c.font=Font(name=F,bold=True,color='00645F',size=10)
 wb.save('datos/Oceano_tecnologias_deporte_base.xlsx')
-print('ok', last_n)
+print(f"Excel · {len(wb.sheetnames)} hojas y {last_n-1} filas de datos en Nodos, incluidos los pulpos")

@@ -1,0 +1,305 @@
+#inicio #l-home {
+  border: 1.5px solid var(--azul);
+  padding: 0.55em 1em;
+  color: var(--azul);
+}
+#inicio #l-home:hover {
+  background: var(--azul);
+  color: white;
+}
+#inicio #preguntar8 {
+  color: #ad301d;
+  font-weight: 600;
+  font-size: clamp(16px, 1.18vw, 27px);
+  gap: 0.65em;
+  margin-top: 1.2em;
+  min-height: 32px;
+}
+#inicio #preguntar8 span {
+  font-size: 1.35em;
+  line-height: 1;
+}
+#inicio .cifras {
+  margin-top: min(1.46vw, 32px);
+}
+#inicio .entrada p {
+  max-width: 25em;
+}
+#cabecera #abrirLab,
+#cabecera #charla {
+  color: var(--ac);
+}
+@media (max-width: 1150px) {
+  #cabecera #abrirLab {
+    display: none;
+  }
+  #inicio .marca span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  #inicio #l-home {
+    padding: 0.35em 0.48em;
+  }
+  #inicio #preguntar8 {
+    width: 100%;
+    justify-content: center;
+    margin: 0.82em 0;
+  }
+  #inicio .marca strong {
+    font-size: 1.04em;
+  }
+  #inicio .entrada p {
+    max-width: none;
+  }
+  #inicio .cifras {
+    margin-top: 0.8em;
+  }
+  #inicio .franja {
+    gap: 2.3vw;
+  }
+  #inicio .marca svg {
+    width: 2.1em;
+  }
+}
+@media (max-width: 510px) {
+  #inicio .marca strong {
+    display: none;
+  }
+  #inicio .marca svg {
+    width: 2.95em;
+  }
+  #inicio .franja {
+    font-size: 14px;
+    gap: 4vw;
+  }
+}
+@media (max-width: 400px) {
+  #inicio .franja {
+    gap: 3vw;
+    font-size: 13px;
+  }
+  #inicio .marca svg {
+    width: 2.42em;
+  }
+}
+@media (max-width: 365px) {
+  #inicio .franja {
+    gap: 2vw;
+    font-size: 12px;
+  }
+  #cabecera #charla {
+    display: none;
+  }
+}
+@media (min-width: 1081px) and (min-aspect-ratio: 17/10) {
+  #inicio .cifras {
+    margin-top: 0.8em;
+  }
+  #inicio #preguntar8 {
+    margin-top: 0.84em;
+  }
+  #inicio .entrada p {
+    margin: 0.8em 0 1em;
+  }
+  #inicio .titulo h1 {
+    font-size: min(12.9vw, 26vh, 291px);
+  }
+}
+#utiles #guiaMar {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 11px;
+  color: var(--ac);
+}
+#silenciar8[hidden] {
+  display: none !important;
+}
+#mar8 {
+  margin: auto;
+  border: 1px solid #609ca7;
+  background: #041727;
+  color: #f6faf9;
+  border-radius: 10px;
+  padding: 0;
+  width: min(92vw, 1070px);
+  max-height: 90dvh;
+  font:
+    400 clamp(16px, 1.22vw, 20px) / 1.4 'IBM Plex Sans',
+    sans-serif;
+  background-color: #05192b;
+}
+#mar8::backdrop {
+  background: #01101ec9;
+  backdrop-filter: blur(5px);
+}
+#mar8 > div {
+  padding: clamp(17px, 3vw, 50px);
+  background: radial-gradient(at 70% -15%, #17658397, transparent 60%);
+}
+#mar8 h2 {
+  font:
+    600 2.4em/1.1 Sora,
+    sans-serif;
+  letter-spacing: -0.055em;
+  margin: 0.28em 0 0.66em;
+}
+#mar8 small {
+  display: block;
+  font:
+    500 0.82em/1.4 PlexMono,
+    monospace;
+  color: #8fe5d9;
+  letter-spacing: 0.049em;
+}
+#mar8 button {
+  color: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+#mar8 #salirMar {
+  float: right;
+  font-size: 2em;
+  width: 44px;
+  height: 44px;
+  line-height: 1;
+}
+#roles8 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 1.4em;
+}
+#roles8 button {
+  text-align: left;
+  display: flex;
+  gap: 0.75em;
+  align-items: center;
+  border-top: 1px solid #538196;
+  padding: 1.44em 0;
+  font: inherit;
+}
+#roles8 button:hover,
+#mar8 button:focus-visible {
+  color: #94f7e1;
+  background: #285b7266;
+}
+#roles8 small {
+  font:
+    400 0.88em/1.35 'IBM Plex Sans',
+    sans-serif;
+  letter-spacing: 0;
+  color: #d2e1eb;
+  margin-top: 0.24em;
+}
+#roles8 svg {
+  flex-shrink: 0;
+  width: clamp(68px, 6.3vw, 96px);
+  color: #8cf5e4;
+}
+#roles8 button:nth-child(3n + 2) svg {
+  color: #ffe298;
+}
+#roles8 button:nth-child(3n) svg {
+  color: #a9c9ff;
+}
+#mar8 footer {
+  border-top: 1px solid #54768d;
+  padding-top: 1.5em;
+  font-size: 0.93em;
+  color: #c7dbe5;
+  display: flex;
+  gap: 1em;
+  justify-content: space-between;
+  align-items: center;
+}
+#mar8 #sonar8 {
+  padding: 0.65em 1em;
+  border: 1px solid #83ebd9;
+  color: #9af9eb;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+#mar8 #sonar8[aria-pressed='true'] {
+  color: #041727;
+  background: #89fce7;
+}
+body:not(.museo) #tank:after {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 85% at 52% -21%, #2aebef52, transparent),
+    linear-gradient(116deg, transparent 25%, #5ceef807 28%, transparent 35%, #84f9fd0a 41%, transparent 44%);
+  opacity: calc(1 - var(--profundidad, 0.3));
+}
+body[data-tema='alto'] #tank:after,
+body[data-tema='claro'] #tank:after {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #roles8 button:hover svg {
+    animation: aleteo8 3s ease-in-out infinite;
+  }
+  body:not(.museo) #tank:not(.quieto8):after {
+    background-size: 125% 100%;
+    animation: rayo8 15s ease-in-out infinite alternate;
+  }
+}
+@keyframes aleteo8 {
+  50% {
+    transform: translateY(-4px) rotate(5deg);
+  }
+}
+@keyframes rayo8 {
+  100% {
+    background-position: 100% 0;
+  }
+}
+@media (max-width: 900px) {
+  #roles8 {
+    grid-template-columns: 1fr 1fr;
+  }
+  #roles8 button {
+    padding: 0.88em 0;
+  }
+  #utiles #guiaMar span {
+    display: none;
+  }
+  #utiles #guiaMar {
+    padding: 0 7px;
+  }
+}
+@media (max-width: 600px) {
+  #roles8 {
+    gap: 0 0.7em;
+  }
+  #roles8 button {
+    flex-direction: column;
+    align-items: start;
+    gap: 3px;
+  }
+  #roles8 small {
+    font-size: 0.81em;
+  }
+  #mar8 h2 {
+    font-size: 1.85em;
+  }
+  #mar8 footer span {
+    display: none;
+  }
+  #roles8 svg {
+    width: 62px;
+  }
+}
+@media (max-width: 355px) {
+  #utiles #mascara {
+    max-width: 116px;
+  }
+  #utiles #silenciar8 {
+    min-width: 29px;
+    padding: 0;
+  }
+}
