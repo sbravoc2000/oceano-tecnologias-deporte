@@ -10,6 +10,7 @@ Abre `index.html` en un navegador moderno. La aplicación incluye sus datos, mod
 
 ## Qué probar primero en 8.1
 
+- **Tutorial.** Pulsa **Descubre Océano en 87 segundos** en la [portada](https://sbravoc2000.github.io/oceano-tecnologias-deporte/) para ver el [vídeo de bienvenida](https://www.youtube.com/watch?v=wPsc6LhhKyI). YouTube se carga al pulsar el botón y requiere internet. Si abres el archivo local o estás sin conexión, el botón muestra la guía escrita.
 - **Kinovea.** En la portada elige **Explorar libremente** con la vista **Océano**. Toca el pulpo dorado Kinovea de la izquierda. También puedes pulsar el cuerpo o la etiqueta en las capas 3 y 4. Abre **Ver Kinovea por dentro** y despliega **Medir en mi imagen o vídeo**. El enlace directo a la ficha termina en `#lab=comprender&id=kinovea`.
 - **Plataforma.** Entra en **Laboratorio** y elige **Desmontar la plataforma de fuerzas**. Prueba girar, separar las piezas y mover la carga. La demostración proyecta una geometría de cuatro apoyos y una fuerza estática de 700 N. El porcentaje del centro de presión se refiere a la semidistancia entre apoyos. Los movimientos y cifras ilustran el principio mecánico. Para ver la ficha directamente usa `#lab=comprender&id=kistler`.
 - **Inventar.** En una sesión nueva, pulsa **Inventar con el pulpo**. El caso de los futbolistas juveniles aparece listo para editar. Pulsa **Generar tres alternativas** y abre cada etapa. **Validar** da acceso al tiburón. **Expediente imprimible** exporta el diseño y **JSON** permite volver a abrir el proyecto. Las propuestas y los niveles TRL son hipótesis sujetas a verificación.
@@ -154,6 +155,7 @@ python3 build.py --xlsx
 python3 tests/validar_datos.py
 python3 tests/doi_check.py
 python3 tests/humo.py
+python3 tests/tutorial.py
 python3 tests/fauna.py
 python3 tests/laboratorio8.py
 python3 tests/inmersion81.py

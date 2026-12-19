@@ -143,6 +143,7 @@ const portadilla = (() => {
     marca(k);
   }
   function ocultar() {
+    if (tutorial.open) tutorial.close();
     inicio.hidden = true;
     porId('app').inert = false;
   }
@@ -154,12 +155,32 @@ const portadilla = (() => {
       localStorage.setItem(visto, String(e.target.checked));
     } catch {}
   };
+  const tutorial = porId('tutorial');
+  const video = porId('videoTutorial');
+  porId('verTutorial').onclick = () => {
+    // YouTube requiere un origen HTTP(S) para identificar el sitio que lo integra.
+    const local = location.protocol === 'file:' || !navigator.onLine;
+    porId('tutorialLocal').hidden = !local;
+    tutorial.querySelector('details').open = local;
+    tutorial.showModal();
+    tutorial.scrollTop = 0;
+    if (local) return;
+    const frame = document.createElement('iframe');
+    frame.title = 'Océano de tecnologías del deporte · Tutorial de 87 segundos';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.src = 'https://www.youtube-nocookie.com/embed/wPsc6LhhKyI?autoplay=1&playsinline=1&rel=0';
+    video.replaceChildren(frame);
+  };
+  tutorial.onclose = () => {
+    if (!tutorial.open) video.replaceChildren();
+  };
   porId('citar').onclick = () => porId('cita').showModal();
   inicio.querySelectorAll('[data-ir]').forEach((b) => (b.onclick = () => abrir(b.dataset.ir)));
   addEventListener(
     'keydown',
     (e) => {
-      if (inicio.hidden || porId('lab8').open || porId('cita').open || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (inicio.hidden || document.querySelector('dialog[open]') || e.ctrlKey || e.metaKey || e.altKey) return;
       if (e.key === '/') {
         e.preventDefault();
         abrir('buscar');

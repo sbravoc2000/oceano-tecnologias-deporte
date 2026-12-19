@@ -2042,6 +2042,7 @@ body[data-tema='claro'] .card input::placeholder {
   display: none !important;
 }
 #inicio,
+#tutorial,
 #cita {
   --mar: #091f45;
   --azul: #0830a2;
@@ -2102,6 +2103,7 @@ body[data-tema='claro'] .card input::placeholder {
   text-underline-offset: 4px;
 }
 .portada :focus-visible,
+#tutorial :focus-visible,
 #cita :focus-visible {
   outline: 3px solid var(--rojo);
   outline-offset: 2px;
@@ -2186,6 +2188,42 @@ figcaption svg {
 }
 .entrada button {
   pointer-events: auto;
+}
+#verTutorial {
+  pointer-events: auto;
+  min-height: 44px;
+  margin-top: 0.7em;
+  padding: 0 0.85em;
+  border: 1px solid var(--rojo);
+  color: var(--rojo);
+  font-size: clamp(14px, 1.07vw, 22px);
+}
+#verTutorial svg {
+  width: 1.75em;
+  height: auto;
+}
+#verTutorial:hover {
+  background: #bb321910;
+  text-decoration: none;
+}
+@media (min-width: 1120px) {
+  .titulo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+  .epoca {
+    white-space: nowrap;
+  }
+  .titulo h1 {
+    grid-column: 1 / -1;
+    margin-top: 0.12em;
+  }
+  #verTutorial {
+    grid-area: 1 / 2;
+    justify-self: start;
+    margin: 0 0 0 1.25vw;
+  }
 }
 .epoca {
   text-transform: none;
@@ -2471,12 +2509,18 @@ figcaption svg {
   .titulo {
     position: relative;
   }
+  #verTutorial {
+    width: 100%;
+    justify-content: center;
+    font-size: clamp(14px, 4vw, 17px);
+    white-space: normal;
+  }
   .titulo h1 {
-    font-size: 25.85vw;
+    font-size: min(25.85vw, 40vh);
     margin: 0;
   }
   .titulo h1 span {
-    font-size: 5.18vw;
+    font-size: min(5.18vw, 8vh);
     margin: 0.18em 0 0;
   }
   .epoca {
@@ -2620,6 +2664,80 @@ dialog form button {
 dialog h2 {
   font: 600 22px Sora;
   margin: 6px 0 18px;
+}
+#tutorial {
+  width: min(94vw, 960px, max(356px, (94dvh - 120px) * 16 / 9));
+  max-height: 94dvh;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  overscroll-behavior: contain;
+}
+#tutorial form {
+  position: sticky;
+  top: 0;
+  background: var(--papel);
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  padding: 8px 10px 8px 4%;
+}
+#tutorial h2 {
+  margin: 0;
+  font-size: clamp(16px, 3.6vw, 22px);
+  letter-spacing: -0.04em;
+}
+#tutorial form span {
+  color: var(--azul);
+  font: 14px PlexMono;
+}
+#tutorial form button {
+  margin-left: auto;
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 28px;
+}
+#tutorial iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+  border: 0;
+  background: var(--mar);
+}
+#tutorialLocal,
+.guiaTutorial {
+  padding: 0 4%;
+}
+.guiaTutorial a,
+.guiaTutorial summary {
+  color: var(--azul);
+  font-size: clamp(14px, 3vw, 17px);
+  font-weight: 600;
+  line-height: 3.5;
+  cursor: pointer;
+}
+.guiaTutorial a {
+  float: right;
+  text-underline-offset: 4px;
+}
+.guiaTutorial summary {
+  width: fit-content;
+}
+@media (max-height: 480px) {
+  #tutorial {
+    width: min(94vw, max(356px, (94dvh - 89px) * 16 / 9));
+  }
+  #tutorial form {
+    padding-block: 0;
+  }
+  .guiaTutorial a,
+  .guiaTutorial summary {
+    line-height: 44px;
+  }
 }
 
 @media (min-width: 1081px) and (min-aspect-ratio: 17/10) {
@@ -5303,6 +5421,13 @@ body:has(.zonaActiva) #brujula {
       <div class="titulo">
         <div class="epoca">10 000 a. C. <i></i> 2026</div>
         <h1>Océano <span>de tecnologías del deporte</span></h1>
+        <button id="verTutorial" type="button" aria-haspopup="dialog" aria-controls="tutorial">
+          <svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true">
+            <rect width="28" height="20" rx="5" fill="currentColor"/>
+            <path d="M11 5.5 19 10 11 14.5Z" fill="white"/>
+          </svg>
+          Descubre Océano en 87 segundos
+        </button>
       </div>
       <figure id="brazada" aria-label="Una brazada de crol. Abre una ficha pulsando sobre la ilustración.">
         <div class="plancha">
@@ -5344,6 +5469,25 @@ body:has(.zonaActiva) #brujula {
     </footer>
   </div>
 </section>
+<dialog id="tutorial" aria-labelledby="tituloTutorial" closedby="any">
+  <form method="dialog">
+    <h2 id="tituloTutorial">Descubre Océano</h2>
+    <span>01:27</span>
+    <button aria-label="Cerrar tutorial" autofocus>×</button>
+  </form>
+  <div id="videoTutorial"></div>
+  <p id="tutorialLocal" hidden>Para ver el vídeo, abre YouTube con conexión a internet. También puedes leer la guía aquí.</p>
+  <div class="guiaTutorial">
+    <a href="https://www.youtube.com/watch?v=wPsc6LhhKyI" target="_blank" rel="noopener noreferrer">Ver en YouTube <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 11 11 1M2 1h9v9"/></svg></a>
+    <details>
+      <summary>Leer la guía</summary>
+      <p><b>00:16 · Mide un ángulo.</b> En el mapa, toca el pulpo de Kinovea y elige «Ver Kinovea por dentro». Abre «Medir en mi imagen o vídeo» y pulsa «Practicar con una figura». Marca la vertical de abajo arriba, la cadera y el hombro.</p>
+      <p><b>00:34 · Desmonta una plataforma.</b> Busca Kistler, abre su modelo de fuerzas y mueve la carga para ver cómo se reparte entre los sensores.</p>
+      <p><b>00:41 · Estudia un salto.</b> En «Inventar», elige «Salto vertical» y genera tres alternativas. En «Diseño», revisa cómo se estima la altura a partir del tiempo de vuelo. El cálculo supone que el centro de masa está a la misma altura al despegar y al aterrizar.</p>
+      <p><b>01:05 · Revisa tu propuesta.</b> Abre la revisión del tiburón y elige una referencia para contrastar tu medición. Descarga el expediente y discute con tu equipo cómo validar la hipótesis.</p>
+    </details>
+  </div>
+</dialog>
 <dialog id="cita">
   <form method="dialog"><button aria-label="Cerrar">×</button></form>
   <h2>Cómo citar</h2>
@@ -5496,6 +5640,7 @@ const portadilla = (() => {
     marca(k);
   }
   function ocultar() {
+    if (tutorial.open) tutorial.close();
     inicio.hidden = true;
     porId('app').inert = false;
   }
@@ -5507,12 +5652,32 @@ const portadilla = (() => {
       localStorage.setItem(visto, String(e.target.checked));
     } catch {}
   };
+  const tutorial = porId('tutorial');
+  const video = porId('videoTutorial');
+  porId('verTutorial').onclick = () => {
+    // YouTube requiere un origen HTTP(S) para identificar el sitio que lo integra.
+    const local = location.protocol === 'file:' || !navigator.onLine;
+    porId('tutorialLocal').hidden = !local;
+    tutorial.querySelector('details').open = local;
+    tutorial.showModal();
+    tutorial.scrollTop = 0;
+    if (local) return;
+    const frame = document.createElement('iframe');
+    frame.title = 'Océano de tecnologías del deporte · Tutorial de 87 segundos';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.src = 'https://www.youtube-nocookie.com/embed/wPsc6LhhKyI?autoplay=1&playsinline=1&rel=0';
+    video.replaceChildren(frame);
+  };
+  tutorial.onclose = () => {
+    if (!tutorial.open) video.replaceChildren();
+  };
   porId('citar').onclick = () => porId('cita').showModal();
   inicio.querySelectorAll('[data-ir]').forEach((b) => (b.onclick = () => abrir(b.dataset.ir)));
   addEventListener(
     'keydown',
     (e) => {
-      if (inicio.hidden || porId('lab8').open || porId('cita').open || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (inicio.hidden || document.querySelector('dialog[open]') || e.ctrlKey || e.metaKey || e.altKey) return;
       if (e.key === '/') {
         e.preventDefault();
         abrir('buscar');

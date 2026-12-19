@@ -20,6 +20,13 @@
       <div class="titulo">
         <div class="epoca">10 000 a. C. <i></i> 2026</div>
         <h1>Océano <span>de tecnologías del deporte</span></h1>
+        <button id="verTutorial" type="button" aria-haspopup="dialog" aria-controls="tutorial">
+          <svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true">
+            <rect width="28" height="20" rx="5" fill="currentColor"/>
+            <path d="M11 5.5 19 10 11 14.5Z" fill="white"/>
+          </svg>
+          Descubre Océano en 87 segundos
+        </button>
       </div>
       <figure id="brazada" aria-label="Una brazada de crol. Abre una ficha pulsando sobre la ilustración.">
         <div class="plancha">
@@ -61,6 +68,25 @@
     </footer>
   </div>
 </section>
+<dialog id="tutorial" aria-labelledby="tituloTutorial" closedby="any">
+  <form method="dialog">
+    <h2 id="tituloTutorial">Descubre Océano</h2>
+    <span>01:27</span>
+    <button aria-label="Cerrar tutorial" autofocus>×</button>
+  </form>
+  <div id="videoTutorial"></div>
+  <p id="tutorialLocal" hidden>Para ver el vídeo, abre YouTube con conexión a internet. También puedes leer la guía aquí.</p>
+  <div class="guiaTutorial">
+    <a href="https://www.youtube.com/watch?v=wPsc6LhhKyI" target="_blank" rel="noopener noreferrer">Ver en YouTube <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 11 11 1M2 1h9v9"/></svg></a>
+    <details>
+      <summary>Leer la guía</summary>
+      <p><b>00:16 · Mide un ángulo.</b> En el mapa, toca el pulpo de Kinovea y elige «Ver Kinovea por dentro». Abre «Medir en mi imagen o vídeo» y pulsa «Practicar con una figura». Marca la vertical de abajo arriba, la cadera y el hombro.</p>
+      <p><b>00:34 · Desmonta una plataforma.</b> Busca Kistler, abre su modelo de fuerzas y mueve la carga para ver cómo se reparte entre los sensores.</p>
+      <p><b>00:41 · Estudia un salto.</b> En «Inventar», elige «Salto vertical» y genera tres alternativas. En «Diseño», revisa cómo se estima la altura a partir del tiempo de vuelo. El cálculo supone que el centro de masa está a la misma altura al despegar y al aterrizar.</p>
+      <p><b>01:05 · Revisa tu propuesta.</b> Abre la revisión del tiburón y elige una referencia para contrastar tu medición. Descarga el expediente y discute con tu equipo cómo validar la hipótesis.</p>
+    </details>
+  </div>
+</dialog>
 <dialog id="cita">
   <form method="dialog"><button aria-label="Cerrar">×</button></form>
   <h2>Cómo citar</h2>
